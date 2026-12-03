@@ -160,7 +160,7 @@ Zaváhal jsem. „O vodě.“
 
 Zvedla obočí, neřekla nic a nalila mi.
 
-Čaj nalévám já. Na centrále, na výjezdech, po pohřbech. Devět let ho nalévám všem okolo a nevzpomínám si, kdy naposled někdo nalil mně. Díval jsem se na plný hrnek déle, než bylo zdvořilé.
+Čaj nalévám já. Na centrále i na výjezdech. Devět let ho nalévám všem okolo a nevzpomínám si, kdy naposled někdo nalil mně. Díval jsem se na plný hrnek déle, než bylo zdvořilé.
 
 „Díky.“
 
@@ -316,7 +316,7 @@ Zaplatil jsem pivo.
 
 ## 7.
 
-Na hráz Rožmberka jsme dojeli před půlnocí, na kolech od paní domácí. Mrzlo při zemi. Hvězdy, v rákosí se ze spaní překřikovaly husy. Hladina ležela nízko pod námi a byla černá.
+Na hráz Rožmberka jsme dojeli před půlnocí, na kolech od paní domácí. Mrzlo při zemi a v rákosí se ze spaní překřikovaly husy. Hladina ležela nízko pod námi a byla černá.
 
 V boční kapse batohu jsem měl obálku od složenky a v ní pilulky. Strčila mi je tam Markéta a neřekla k tomu ani slovo; našel jsem je až v autobuse. Markéta často neříká nic a pokaždé se ukáže, že věděla. Jednu jsem spolkl nasucho. Chutnala po křídě a hořkla ještě v krku.
 
@@ -330,7 +330,7 @@ Tvar to nemělo. Díval jsem se do studny a místo dna viděl oblohu, jenže ciz
 
 Pak si mě to všimlo.
 
-Nepřiblížilo se. Obrátilo se, jako se něco obrátí v jeskyni, když do ní posvítíte baterkou. A sáhlo po mně tónem. Hlubokým, a trefilo jím přesně tu výšku, na které drnčí vulkán.
+Obrátilo se po mně, jako se něco obrátí v jeskyni, když do ní posvítíte baterkou. A sáhlo po mně tónem. Hlubokým, a trefilo jím přesně tu výšku, na které drnčí vulkán.
 
 Vulkán odpověděl.
 
@@ -348,7 +348,7 @@ Mrkl jsem.
 
 „Zpátky. Hned.“
 
-Vystoupil jsem. Hráz, mráz, husy. Košili jsem měl na zádech mokrou a nedokázal jsem si zapnout kabát, knoflík mi dvakrát vyklouzl. Tereza mě pořád držela. Pevně a oběma rukama, tak jak restaurátor drží fragment, který se mu chystá rozsypat.
+Vystoupil jsem do mrazu a husího křiku. Košili jsem měl na zádech mokrou a nedokázal jsem si zapnout kabát, knoflík mi dvakrát vyklouzl. Tereza mě pořád držela. Pevně a oběma rukama, tak jak restaurátor drží fragment, který se mu chystá rozsypat.
 
 „Co to bylo?“
 
@@ -400,7 +400,7 @@ Zvedla hlavu od bloku. „Do knihovny. Na dovolené.“
 
 ## 9.
 
-Třeboňská knihovna sídlila v přízemí radnice a voněla linoleem a starým papírem. Knihovnice za pultem vzhlédla od křížovky pohledem, jaký patří lidem, co si spletli dveře. Úterý dopoledne, říjen. Turisté v tu dobu do knihoven nechodí.
+Třeboňská knihovna sídlila v přízemí radnice a voněla linoleem a starým papírem. Knihovnice za pultem vzhlédla od křížovky pohledem, jaký patří lidem, co si spletli dveře. Úterý dopoledne, říjen.
 
 „Hledáme něco o historii rybníků,“ řekl jsem.
 
@@ -606,7 +606,7 @@ Díval jsem se z okna. Střechy, a za nimi šedý pruh tam, kde bývala voda.
 
 „Oheň,“ řekl jsem. „Můj.“
 
-Na nic dalšího se nezeptal. Zasunul pergamen do obálky a vtiskl mi ji do ruky. „Vezměte si ho s sebou. Dneska ho budete potřebovat víc než já.“
+Na nic dalšího se nezeptal. Zasunul pergamen do obálky a vtiskl mi ji do ruky. „Vezměte si ho. Dneska ho budete potřebovat víc než já.“
 
 ## 13.
 
@@ -674,8 +674,6 @@ Poznal mě. Přišel tón a s ním tah, a šero kolem se rozechvělo po celé t�
 
 *Pusť to.*
 
-Slova to nebyla. Rozuměl jsem jim stejně.
-
 *Pusť to. Vrať se ke mně.*
 
 Zavřel jsem oči. Našel jsem ve zdi místo, kde je nejstarší, cihly z těch patnácti let, a udělal, co jsem v životě neudělal.
@@ -686,7 +684,7 @@ Povytáhl jsem čep.
 
 Šlo to ze mě jako výdech, který jsem třicet let držel.
 
-Čekal jsem ránu. Přišel proud, úzký a rovný, přesně tolik, kolik škvíra pustila. Tekl dolů skrz vrstvy, kolem rybářů a vojáků, kteří ani teď nevzhlédli, a dole ho Pramen bral bez zvuku a bez odporu.
+Čekal jsem ránu a přišel proud, úzký a rovný, přesně tolik, kolik škvíra pustila. Tekl dolů skrz vrstvy, kolem rybářů a vojáků, kteří ani teď nevzhlédli, a dole ho Pramen bral bez zvuku a bez odporu.
 
 Odcházelo to nejspodnější. To nejdivočejší, co vysypalo okno a co jsem od té doby držel pod zámkem. Cítil jsem, jak mi to protéká rukama, a ruce se netřásly.
 
@@ -718,7 +716,7 @@ Hladina ležela rovně, v šeru i mimo ně. Hluboko pod ní spal Pramen, sytý, 
 
 ## 15.
 
-Ráno vypadal Rožmberk jako rybník. Voda, rákos, kachny u výpusti. Hučení bylo pryč a kruhy se nedělaly.
+Ráno vypadal Rožmberk jako rybník. Voda a rákos, u výpusti kachny. Hučení bylo pryč a kruhy se nedělaly.
 
 Správce stál na hrázi a díval se na hladinu.
 
@@ -812,7 +810,7 @@ Měl jsem termosku. Svůj čaj, uvařený ráno v penzionu. Nalil jsem dva kelí
 
 „Výborný. Ale neřeknu ti to, zvedl bys nos.“
 
-Pili jsme a za oknem ubíhaly jižní Čechy. Čekal jsem, kdy mi začne chybět to, co zůstalo pod Rožmberkem. U Tábora jsem čekat přestal. Seděl jsem opřený, což v autobuse obvykle nedělám. Tak je člověku, když si v přetopené místnosti konečně sundá kabát a teprve potom zjistí, jaké v něm bylo horko.
+Pili jsme a za oknem ubíhaly jižní Čechy. Čekal jsem, kdy mi začne chybět to, co zůstalo pod Rožmberkem. U Tábora jsem čekat přestal. Seděl jsem opřený, což v autobuse obvykle nedělám. Tak je člověku, když si v přetopené místnosti konečně sundá kabát.
 
 „Chvale.“
 
