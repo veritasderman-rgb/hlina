@@ -1,9 +1,5 @@
 # ŠEDÝ OBLEK
 
-### Česká hlídka – příběh pátý
-
----
-
 ## 1.
 
 Zpráva přišla v šest ráno. Šifrovaná, na pergamenu, dva řádky. Inkvizice v Bernu platí písaře od slova.
@@ -471,9 +467,3 @@ A Věra, která odešla, přišla a odešla znovu. A kabát ve skříni.
 Dopil jsem čaj. Skoro sedm set let, a ráno jsem vstal, vzal si šedý oblek a šel do práce. Zítra půjdu zas.
 
 Protože někdo musí.
-
----
-
-*KONEC*
-
-*Šedý oblek – příběh z cyklu Česká hlídka*

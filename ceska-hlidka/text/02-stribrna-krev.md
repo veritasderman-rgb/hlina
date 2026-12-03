@@ -1,6 +1,4 @@
-# Stříbrná krev
-
-*Česká hlídka – příběh druhý*
+# STŘÍBRNÁ KREV
 
 ## Kapitola první: Petřín
 

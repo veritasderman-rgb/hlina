@@ -190,7 +190,7 @@ Gabriel. Sedm let bojový specialista, trojka, strach místo motoru. V Josefově
 
 Chval. Devět let ve službě, čtvrtá kategorie a pod čajem vulkán. Na Třeboňsku dal kus toho ohně Prameni a vrátil se lehčí; jako když člověku po letech dovolí sundat batoh s kamením. I čaj má od té doby lepší. Jemu to neřeknu.
 
-Vrána. Pod Žižkovem našel predátora, který mu padesát let žral lidi. Místo bitvy vyjednával. Každý měsíc tu věc krmí vlastní energií a čtvrť má za to pokoj. Člověk, který v životě s nikým nespolupracoval, dneska přinesl do naší kuchyně basu piv.
+Vrána. Pod Žižkovem našel predátora, který mu šedesát let žral lidi. Místo bitvy vyjednával. Každý měsíc tu věc krmí vlastní energií a čtvrť má za to pokoj. Člověk, který v životě s nikým nespolupracoval, dneska přinesl do naší kuchyně basu piv.
 
 Oldřich. Věra přišla a odešla, kabát visí dál ve skříni a Oldřich si ráno bere šedý oblek jako každý den. Jenže jí konečně řekl to, co čtyřicet let neřekl, a vypadá od té doby líp. Kámen mu nespadl ze srdce. Měl ho v krku, a ty jsou horší.
 

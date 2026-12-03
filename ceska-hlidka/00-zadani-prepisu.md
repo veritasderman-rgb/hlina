@@ -16,7 +16,7 @@ Cyklus sedmi povídek (městská fantasy z Prahy, volně na motivy Hlídek Serge
 
 - Děj, pořadí scén, postavy, jména, místa, pointy a repliky, na kterých pointa stojí. Žádná scéna nevypadne, žádná nová zápletka ani postava nepřibude.
 - Vypravěč povídky a jeho osoba (ich-forma zůstává ich-formou). Každý vypravěč má vlastní hlas a ten se přepisem má zvýraznit, ne setřít.
-- Terminologie světa tak, jak je v původním textu (Jiní, šero, Noční a Denní hlídka, kategorie, Dohoda, Inkvizice). Psaní velkých písmen sjednotit podle převažujícího úzu v dané povídce.
+- Terminologie světa tak, jak je v původním textu (Jiní, šero, Noční hlídka, Temná hlídka – úředně Denní –, kategorie, Dohoda, Inkvizice). Psaní velkých písmen sjednotit podle převažujícího úzu v dané povídce.
 - Nadpis povídky, členění na kapitoly a jejich názvy. Scény uvnitř kapitoly odděluje řádek `---`.
 
 ## 2. Pravidla přepisu
@@ -39,7 +39,7 @@ Cyklus sedmi povídek (městská fantasy z Prahy, volně na motivy Hlídek Serge
 **Co má přibýt**
 
 - Nepravidelný rytmus. Krátká věta vedle dlouhé, která něco unese. Čeština je košatá, nepsat telegraficky.
-- Jeden přesný detail místo pěti obecných, a ne jen pro oči: pach, zvuk, teplota, hmat. Praha (a Kutná Hora, Brno, Šluknovsko) musí být skutečná: ulice, tramvaje, počasí, hospody.
+- Jeden přesný detail místo pěti obecných, a ne jen pro oči: pach, zvuk, teplota, hmat. Praha (a Kutná Hora, Třeboňsko, Šumava) musí být skutečná: ulice, tramvaje, počasí, hospody.
 - Expozice v řeči. Pravidla šera, historie hlídek a minulost postav se čtenář dozvídá z rozhovorů, hádek a škádlení, ne z vypravěčových přednášek. Dlouhé výkladové bloky převést do dialogu nebo rozdělit po kouscích do scén.
 - Podtext: postavy neříkají city nahlas. Pojmenované emoce („vztek, pochopení, smutek“) nahradit gestem nebo činem.
 - Humor ze situace a z postav, suchý, bez mrkání na čtenáře.
