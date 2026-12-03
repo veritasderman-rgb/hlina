@@ -383,6 +383,6 @@ Epilog má sesbírat drobné dluhy (Alrik, Gorril, Shallya, Karaghul, rodina). N
 
 ## 8. Stav psaní
 
-- Hotovo: úvod, JEDNA, DVĚ (přepsány do bohaté češtiny), TŘI, ČTYŘI.
+- Hotovo: úvod, JEDNA, DVĚ, TŘI, ČTYŘI. Všechny prošly redakčním přepisem (stavba scén, expozice do dialogů, škrty opakování). Mají teď 4 700–5 800 slov místo plánovaných 7–8 tisíc. Další kapitoly psát v tomto úspornějším stylu, nebo rozsah v oddíle 3 upravit.
 - Další na řadě: PĚT (Soud a Noc rudých hřebenů).
 - Po každé kapitole aktualizovat `text/denik-kontinuity.md`.

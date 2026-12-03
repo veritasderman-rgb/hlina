@@ -2,99 +2,97 @@
 
 ## NARINOVA TŘÍSKA
 
-Na okamžik bylo v kotlině takové ticho, že Felix slyšel, jak v dohasínající hranici praská Thanquolova kost.
+V dohasínající hranici praskla kost. V kotlině bylo takové ticho, že to slyšeli všichni.
 
-Nikdo se nehýbal. Tilejští pikenýři, kteří až do té chvíle s viditelnou úlevou sbírali své mrtvé a hádali se o to, komu připadnou boty padlých, ztuhli s rukama plnýma cizích věcí. Kuno Fassbinder, kterému ranhojič právě vymýval ránu na čele pálenkou, přestal klít uprostřed slova. Estaliánský seržant Baltasar zvedl hlavu od svých mrtvých. A trpaslíci z Karak Izoru, kteří stáli kolem Staré kovadliny, se na sebe podívali s výrazem lidí, kteří právě zjistili, že se ocitli na svatbě, kde nevěsta nenávidí ženicha, a že už je pozdě odejít.
+Tileánci, kteří se do té chvíle hádali, komu připadnou boty padlých, ztuhli s rukama plnýma cizích věcí. Kuno přestal klít uprostřed slova. Seržant Baltasar zvedl hlavu od svých mrtvých. Trpaslíci z Karak Izoru stáli kolem děla a tvářili se jako hosté na svatbě, kteří právě zjistili, že nevěsta nenávidí ženicha a že dveře jsou zamčené.
 
-Kirgi Narinsson stál dvacet kroků od nich ve sněhu, s rukou na topůrku válečného kladiva zastrčeného za opaskem, a čekal.
+Kirgi Narinsson čekal ve sněhu dvacet kroků od nich, s rukou na topůrku válečného kladiva za opaskem.
 
-Felix si ho pamatoval z hodovní síně Karak Hirnu, z té noci, která teď vypadala, jako by se stala před sto lety. Tehdy mu Kirgi připadal jako typický trpasličí tén, nafoukaný, paličatý a ochotný kvůli dva tisíce let starému ozdobnému talíři rozpoutat válku uprostřed války. Byl to tehdy trochu směšný stařík s bílým vousem jako zasněžené pole, který se rozčiloval nad tím, že Kamenokupci tvrdí, že štít byl dar, zatímco podle Železných kůží šlo o obchod za důlní práva, která nikdy nebyla předána. Felix se mu tehdy v duchu smál.
+Felix si ho pamatoval z hodovní síně Karak Hirnu. Tehdy mu připadal jako směšný stařík s vousem bílým jako zasněžené pole, který je ochoten kvůli dva tisíce let starému ozdobnému talíři rozpoutat válku uprostřed války. Rudl, bouchal do stolu a dokazoval, že štít byl zaplacen důlními právy, která nikdo nikdy nepředal. Felix se mu tehdy v duchu smál.
 
-Teď se mu nesmál. Kirgi byl pořád stejně starý a jeho vous byl pořád stejně bílý. Ale něco v něm se změnilo, nebo spíš něco z něj zmizelo. Všechna ta nafoukanost a nadutost, všechno to vychloubání a rozčilování. Zbyla jen kost a kámen a ty studené modré oči, ve kterých bylo něco, co Felix znal až příliš dobře. Viděl to už v mnoha očích, u mnoha otců, u mnoha matek, na mnoha bojištích a v mnoha vypálených vesnicích. Byl to pohled někoho, kdo pohřbil své dítě.
+Ten stařík byl pryč. Vous zůstal a oči zůstaly, ale všechno nafouknuté z něj někdo vypustil. Felix ten pohled znal. Vídal ho ve vypálených vsích, u lidí, kteří pochovali dítě.
 
-Za Kirgim stála jeho družina, asi dvacet trpaslíků v kroužkových košilích, se štíty na zádech, s helmami s nánosníky a s výrazy tak zachmuřenými, že by se vedle nich i Gotrek v nejhorší náladě zdál veselý. Většina nesla barvy Železných kůží, tmavě hnědou a bílou. Ale dva nebo tři z nich měli na štítech jinou runu, kterou Felix také poznal. Byla to runa Kamenokupců. A v čele té menší skupinky stál mladý trpaslík s černým vousem, krátce zastřiženými vlasy a s tváří tak strnulou nenávistí, že vypadal jako vytesaný.
+Za Kirgim stála dvacítka trpaslíků v kroužkových košilích, většina v hnědé a bílé. Tři měli na štítech jinou runu, runu Kamenokupců. V jejich čele stál mladík s černým vousem a krátce zastřiženými vlasy. Nenávist mu stáhla tvář tak, že vypadal jako vytesaný.
 
-Felix měl dojem, že ten obličej odněkud zná. Pak mu došlo, že ho nezná. Znal někoho, komu se podobal. Druric Brodigsson, tichý, chladný zvěd z Průsmyku černého ohně, který šel s nimi pod Karak Hirn, aby Gotreka „chránil“, dokud s ním nebude moci bojovat. Nakonec se obětoval na úzké skalní římse, přibitý ke stěně orčími skobami, aby ostatní mohli přejít. Tenhle mladík měl stejné černé vlasy, stejný tvar čelisti a stejný pohled.
+Felix měl dojem, že ho zná. Pak pochopil, že zná někoho jiného. Druric Brodigsson, tichý zvěd, který s nimi šel pod Karak Hirn, aby Gotreka „chránil“, dokud s ním nebude smět bojovat. Zůstal viset na úzké skalní římse, přibitý ke stěně orčími skobami, aby ostatní mohli přejít. Měl tutéž čelist.
 
-Gotrek se pomalu zvedl z kamene.
+Gotrek vstal z kamene. Šlo mu to ztěžka. Klouby na topůrku mu zbělely, když přenesl váhu na zraněnou nohu, ale narovnal se. Zakrvácený, zaprášený popelem a s hřebenem slepeným sněhem vypadal jako něco, co právě vylezlo z hrobu a nebylo spokojeno s tím, co venku našlo.
 
-Šlo mu to ztěžka. Felix viděl, jak trolobijci zbělely klouby na topůrku sekery, o kterou se opíral, a jak mu přes obličej přeběhl stín, když přenesl váhu na zraněnou nohu. Ale vstal a narovnal se v celé své nevelké výšce. Zakrvácený, zaprášený popelem, s novým šrámem přes hruď a s hřebenem slepeným krví a sněhem, vypadal jako něco, co právě vylezlo z hrobu a nebylo s tím spokojené.
+„Birri,“ řekl.
 
-Dlouho se na Kirgiho díval. Pak řekl:
+Kirgi přikývl. „Birri Birrisson. Mechanik. Pamatuješ si ho, trolobijce? Nechal jsi ho v kanálu pod Karak Hirnem, aby tam shnil. Tak jsi to prý řekl.“ Odplivl si do sněhu. „Neshnil. Pátý den po vašem odchodu vylezl ze stoky pod dolní branou. Vyhublý na kost, napůl šílený, mumlal o snech a zlatých obojcích. Stráže ho chtěly zabít jako zrádce. Gorril je zarazil. Chtěl vědět, co Birri viděl.“
 
-„Birri.“
+Felix si na Birriho vzpomínal až moc dobře. Hamnirův přítel z mládí. Naučil prince létat na gyrokoptéře a postavil mu tajnou dílnu, kde se dalo schovat před otcem. Potom nosil Spáčův nákrčník a stavěl pasti, ve kterých umírali jejich druhové. Řetěz ho stáhl do kanálu a Gotrek za ním do černé vody řekl, že doufá, že zrádce shnije dřív, než umře. Nikdo se nešel přesvědčit. Měli tehdy jinou práci.
 
-Nebyla to otázka. Kirgi přesto přikývl.
+A z kanálu se dalo vylézt jen jedním směrem. Kolem čedičové síně.
 
-„Birri Birrisson,“ řekl. „Mechanik. Pamatuješ si ho, trolobijce? Ten, kterého jsi nechal v kanálu pod Karak Hirnem, aby tam shnil, jak jsi sám řekl.“ Kirgi si odplivl do sněhu. „Neshnil. Pět dní po tom, co jste odešli, vylezl ze stoky pod dolní branou. Byl vyhublý na kost a napůl šílený a mumlal o snech a zlatých obojcích. Strážní ho chtěli zabít jako zrádce, protože všichni věděli, co dělal pro tu… věc dole. Ale Gorril je zarazil. Chtěl vědět, co Birri viděl.“
+„Viděl to,“ řekl Kirgi. „Krčil se v postranní chodbě a díval se dolů do té svatyně. Viděl, jak princ zabil Galina Olifssona.“ Černovousý mladík za ním sebou trhl. „Viděl, jak ses s princem bil. Jak jsi ho srazil na zem a strhl mu ten prokletý obojek. A viděl, co jsi udělal potom.“
 
-Felix ucítil, jak se mu podlamují kolena, a nebylo to věkem.
+Hlas se mu nezvedl ani o tón. Jen ruka na kladivu zbělela.
 
-*Birri.* Pamatoval si ho. Starý mechanik a Hamnirův přítel z mládí, ten, kdo Hamnira kdysi naučil létat na gyrokoptéře a postavil mu tajnou dílnu, kam se princ chodil schovávat před otcem. Ten, kdo potom padl do otroctví Spáče a nosil jeho nákrčník. Ten, kdo stavěl pasti, v nichž umírali jejich druhové. Pamatoval si, jak ho řetěz stáhl do kanálu, jak zmizel v černé vodě a jak se Gotrek díval za ním a řekl, že doufá, že ten zrádce shnije dřív, než umře. Nikdo se tehdy nepodíval, jestli opravdu umřel. Nikdo se nevrátil a nezkontroloval to. Měli toho tolik jiného na práci. A Felix teď pochopil, s chladnou, nevolnou jistotou, že když Birri utekl z kanálu, musel nejdřív projít místy, odkud mohl vidět do čedičové síně.
+„Ležel beze zbraně, trolobijce. Bez obojku. Princ Karak Hirnu. Tvůj pokrevní bratr. A tys mu zaťal sekeru do hrudi.“
 
-„Viděl to,“ řekl Kirgi, jako by Felixovi četl myšlenky. „Viděl všechno. Schovával se v postranní chodbě a díval se dolů, do té černé svatyně. Viděl, jak princ zabil Galina Olifssona.“ Mladý černovousý Kamenokupec za ním sebou trhl, jako by ho někdo udeřil. „Viděl, jak ses s princem bil. Viděl, jak jsi ho srazil na zem a strhl mu ten prokletý obojek z krku. A viděl, co jsi udělal potom.“
+Nikdo nepromluvil.
 
-Kirgiho hlas se nezměnil. Zůstal tichý, rovný a studený. Ale ruka na topůrku kladiva se mu sevřela tak, že kůže na kloubech zbělela jako jeho vous.
+„Bratrovrah,“ procedil černovousý mladík.
 
-„Ležel bezbranný, trolobijce. Bez zbraně, bez obojku. Byl to princ Karak Hirnu, syn tvého přítele, tvůj vlastní pokrevní bratr. A ty jsi mu zaťal sekeru do hrudi.“
+Řekl to skoro šeptem. Gotrekovi při tom slově ztuhla ramena. Včera, když Bardin mluvil o Sigmarovi a rohu, je svěsil. Teď je držel, jako když člověk čeká ránu a ona přijde z jiné strany.
 
-Nikdo nepromluvil. Felix měl dojem, že i vítr v průsmyku zmlkl.
+Nepopřel to. Neřekl nic. Stál a díval se Kirgimu do očí.
 
-„*Bratrovrah,*“ procedil mladý Kamenokupec mezi zuby.
+Felix to nevydržel.
 
-Bylo to jen jedno slovo, řečené tiše, téměř šeptem. Ale Felix viděl, jak se Gotrekova ramena pod tím slovem sevřela. Nebylo to shrbení jako tehdy, když Bardin mluvil o Sigmarovi a rohu. Bylo to spíš ztuhnutí, jako když člověk čeká ránu a ta rána nakonec přijde odjinud, než čekal.
-
-Gotrek to slovo nepopřel. Nepohnul se a nic neřekl. Jen stál a díval se Kirgimu do očí.
-
-A Felix to nevydržel.
-
-„Neměl na výběr,“ vyhrkl a udělal krok dopředu. „Ten obojek… Spáč… Hamnir už nebyl sám sebou, už nebyl… Viděli jsme ty ostatní, Démantokovy, viděli jsme, co z nich zbylo, když jsme je osvobodili, Kirgi, nebyli to už trpaslíci, byli to…“
+„Neměl na vybranou!“ Udělal krok dopředu. „Ten obojek… Hamnir už nebyl sám sebou. Viděli jsme Démantokovy, když jsme je osvobodili, viděli jsme, co z nich zbylo, nebyli to už trpaslíci, byli…“
 
 „Nemluv za mě, človíčku.“
 
-Gotrek to řekl tiše a ani se na Felixe nepodíval. Ale bylo v tom něco, co Felixe zarazilo uprostřed věty, jako by narazil do zdi.
+Gotrek to řekl tiše a ani se neohlédl. Felix zmlkl, jako by vrazil do zdi.
 
-Kirgi přesunul pohled na Felixe. Chvíli se na něj díval, a Felix měl zase ten nepříjemný pocit, jako by ho probodl rampouchem.
+Kirgi si ho změřil.
 
-„Ty,“ řekl Kirgi. „Ty jsi ten člověk. Přítel trpaslíků.“ Slova *přítel trpaslíků* vyslovil se zvláštní, kyselou pečlivostí, jako by držel v ústech něco, co se zkazilo. Pak sáhl za opasek a vytáhl složený kus pergamenu, zapečetěný voskem s otiskem runy Karak Hirnu, rohu přes kamennou bránu. Natáhl ruku a podal ho Felixovi. „Gorril, syn Grimův, správce Karak Hirnu do návratu krále, ti posílá tohle. Řekl mi, ať ti to dám do vlastních rukou. Nevím, co v tom stojí. Neptal jsem se.“
+„Ty,“ řekl. „Ty jsi ten člověk. Přítel trpaslíků.“ Ta dvě slova vyslovil pečlivě a kysele. Pak sáhl za opasek a vytáhl složený pergamen s pečetí Karak Hirnu, rohem nad kamennou bránou. „Gorril, syn Grimův, správce pevnosti do návratu krále, ti posílá tohle. Do vlastních rukou. Co v tom stojí, nevím. Neptal jsem se.“
 
-Felix pergamen převzal. Prsty mu trochu ztuhly a dlouho mu trvalo, než rozlomil pečeť. Písmo bylo hranaté, pečlivé a trochu neobratné, jak to bývá u trpaslíků, kteří lidským písmem píší jen zřídka a neradi. Felix ho přečetl jednou, a pak ještě jednou, protože napoprvé nemohl uvěřit, že to tam opravdu stojí.
+Felix si list vzal. Prsty měl zkřehlé a s pečetí zápasil déle, než bylo důstojné. Písmo uvnitř bylo hranaté a neobratné. Tak píší trpaslíci, když musí lidskými literami.
 
 *Herr Felixi Jaegere, Příteli trpaslíků,*
 
-*ten titul ti dal Gotrek Gurnisson a já jsem ho uznal, protože jsem ti věřil. Stál jsi nad tělem mého bratrance a díval ses mi do očí a řekl jsi mi, že padl hrdinsky v boji s orky. Já jsem ti poděkoval. Celý Karak Hirn ti poděkoval. Pili jsme na tvé zdraví.*
+*ten titul ti dal Gotrek Gurnisson a já ho uznal, protože jsem ti věřil. Stál jsi nad tělem mého bratrance, díval ses mi do očí a řekl jsi mi, že padl hrdinsky v boji s orky. Poděkoval jsem ti. Celý Karak Hirn ti poděkoval. Pili jsme na tvé zdraví.*
 
-*Birri říká, že můj bratranec měl na krku tu zlatou věc. Možná ano. Možná jsi lhal, abys mě ušetřil bolesti. Pokud je to tak, jsi hlupák, Felixi Jaegere, a nerozumíš trpaslíkům, ať jsi s nimi chodil jakkoli dlouho. Trpaslík chce pravdu, i kdyby ho měla zabít. Lež je pro nás horší než rána. Rána se zahojí.*
+*Birri říká, že můj bratranec měl na krku tu zlatou věc. Možná ano. Možná jsi lhal, abys mě ušetřil. Jestli je to tak, jsi hlupák, Felixi Jaegere, a nerozumíš trpaslíkům, ať jsi s nimi chodil sebedéle. Trpaslík chce pravdu, i kdyby ho měla zabít. Lež je pro nás horší než rána. Rána se zahojí.*
 
 *Nevím, jestli tě mám nenávidět, nebo litovat. Ještě jsem se nerozhodl. Až se rozhodnu, dám ti vědět.*
 
 *Gorril, syn Grimův*
 
-Felix pomalu složil pergamen a zastrčil ho do kabátce. Ruce se mu přitom třásly tak, že mu to trvalo déle, než by mělo. Cítil, jak mu hoří tváře, a pod tím pálením, hluboko, ještě něco jiného, chladnějšího a těžšího. Bylo to, jako by mu někdo do žaludku položil kámen.
+Přečetl to dvakrát. Podruhé hlavně proto, aby nemusel zvednout hlavu.
 
-*Lež je pro nás horší než rána.* Věděl to přece. Za dvacet let s Gotrekem to musel vědět. Trpaslíci nelžou, nebo aspoň ne tak, jak lžou lidé, ne z laskavosti, ne pro útěchu, ne aby ušetřili bolest. A on přesto stál nad Hamnirovým tělem a vymýšlel hrdinskou smrt s orky, s pokřikem klanu na rtech, jako by psal další scénu pro nějaké altdorfské divadlo, a byl na sebe ještě trochu hrdý, jak přesvědčivě to znělo.
+Hořely mu uši. Dvacet let chodil s trpaslíkem, který nelže, a když na to přišlo, postavil se nad mrtvého prince a složil mu hrdinskou smrt jako třetí dějství pro altdorfské divadlo. A nejhorší bylo, že si tehdy všiml, jak dobře to zní.
 
-Podíval se na Gotreka. Trolobijce se na něj nedíval. Díval se pořád na Kirgiho.
+Složil dopis a zastrčil ho do kabátce. Napoprvé netrefil.
 
-„A Narin?“ řekl Kirgi. Řekl to tiše a poprvé se mu v hlase něco zachvělo. „Gorril mi řekl, že padl s orky. Že to bylo hrdinsky. Je to taky lež, trolobijce? Nebo aspoň tohle je pravda?“
+„A Narin?“ zeptal se Kirgi.
 
-Gotrek dlouho nic neříkal. Pak sáhl rukou k opasku, k malému koženému váčku, který tam nosil od Karak Hirnu a ze kterého, jak Felix věděl, nikdy nic nevytáhl. Rozvázal ho neohrabanými, zkřehlými prsty a vytáhl z něj kousek zuhelnatělého dřeva, ne delší než prst. Byl černý, ohořelý a na jedné straně ještě nesl stopu staré pozlacené řezby.
+Poprvé se mu zachvěl hlas.
 
-Kirgi na to zíral. Jeho tvář se nepohnula, ale Felix viděl, jak se mu zúžily oči.
+„Gorril mi řekl, že padl s orky. Hrdinsky. To je taky od něho?“ Kývl hlavou k Felixovi a nepodíval se na něj. „Nebo je aspoň tohle pravda, trolobijce?“
 
-Gotrek k němu dokulhal. Zastavil se dva kroky od něj, natáhl ruku s třískou na otevřené dlani a promluvil. Mluvil pomalu a zřetelně, jako by recitoval. Felix pochopil, že trolobijce si ta slova pamatuje přesně. Že si je celé ty tři týdny opakoval, aby žádné nezapomněl.
+Gotrek sáhl k opasku. Visel mu tam kožený váček, který nosil od Karak Hirnu a ze kterého před Felixem nikdy nic nevytáhl. Rozvázal ho neohrabanými prsty a vyndal kousek zuhelnatělého dřeva, ne delší než prst. Na jedné straně se ještě leskl zbytek pozlacené řezby.
 
-„Padl s orky,“ řekl Gotrek. „To je pravda. Ork, kterého ta věc dole ovládala, ho udeřil palcátem do hrudi, když ten ork bil mě. Narin mu předtím rozdrtil žebra sekerou. Byla to dobrá rána. Já bych ji neudělal líp.“ Odmlčel se. „Ještě chvíli žil. Řekl, že se mu to nakonec přece jen podařilo. Že unikl tomu, aby se stal ténem. Že unikl své ženě a manželskému loži.“
+Kirgimu se zúžily oči.
 
-Někdo z Kirgiho družiny se tlumeně uchechtl a hned zmlkl. Kirgi se ani nepohnul.
+Gotrek k němu dokulhal. Zastavil se dva kroky před ním a nastavil třísku na otevřené dlani.
 
-„Řekl,“ pokračoval Gotrek, „ať řeknu otci, že lituje, že mu nedal dědice. ‚Ale ne moc.‘ To řekl. A zasmál se tomu, i když mu přitom z úst tekla krev.“ Gotrek trochu zvedl ruku s třískou. „Pak vytáhl tohle z vousů. Řekl, ať ti to vrátím. A ať ti vyřídím, že ti v boji se mnou přeje hodně štěstí.“
+„Padl s orky,“ řekl. „To je pravda. Bil se vedle mě a bil se dobře.“ Mluvil pomalu, slovo za slovem. Felix pochopil, že si to trolobijce tři týdny přeříkával, aby nic nevypadlo. „Než umřel, vytáhl tohle z vousů. Řekl, ať ti to vrátím. Ať ti vyřídím, že lituje, že ti nedal dědice. ‚Ale ne moc.‘ Tak to řekl.“
 
-Kirgi Narinsson se díval na třísku na Gotrekově dlani. Díval se na ni dlouho, tak dlouho, že Felix začal slyšet vlastní srdce. Pak pomalu, velmi pomalu natáhl ruku a vzal si ji. Sevřel ji v pěsti a přitiskl si pěst k hrudi, tam, kde měl na kroužkové košili vyšitou runu svého klanu.
+Někdo z družiny se uchechtl a honem zmlkl.
 
-Neřekl nic. Jeho tvář zůstala tvrdá jako kámen. Ale Felix viděl, jak se mu po bílém vousu skutálela jedna jediná slza a zmizela v něm jako kapka deště ve sněhu.
+„A že ti v boji se mnou přeje hodně štěstí.“
 
-„Paličatý blázen,“ řekl Kirgi nakonec chraplavě. „Vždycky to byl paličatý blázen. Po matce.“
+Kirgi se díval na třísku. Felix slyšel vítr v průsmyku a vlastní srdce. Potom stařec natáhl ruku, vzal si ten kousek dřeva, sevřel ho v pěsti a pěst si přitiskl na prsa, na vyšitou runu klanu.
+
+Tvář se mu nepohnula. Do vousu mu sjela jedna slza a ztratila se v něm.
+
+„Paličatý blázen,“ řekl chraplavě. „Odjakživa. Po matce.“
 
 „Říkal jsem mu, ať s námi nechodí,“ řekl Gotrek.
 
@@ -102,308 +100,352 @@ Neřekl nic. Jeho tvář zůstala tvrdá jako kámen. Ale Felix viděl, jak se m
 
 * * *
 
-To, co následovalo, by Felix ještě před pár lety považoval za směšné. Teď, po dvaceti letech mezi trpaslíky, to považoval jen za nevyhnutelné.
+Co následovalo, by Felix před lety považoval za směšné. Po dvaceti letech mezi trpaslíky to považoval za nevyhnutelné.
 
-Kirgi Narinsson se zhluboka nadechl, otevřel oči a byl to zase tén klanu Železných kůží, tvrdý a formální. Pak vytáhl z opasku válečné kladivo, podržel ho před sebou oběma rukama, topůrkem dolů, jak se to při takových příležitostech zjevně dělá, a řekl hlasem, který se nesl celou kotlinou:
+Kirgi se nadechl, otevřel oči a byl z něj zase tén. Vytáhl kladivo, postavil si ho před sebe topůrkem dolů a spustil hlasem pro celou kotlinu:
 
-„Gotreku, synu Gurniho. Já, Kirgi, syn Narinův, tén klanu Železných kůží, prohlašuji před svými předky a před tvými, před Grungnim a Grimnirem a Valayou, že mezi mnou a tebou je zášť. Zášť za mého syna Narina, který padl ve tvé družině. Zášť za Hamnira, prince Karak Hirnu, který padl tvou rukou. A zášť za lež, kterou jsi nám nechal říct.“ Na okamžik se odmlčel. „Ta zášť je zapsána v knize mého klanu a lze ji smýt jen krví. Tvou, nebo mou.“
+„Gotreku, synu Gurniho. Já, Kirgi, syn Narinův, tén klanu Železných kůží, prohlašuji před svými předky i před tvými, před Grungnim, Grimnirem a Valayou, že mezi mnou a tebou je zášť. Za mého syna Narina, který padl ve tvé družině. Za Hamnira, prince Karak Hirnu, který padl tvou rukou. A za lež, kterou jsi nám nechal říct. Je zapsána v knize mého klanu a smýt ji lze jen krví. Tvou, nebo mou.“
 
-„A mou,“ řekl mladý černovousý Kamenokupec a udělal krok dopředu. „Já, Thrund Brodigsson, synovec Ulfgarta Haginskarla, ténu klanu Kamenokupců, a bratr Drurika Brodigssona, který padl ve tvé družině, a bratranec Galina Olifssona, kterého zabil princ, když už byl ve tvé moci, prohlašuji totéž. Jménem svého strýce a svého klanu.“
+„A mou.“ Černovousý mladík vykročil dopředu. „Já, Thrund Brodigsson, synovec Ulfgarta Haginskarla, téna Kamenokupců, bratr Drurika Brodigssona, který padl ve tvé družině, a bratranec Galina Olifssona, kterého zabil princ, když už jsi ho měl hlídat ty, prohlašuji totéž. Za svého strýce a za svůj klan.“
 
-Bratr, ne bratranec, pomyslel si Felix. Proto ta podoba.
+Bratr. Proto ta čelist.
 
-Gotrek se na ně dlouho díval. Pak pomalu, téměř obřadně, zvedl sekeru a postavil ji před sebou, topůrkem do sněhu, stejně jako Kirgi držel své kladivo.
+Gotrek zvedl sekeru a postavil ji před sebe do sněhu stejně, jako Kirgi držel kladivo.
 
 „Přijímám,“ řekl. „Obě.“
 
-Bylo to všechno. Jen to jediné slovo. Ale trpaslíci za Kirgim se pohnuli, zamumlali a několik jich sevřelo zbraně. Felix poznal, že pro ně to slovo znamená víc, než si on dokázal představit.
+Mezi trpaslíky to zašumělo. Několik jich sevřelo zbraně. Felix z toho pochopil jen tolik, že to slovo pro ně váží víc, než kolik on sám umí odhadnout.
 
-„Tak tedy,“ řekl Thrund a sáhl po sekeře, kterou měl zavěšenou na zádech. „Teď. Tady. Nebudu čekat, až…“
+„Tak tedy.“ Thrund sáhl přes rameno po sekeře. „Teď. Tady. Nebudu čekat, až…“
 
 „Ne,“ řekl Kirgi.
 
-„Strýc Ulfgart řekl, že…“
+„Strýc Ulfgart řekl…“
 
-„Strýc Ulfgart tu není,“ řekl Kirgi a ani se na mladíka neotočil. „Já jsem tady. A nebudu bojovat s kulhajícím.“ Podíval se dolů na Gotrekovu nohu, na krvavou stopu, kterou trolobijce za sebou nechával ve sněhu. „Žádný trpaslík z mého klanu nebude moci říct, že jsem svou zášť vyřídil s trpaslíkem, který sotva stojí. Až budu bojovat s Gotrekem Gurnissonem, chci ho mít celého.“
+„Strýc Ulfgart tu není. Já tu jsem. A s kulhajícím se bít nebudu.“ Kirgi sjel pohledem po červené čáře, kterou za sebou Gotrek nechal ve sněhu. „Nikdo z mého klanu nebude vyprávět, že jsem svou zášť vyřídil s trpaslíkem, který sotva stojí. Až se s ním budu bít, chci ho celého.“
 
-„A navíc,“ ozval se třetí hlas, tenký a trochu vrzavý, „by to podle zákona ani nešlo.“
+„A krom toho,“ ozval se tenký vrzavý hlas, „by to podle zákona ani nešlo.“
 
-Všichni se otočili. Z Kirgiho družiny se dopředu prodral trpaslík, kterého Felix do té chvíle přehlédl, protože byl menší než ostatní a schoulený do obrovského pláště z medvědí kůže. Byl starý. Felix by ani nedokázal odhadnout, jak starý, ale tak staré trpaslíky viděl jen zřídka, a pokaždé to byli Dlouhovousí v nějaké síni předků, kteří vypadali, jako by se už napůl proměnili v kámen. Měl dlouhý, úplně bílý vous, který mu splýval až ke kolenům a byl na několika místech sepnutý stříbrnými sponami. V rukou nesl tlustou, v kůži vázanou knihu s okovanými rohy a se železným zámkem. Na nose mu seděly brýle s kulatými skly, silnými jako dno láhve, a za nimi mrkaly malé, chytré, vlhké oči.
+Z družiny se dopředu protlačil trpaslík, kterého Felix do té chvíle přehlédl, protože byl menší než ostatní a ztrácel se v plášti z medvědí kůže. Byl starý. Tak staré trpaslíky Felix vídal jen v síních předků, kde sedí Dlouhovousí a z poloviny už jsou z kamene. Bílý vous mu sahal ke kolenům a držely ho v něm stříbrné spony. V náručí nesl tlustou knihu vázanou v kůži, s okovanými rohy a se železným zámkem. Brýle měl silné jako dna lahví.
 
-„Orri Šedovous,“ představil ho Kirgi s náznakem netrpělivosti, jakou mladší členové rodiny projevují k přespříliš učenému dědečkovi. „Strážce knihy zášti našeho klanu.“
+„Orri Šedovous,“ řekl Kirgi tónem, jakým se v rodinách představuje příliš učený dědeček. „Strážce knihy zášti našeho klanu.“
 
-„Sedm set let,“ řekl Orri a se zjevným uspokojením si poklepal na knihu. „Sedm set let, pane Kirgi. A za tu dobu jsem neviděl, že by někdo porušil zákon o zášti s trolobijcem, a nehodlám to vidět ani teď, když už mám skoro na kahánku.“ Otočil se ke Gotrekovi a uklonil se mu, překvapivě hluboce. „Synu Gurniho. Ty víš, co říká zákon, nebo ne?“
+„Sedm set let, pane Kirgi.“ Orri si spokojeně poklepal na desky. „Sedm set let, a neviděl jsem, aby někdo porušil zákon o zášti s trolobijcem. Nehodlám to vidět ani teď, když už mám na kahánku.“ Uklonil se Gotrekovi, kupodivu hluboko. „Synu Gurniho. Ty zákon znáš.“
 
 Gotrek mlčel.
 
-„Ty to víš,“ odpověděl si Orri sám a otočil se k Thrundovi, který se mračil jako bouřkový mrak. „Ale ty ne, holobrádku, tak poslouchej. Trolobijce je pro svůj lid mrtvý. Ve chvíli, kdy si oholí hlavu a složí přísahu, umírá pro klan, pro rodinu, pro své předky. Jeho jméno se ze záznamů klanu nevymazává, ale přestává se do nich psát. Rozumíš? Zášť proti mrtvému je jako zášť proti kameni. Můžeš do něj bít, jak dlouho chceš, ale nikdo ti to nezapíše jako zaplacené.“
+„Znáš,“ odpověděl si Orri. „Ale tady holobrádek ne, tak ať poslouchá. Trolobijce je pro svůj lid mrtvý. Jak si oholí hlavu a složí přísahu, umřel klanu, rodině i předkům. Jeho jméno se ze záznamů neškrtá, jen se do nich přestane psát. A zášť proti mrtvému je jako zášť proti balvanu. Můžeš do něj bušit, jak dlouho chceš, a nikdo ti to nezapíše jako splacené.“
 
-„Takže ho nechám jen tak jít?“ vyštěkl Thrund.
+„Takže ho mám nechat jít?“ vyštěkl Thrund.
 
-„To jsem neřekl.“ Orri zvedl prst, tenký a zkroucený jako kořínek. „Zákon říká, že zášť proti trolobijci může rozsoudit jen jeho přísaha. A jeho přísaha patří Grimnirovi. Takže zášť proti trolobijci se rozsuzuje u Grimnirovy svatyně v Karak Kadrinu, před králem trolobijců a před sloupem přísahy. Tam, a jen tam, se ze zášti proti mrtvému stává zášť, kterou lze smýt. Jinak je to jen vražda.“ Trochu pokrčil rameny pod medvědí kůží. „Tak to stojí v Knize, holobrádku, a v Knize to stojí dva a půl tisíce let. Nevymyslel jsem si to já.“
+„To jsem neřekl.“ Orri zvedl prst, tenký a zkroucený jako kořínek. „Trolobijcova přísaha patří Grimnirovi. Zášť proti němu se proto rozsuzuje u Grimnirovy svatyně v Karak Kadrinu, před králem trolobijců a před sloupem přísahy. Tam, a nikde jinde, se z ní stane zášť, kterou jde smýt. Všude jinde je to jen vražda.“ Pokrčil rameny pod medvědinou. „Tak to stojí v Knize dva a půl tisíce let, holobrádku. Já si to nevymyslel.“
 
-Thrund otevřel ústa, ale pak je zase zavřel. Kirgi se díval na Gotreka.
+Thrund otevřel ústa a zase je zavřel.
 
-„Karak Kadrin,“ řekl.
+„Karak Kadrin,“ řekl Kirgi.
 
-„Karak Kadrin,“ přisvědčil Gotrek. Řekl to s takovým zvláštním, tichým důrazem, že se na něj Felix ostře podíval. Na Gotrekově tváři nebyl vztek ani odpor. Byl tam spíš klid, takový zvláštní, zachmuřený klid, jaký Felix u něj viděl jen několikrát v životě, vždycky před bitvou, o které si trolobijce myslel, že bude jeho poslední.
+„Karak Kadrin,“ přisvědčil Gotrek.
 
-A Felixe najednou napadlo, s ostrou, nepříjemnou jistotou, že Gotrek tam chce jít. Že tam chce jít už dlouho, možná ještě před Kirgiho příchodem, a že teď, když mu k tomu Kirgi dal důvod, je za to skoro vděčný. Felix si nedokázal vysvětlit proč. Věděl jen, že je to tak.
+Felix se po něm ohlédl. Trolobijce to neřekl jako někdo, koho tam vlečou. Vztek v tom nebyl. Byl v tom klid, jaký na něm Felix viděl jen párkrát, vždycky před bitvou, o které si Gotrek myslel, že bude poslední.
 
-Vzpomněl si na to, co mu kdysi v Karak Kadrinu řekl starý Borek Vidlívous. V té pevnosti trolobijců stojí sloup přísahy a na něm jsou vyrytá jména všech trpaslíků, kteří tam složili přísahu. Gotrekovo jméno na něm není. Gotrek nikdy v Karak Kadrinu nebyl, svou přísahu složil někde jinde a nikomu neřekl kde. *Možná si tě Gotrek vybral jako pamětníka,* řekl tehdy Borek Felixovi, *protože ještě nevyryl své jméno do sloupu přísahy.*
+On tam chce, došlo Felixovi. Chtěl tam možná už dřív, než Kirgi zatroubil v průsmyku, a teď má konečně proč.
 
-Felix nevěděl, proč si na to vzpomněl právě teď. Ale ta vzpomínka mu přeběhla po zádech jako studený prst.
+Kdysi v Karak Kadrinu mu starý Borek Vidlívous vyprávěl o sloupu přísahy. Stojí v Grimnirově svatyni a je na něm vyryto jméno každého, kdo tam složil přísahu trolobijce. Gotrekovo tam není. Gotrek přísahal jinde a neřekl kde. *Možná si tě vybral za pamětníka právě proto,* řekl tehdy Borek, *že své jméno do sloupu ještě nevyryl.*
+
+Felix tomu tenkrát nerozuměl. Nerozuměl tomu ani teď. Jen mu poprvé připadalo, že by rozumět měl.
 
 * * *
 
-Rozloučení s kolonou bylo kratší, než by Felix čekal, a podivnější, než by si přál.
+Loučení s kolonou bylo krátké.
 
-Kapitán Varzi se rozhodl pokračovat na sever po silnici, přes Averland do Stirlandu a dál k Middenheimu, jak se zavázal ve smlouvě, za kterou mu, jak Felixovi s pohledem na svou zmrzačenou ruku svěřil, rozhodně neplatili dost. Estaliánci šli s ním. Seržant Baltasar se s Felixem rozloučil jen krátkým kývnutím, ale pak, už když odcházel, se otočil a řekl něco, čemu Felix nerozuměl. Teprve když Kuno přeložil, že to bylo „ať tvůj pán najde, co hledá“, pochopil, že to byla estaliánská forma požehnání. Felix nevěděl, jestli se má urazit, že Gotreka nazval jeho pánem, nebo poděkovat. Nakonec jen kývl.
+Kapitán Varzi se rozhodl pokračovat po silnici přes Averland a Stirland k Middenheimu, jak stálo ve smlouvě. Za tu mu, jak Felixovi sdělil s pohledem na obvázanou ruku, rozhodně nezaplatili dost. Estaliánci šli s ním. Seržant Baltasar Felixovi jen kývl. Po pár krocích se ale otočil a řekl něco ve své řeči.
 
-Kuno Fassbinder se s ním loučil déle.
+„Ať tvůj pán najde, co hledá,“ přeložil Kuno. „To se u nich říká místo sbohem. Aspoň myslím. Taky to může znamenat, že ti ukradli koně.“
 
-„Takže do hor, jo?“ řekl a zamračeně si prohlížel Kirgiho trpaslíky, kteří stáli opodál a s viditelnou netrpělivostí čekali, až si člověk dořekne, co má. „S partou trpaslíků, kteří chtějí zabít tvého kámoše, do pevnosti trpaslíků, kteří chtějí umřít. To zní jako velice rozumný plán, Jaegere. Opravdu. Kdybys mě potřeboval, budu v Middenheimu. Pokud tam ještě nějaký Middenheim bude, až tam dorazím.“
+Felix zvažoval, jestli se má urazit za toho pána. Nakonec seržantovi kývl taky.
 
-„Budu na tebe myslet,“ řekl Felix.
+Kuno se loučil déle. Mračil se přitom na Kirgiho trpaslíky, kteří opodál s okázalou trpělivostí čekali, až si lidé dopovídají.
 
-„To radši ne,“ řekl Kuno. „Kdo na mě myslí, ten obvykle přijde o peněženku.“ Usmál se těmi svými pouličními zuby, pak ale zvážněl a ztišil hlas. „Hele, Jaegere. Ta věc s tím princem. Nevím, co se tam stalo, a nechci to vědět. Ale vypadáš jako chlap, kterého to žere. A já ti řeknu jedno. Viděl jsem v Nulnu oběsit víc lidí, než kolik ty máš prstů na rukou a na nohou. Někteří z nich to udělali a někteří ne. A víš, co měli všichni společného?“
+„Takže do hor. S partou trpaslíků, co chtějí zabít tvého kamaráda, do pevnosti trpaslíků, co chtějí umřít.“ Posunul si na hlavě zbytek klobouku. „Zní to rozumně, Jaegere. Vážně. Kdybys mě potřeboval, budu v Middenheimu. Jestli ještě nějaký Middenheim bude, až tam dojdu.“
+
+„Budu na tebe myslet.“
+
+„To radši ne. Kdo na mě myslí, ten obyčejně zjistí, že mu chybí měšec.“ Zazubil se. Pak zvážněl a ztišil hlas, tentokrát doopravdy. „Hele. Ta věc s princem. Slyšel jsem to jako všichni a víc vědět nechci. Ale chodíš jako chlap, kterého to žere. Tak ti něco povím. V Nulnu jsem viděl oběsit víc lidí, než kolik máš prstů na rukou i na nohou. Někteří to udělali. Někteří ne. A víš, co měli společného?“
 
 „Co?“
 
-„Visí stejně.“ Kuno pokrčil rameny. „Takže se moc netrap tím, co je pravda. Trap se tím, co s tebou udělají.“
+„Viseli stejně.“ Kuno pokrčil rameny. „Tak se moc netrap tím, co je pravda. Trap se tím, co s tebou udělají.“
 
-S tím si nasadil na hlavu zbytek klobouku, hodil si dlouhou pušku přes rameno a vykročil za Tileánci, aniž by se ohlédl.
+Hodil si pušku přes rameno a vykročil za Tileánci. Neohlédl se.
 
-Felix se za ním díval a nevěděl, jestli se má smát, nebo ne. Nakonec se trochu zasmál. Byla to nejrozumnější rada, jakou za poslední tři týdny dostal, a přišla od zloděje s nastřiženým uchem.
+Felix se za ním díval a pak se zasmál, krátce a nevesele. Byla to nejrozumnější rada, jakou za tři týdny dostal, a dal mu ji zloděj s nastřiženým uchem.
 
-Bardin se svými trpaslíky z Karak Izoru se rozhodl pokračovat na sever také po silnici. Stará kovadlina by se do podzemních chodeb nevešla, a i kdyby se vešla, Bardin by ji tam nevzal, protože, jak prohlásil, „dělo patří pod nebe, ne pod kámen, kde nemá kam střílet“. Než ale odešel, přišel se svými devíti trpaslíky ke Gotrekovi. Všichni se postavili do řady a jako jeden muž sklonili hlavy, krátce a formálně, jak se trpaslíci klánějí někomu, koho uznávají.
+Bardin šel po silnici také. Stará kovadlina by se do podzemních chodeb nevešla, a i kdyby se vešla, nevzal by ji tam. „Dělo patří pod nebe,“ prohlásil. „Pod kamenem nemá kam střílet.“ Než odešel, přivedl svých devět trpaslíků ke Gotrekovi. Postavili se do řady a sklonili hlavy, krátce a najednou.
 
-„Trolobijce,“ řekl Bardin. „Nevím, co se stalo pod Karak Hirnem. Nejsem tén a nejsem strážce knihy a do cizích zášti mi nic není. Ale viděl jsem, jak jsi včera v noci bojoval s tou krysí věcí. Ať tě Grimnir najde, až budeš připravený.“
+„Trolobijce,“ řekl Bardin. „Co se stalo pod Karak Hirnem, nevím. Nejsem tén ani strážce knihy a do cizí zášti mi nic není. Ale viděl jsem, jak ses v noci bil s tou krysí zrůdou. Ať tě Grimnir najde, až budeš připravený.“
 
-Gotrek na něj chvíli hleděl. Pak kývl, krátce a stroze.
+Gotrek si ho prohlédl a kývl.
 
-„Ať tvé dělo nikdy nevybuchne, kanonýre,“ řekl.
+„Ať ti nikdy nevybuchne dělo, kanonýre.“
 
-Bardin se zatvářil, jako by mu někdo právě udělil vyznamenání. Pak se otočil, zavelel svým trpaslíkům a odpochodoval za ostatními. Dorn, ten mladý se zrzavými copánky, se ještě jednou ohlédl a zamával.
+Bardin se zatvářil jako někdo, komu připíchli na prsa řád. Zavelel a odpochodoval. Dorn, ten mladý se zrzavými copánky, se ještě ohlédl a zamával. Jeden ze starších ho za to plácl po přilbě.
 
-Felix vzpomínal, jak se mu kdysi zdálo, že trpaslíci nemají smysl pro city. Dnes věděl, že je mají, jen je drží zamčené v tak hlubokém sklepě, že se k nim jejich majitel sám musí dobývat s krumpáčem.
+Trpaslíci city mají, pomyslel si Felix. Jen je drží v tak hlubokém sklepě, že se k nim sami musí dobývat krumpáčem.
 
 „Kudy?“ zeptal se Kirgi, když osaměli.
 
-„Kamenný jazyk,“ řekl Orri Šedovous a ukázal svým zkrouceným prstem na sever. „Dvě míle odtud, kde se průsmyk zužuje. Tam je brána do undgrinu. Stará, ale funkční, aspoň byla, když jsem tudy šel naposledy.“
+„Kamenný jazyk.“ Orri ukázal zkrouceným prstem na sever. „Dvě míle odtud, kde se průsmyk zužuje. Je tam brána do undgrinu. Stará, ale dobrá. Aspoň byla, když jsem tudy šel naposled.“
 
 „A to bylo kdy?“ zeptal se Felix.
 
-Orri se zamyslel. „Za vlády krále Skorriho Mrzouta, myslím,“ řekl. „Nebo jeho otce. Tři sta let? Čtyři?“ Pokrčil rameny pod medvědí kůží. „Kámen se nemění tak rychle jako lidé, pane Jaegere. To je na něm to pěkné.“
+Orri se zamyslel. „Za krále Skorriho Mrzouta, řekl bych. Nebo za jeho otce. Tři sta let? Čtyři?“ Mávl rukou. „Kámen se nemění tak rychle jako lidé, Herr Jaeger. To je na něm to pěkné.“
 
 * * *
 
-Brána do undgrinu byla schovaná tak dobře, že by ji Felix sám nenašel, ani kdyby kolem ní chodil sto let.
+Bránu by Felix sám nenašel, ani kdyby kolem chodil sto let.
 
-Kamenný jazyk, ono zúžení průsmyku, kde podle Bardina před dvěma a půl tisíci lety skutečně stál Sigmar, byl jen holý, ledem pokrytý skalní výběžek, který vybíhal ze svahu jako jazyk obrovského kamenného zvířete. Orri k němu došel, chvíli si ho prohlížel přes ty své tlusté brýle a pak se dotkl skály na místě, které vypadalo úplně stejně jako všechna ostatní místa. Něco zamumlal v khazalidu. A pak, s hlubokým, skřípavým zvukem, jako když starý dědek vstává z postele, se kus skály posunul dovnitř a stranou a odhalil tmavý otvor. Byl tak nízký, že se do něj Felix musel sehnout skoro do pasu.
+Kamenný jazyk byl holý, zledovatělý výběžek skály. Orri k němu došel, chvíli po něm jezdil brýlemi a pak položil dlaň na místo, které vypadalo stejně jako všechna ostatní. Zamumlal něco v khazalidu. Skála zaskřípala jako dědek, který vstává z postele, kus se jí posunul dovnitř a stranou a odkryl otvor. Felix se do něj musel ohnout v pase.
 
-„Trpasličí míra,“ řekl Thrund s uspokojením, když viděl, jak se Felix ohýbá. Byla to první věta, kterou mladý Kamenokupec Felixovi věnoval, a Felix by si troufl tvrdit, že v ní byla škodolibost.
+„Trpasličí míra,“ poznamenal Thrund. Byla to první věta, kterou Felixovi věnoval, a škodolibost z ní kapala.
 
-„Ve vašich dveřích jsem si za ta léta rozbil hlavu tolikrát,“ řekl Felix, „že už mám na čele mozol. Ale děkuju za upozornění.“
+„Ve vašich dveřích jsem si rozbil hlavu tolikrát, že mám na čele mozol,“ řekl Felix. „Ale děkuju za upozornění.“
 
-Thrund si odfrkl a vešel dovnitř.
+Thrund si odfrkl a vešel první.
 
-Za úzkým vstupem se chodba rozšiřovala, nejdřív do předsíně, pak do schodiště, které se točilo dolů, dolů a dolů, kolem dokola, tak dlouho, že Felix po chvíli ztratil pojem o tom, jak hluboko už jsou. Trpaslíci rozsvítili lampy. Nebyly to obyčejné lampy s knotem a olejem, ale malé kovové válce, v nichž svítil jakýsi kámen. Světlo bylo studené, namodralé a stálé a nepotřebovalo vzduch. Felix takové lampy už viděl v Karak Hirnu a pořád ho fascinovaly, i když nikdy nepochopil, jak fungují. Když se kdysi zeptal Hamnira, princ mu se smíchem odpověděl, že je to tajemství Cechu mechaniků a že kdyby ho prozradil, musel by si oholit hlavu a jít hledat smrt, a pak dodal, že to stejně neví ani on.
+Za vstupem bylo schodiště. Točilo se dolů tak dlouho, že Felix přestal počítat otáčky a potom i stovky schodů. Trpaslíci rozsvítili lampy, kovové válce, ve kterých svítil kámen. Světlo bylo studené, namodralé a nemihotalo se. Felix se na ty lampy kdysi ptal Hamnira. Princ se zasmál a řekl, že je to tajemství Cechu mechaniků a že kdyby ho vyzradil, musel by si oholit hlavu a jít hledat smrt. Pak dodal, že to stejně neví.
 
-Na konci schodiště byla brána. Byla to obrovská, zdobená brána z černého kamene, dvakrát vyšší než Felix. Do jejího oblouku byla vytesaná řada trpasličích obličejů, přísných a vousatých, jejichž oči sledovaly každého, kdo pod nimi procházel. Za branou začínal undgrin.
+Dole stála brána z černého kamene, dvakrát vyšší než Felix. V jejím oblouku byla vytesaná řada vousatých tváří a všechny se mračily.
 
-Felix o undgrinu slyšel. Kdo putoval s trpaslíky, ten o něm slyšel dřív nebo později, protože trpaslíci o něm mluvili se stejnou směsí hrdosti a smutku, s jakou mluví o všem, co kdysi postavili a co jim potom vzali. Undgrin, Podzemní cesta, byla síť chodeb, tunelů a sálů, která kdysi, v dávných zlatých dobách trpasličí říše, spojovala všechny trpasličí pevnosti v Horách na konci světa od severu až po jih, tisíce mil pod zemí. Trpasličí karavany po ní kdysi táhly s pivem a zlatem, trpasličí vojska po ní pochodovala do válek, trpasličí poslové po ní běhali se zprávami, které se dostaly z jednoho konce říše na druhý za pár týdnů, zatímco nahoře by stejná cesta trvala půl roku. Pak přišla zemětřesení, pak orkové a goblini a pak skaveni, a undgrin se rozpadl na kusy. Většina z něj teď byla zasypaná, zatopená nebo obsazená věcmi, o kterých trpaslíci neradi mluvili. Ale některé úseky ještě fungovaly, ty, které trpaslíci s nesmírným úsilím udrželi. A jeden takový, jak ujišťoval Orri, vedl z Průsmyku černého ohně na sever, pod Horami na konci světa, až skoro ke Karak Kadrinu.
+Za ní čekal Felix tunel. Noru, kterou se trpaslíci protahují jako krtci.
 
-„Skoro?“ zeptal se Felix opatrně.
+Byla tam silnice. Čtyři vozy by po ní jely vedle sebe a strop byl tak vysoko, že na něj světlo lamp nedosáhlo. Po obou stranách stáli v řadách kamenní předkové s vousy až na zem a s rukama na topůrkách seker. V očních důlcích měli prázdné jamky.
 
-„Několik úseků je zasypaných,“ přiznal Orri. „Tam musíme nahoru a kus cesty po horách. Ale jinak je to krásná, bezpečná cesta.“
+„Bývaly tam drahokamy,“ řekl Orri, když si všiml, kam se Felix dívá. „V každém oku jeden. Grobi je vyloupali před osmi sty lety. Tenhle úsek jsme dobyli zpátky. Oči už ne.“
 
-Felix by o tom slově *bezpečná* mohl mít několik pochybností, protože za dvacet let viděl dost trpasličích podzemí, aby věděl, že slovo „bezpečné“ v nich znamená zhruba „tady vás pravděpodobně nic nesežere hned“. Nic ale neřekl.
+„Kam až to vede?“
 
-Undgrin byl obrovský. To byla první věc, která Felixe ohromila, když prošli branou a stanuli v hlavní chodbě. Čekal tunel, nízkou, stísněnou podzemní chodbu, kterou se trpaslíci prodírají jako krtci. Místo toho se před ním otevřela silnice, široká tak, že by po ní mohly vedle sebe jet čtyři vozy, a strop se klenul tak vysoko nad nimi, že ho světlo lamp nedosáhlo. Po obou stranách stály pilíře vytesané do podoby trpasličích předků, obrovské kamenné postavy s vousy až k zemi, s rukama složenýma na topůrkách seker. Dívaly se dolů na pocestné kamennýma očima, ve kterých kdysi zřejmě byly drahokamy, protože teď zůstaly jen prázdné jamky. Mezi pilíři byly do stěn vytesány výjevy z bitev, z kováren, z dolů, z hostin. Tisíce a tisíce postav, všechny pečlivě, s láskou vyřezané, a všechny se pomalu rozpadaly pod vrstvou prachu a plísně.
+„Kdysi všude, Herr Jaeger.“ Strážce knihy se rozešel a Felix s ním srovnal krok, protože pochopil, že odpověď bude delší. „Od Karak Ungoru na severu po Karak Zorn na jihu, pod celými Horami na konci světa. Karavana s pivem došla z Karaz-a-Karaku do Karak Kadrinu za tři týdny a nezmokla. Posel to uběhl za osm dní. Pak přišla zemětřesení. Pak grobi, pak krysy.“ Poklepal na knihu. „Půlku záští v téhle knize máme za undgrin. Co z něj zbylo, je zasypané, zatopené nebo v tom bydlí něco, o čem se před jídlem nemluví. Ale pár úseků držíme. Tenhle vede pod horami na sever skoro až ke Karak Kadrinu.“
 
-Bylo tam ticho. To byla druhá věc, kterou si Felix uvědomil. Takové ticho, jaké nikdy nezažil, ani v nejhlubších lesích, ani v nejopuštějších pustinách. Ticho, které mělo váhu, které tlačilo na uši, na hrudník a na mysl. Jejich kroky se v něm rozléhaly do dálky, odrážely se od pilířů a vracely se zkreslené a pozměněné, takže měl Felix chvílemi pocit, že za nimi někdo jde. Když se ale otočil, nebyl tam nikdo, jen tma a prach a kamenné tváře předků.
+„Skoro?“
 
-A bylo tam chladno, ne zima jako nahoře v průsmyku, ale chladno. Takové, které vychází z kamene samotného a proniká přes oblečení, přes kůži, až do kostí.
+„Na několika místech spadl strop. Tam vylezeme nahoru a kus cesty půjdeme po horách. Jinak je to pěkná, bezpečná cesta.“
 
-Šli celé dny.
+Felix znal trpasličí podzemí dost dlouho, aby věděl, že „bezpečná“ v něm znamená „pravděpodobně vás tu nic nesežere hned“. Nechal si to pro sebe.
 
-Felix brzy ztratil pojem o čase. V undgrinu nebyl den ani noc, jen tma a světlo lamp, a trpaslíci šli, dokud nebyli unavení, a spali, dokud se nevyspali, a jedli, když měli hlad, což bylo, jak Felix brzy zjistil, poměrně často. Odhadoval, že takových „dnů“ bylo osm nebo devět, možná deset. Několikrát museli vylézt nahoru, když byla cesta zasypaná, a projít kus po horách. Venku na ně pokaždé čekala oslňující bílá zima, vítr, který řezal do obličeje jako nůž, a výhled tak nádherný a tak děsivý zároveň, že se Felixovi pokaždé zatočila hlava. Hory na konci světa se táhly až k obzoru, vrchol za vrcholem, ledovec za ledovcem, a nikde nebylo vidět jediné lidské stavení, jediný kouř z komína, jedinou stopu, že tudy kdy prošel někdo jiný než oni. A pak zase dolů, do tmy, do ticha, do chladu.
+První den si hlavně zvykal na ticho. Mělo váhu. Kroky dvaceti trpaslíků se v něm odrážely od pilířů a vracely se pozměněné, takže se každou chvíli ohlížel, kdo jde za nimi. Nikdo. Jen prach a kamenné vousy.
 
-Cestou se Felix pomalu seznamoval se svými společníky. Nebo spíš oni se pomalu seznamovali s ním, s tou nedůvěřivou, opatrnou zdvořilostí, s jakou trpaslíci zacházejí s lidmi, o nichž si ještě nejsou jisti, jestli jsou užiteční, nebo jen otravní.
+Druhý den si zvykal na chlad. Mráz jako nahoře to nebyl. Zima tu šla z kamene, pomalu, a neodbytně lezla skrz podrážky.
 
-Kirgi s ním nemluvil vůbec. Šel vpředu, vedle Orriho, a Felix ho za celou cestu neslyšel promluvit víc než pár slov. Někdy v noci, když ostatní spali, ho Felix zahlédl, jak sedí stranou u lampy a v ruce otáčí Narinovu třísku, pořád dokola a dokola, jako by se snažil vyčíst z ní něco, co tam nebylo.
+Potom přestal dny počítat. V undgrinu nebylo ráno ani večer. Trpaslíci šli, dokud nebyli unavení, spali, dokud se nevyspali, a jedli, kdykoli měli hlad, což bylo častěji, než Felix čekal. Třikrát museli nahoru, protože cesta byla zasypaná. Pokaždé je oslepil sníh a vítr jim vzal dech. Hory se táhly k obzoru, hřeben za hřebenem, a nikde nebyl kouř ani střecha. Felixovi se z toho zatočila hlava pokaždé stejně a pokaždé byl skoro rád, když zase lezli do díry.
 
-Thrund Brodigsson s ním mluvil, ale Felix by byl raději, kdyby nemluvil. Mladý Kamenokupec měl zjevně pro každou příležitost připravenou urážku na lidi a jejich rasu. Lidé jsou slabí, lidé jsou hloupí, lidé smrdí, lidé žijí tak krátce, že si ani nestihnou zapamatovat vlastní předky, lidé stavějí domy, které spadnou dřív než jejich majitelé. Felix se zpočátku snažil odpovídat, pak se snažil neposlouchat, a nakonec zjistil, že ho to vlastně trochu baví, asi jako člověka baví štěkající pes, o kterém ví, že nekousne. Thrund přišel o bratra a o bratrance a za oba vinil Gotreka. A protože na Gotreka si netroufl, vybíjel si to na Felixovi. Felix to chápal. A po pravdě řečeno, kdyby byl na Thrundově místě, choval by se možná ještě hůř.
+Kirgi s ním nepromluvil. Šel vpředu vedle Orriho a za celý den řekl sotva pár slov. Když ostatní spali, sedával stranou u lampy a otáčel v prstech Narinovu třísku.
 
-Orri Šedovous byl jiný. Ten s Felixem mluvil rád a hodně, nejčastěji o zákonech, o zášti a o dějinách. Felix brzy zjistil, že když se Orriho na něco zeptá, musí si dobře rozmyslet, jestli chce slyšet odpověď, protože odpověď na jednoduchou otázku mohla trvat celé odpoledne. Pokud se tedy v undgrinu dalo mluvit o odpoledni. Orri mu vyprávěl o zášti mezi klanem Železných kůží a klanem Kamenokupců, o Druttiho štítu, o Gadridovi a Hulgirovi a o tom, kdo měl tehdy pravdu, a vyprávěl to s takovou nestranností, že Felix do konce nevěděl, na čí straně starý strážce knihy vlastně stojí. Vyprávěl mu o undgrinu, o tom, jak se stavěl a jak se ztrácel. Vyprávěl mu o tom, jak se píše kniha zášti, jakým inkoustem a jakým písmem, a proč se zášť nikdy nevymazává, jen se k ní připíše, že byla splacena.
+Thrund s ním mluvil a Felix by býval raději, kdyby mlčel.
 
-„A co Gotrek?“ zeptal se ho Felix jednou, když seděli u lampy a ostatní spali. „Co stojí v knize o něm?“
+„Je pravda, že lidé si nepamatují jméno vlastního pradědečka?“ zeptal se mladý Kamenokupec třetí den, tak nahlas, aby to slyšeli všichni.
 
-Orri si sundal brýle a začal je pomalu leštit cípem vousu. Bylo to gesto, které Felix už znal. Orri ho dělal vždycky, když potřeboval čas na rozmyšlenou.
+„Někteří ano.“
 
-„V naší knize?“ řekl nakonec. „Jen ta zášť, kterou vyhlásil pan Kirgi. A ta, kterou vyhlásil předtím, v hodovní síni, kvůli štítu. Nic víc.“ Nasadil si brýle zpátky. „V jiných knihách možná ano. Kdo ví. Já se do jiných knih nedívám, pane Jaegere. Mám dost práce s tou naší.“
+„A praprapradědečka?“
 
-„Ale víte něco,“ řekl Felix. Nebyl si jistý, proč to říká. Možná to bylo něco v Orriho hlase. „O tom, proč se stal trolobijcem.“
+„To už málokdo.“
 
-Orri se na něj dlouho díval přes ta svá tlustá skla.
+„Hm.“ Thrund pokýval hlavou, jako by se mu potvrdila dávná domněnka. „To je tím, že žijete tak krátce. Než se něco naučíte, jste mrtví. Proto vám taky padají domy.“
 
-„Vím jen to, co ví každý strážce knihy v Horách na konci světa,“ řekl nakonec pomalu. „Že kdysi, a na lidské poměry je to už hodně dávno, se v jednom údolí na severu stalo něco, o čem se nemluví. A že od té doby existuje stránka, kterou si strážci knih předávají z ruky do ruky a kterou nikdo nečte nahlas.“ Pokrčil rameny. „Víc nevím. A kdybych věděl, pane Jaegere, neřekl bych vám to. To není moje zášť. Ani vaše.“
+„Náš dům v Altdorfu stojí sto dvacet let,“ řekl Felix.
 
-A Felix se už nezeptal.
+„To říkám,“ řekl Thrund.
+
+Tak to šlo den co den. Lidé jsou slabí, lidé smrdí, lidé si pletou žulu s pískovcem. Felix nejdřív odpovídal, potom neposlouchal a nakonec zjistil, že ho to skoro baví, jako člověka baví pes, který štěká za plotem. Thrund přišel o bratra i o bratrance a za oba vinil Gotreka. Na Gotreka si netroufal. Felix byl po ruce. Na jeho místě by se Felix nejspíš choval hůř.
+
+Orri mluvil rád a o všem. Felix se brzy naučil rozmýšlet si otázky, protože odpověď na tu nejprostší mohla zabrat půl dne. Dozvěděl se, jakým inkoustem se píše kniha zášti a proč se zášť nikdy neškrtá, jen se k ní připíše, čím byla splacena. Dozvěděl se všechno o Druttiho štítu a ani po třech hodinách nepoznal, komu z obou klanů dává starý strážce za pravdu.
+
+Jednou, když seděli u lampy a ostatní spali, se zeptal:
+
+„A co Gotrek? Co o něm stojí v knize?“
+
+Orri si sundal brýle a začal je leštit cípem vousu. Dělal to vždycky, když potřeboval čas.
+
+„V naší? Zášť, kterou vyhlásil pan Kirgi v průsmyku. A ta dřívější, kvůli štítu. Nic víc.“ Nasadil si brýle. „V jiných knihách možná ano. Já do cizích knih nenahlížím, Herr Jaeger. Mám dost práce s naší.“
+
+„Ale něco víte. O tom, proč si oholil hlavu.“
+
+Nevěděl, proč to řekl. Snad kvůli tomu, jak dlouho Orri leštil.
+
+Strážce knihy si ho prohlížel přes tlustá skla.
+
+„Vím, co ví každý strážce knihy v těchhle horách,“ řekl nakonec. „Že se kdysi, na lidské počty hodně dávno, v jednom údolí na severu stalo něco, o čem se nemluví. A že od té doby existuje jedna stránka, kterou si strážci předávají z ruky do ruky a kterou nikdo nečte nahlas.“ Zvedl knihu z klína a přitiskl si ji k hrudi. „Víc nevím. A kdybych věděl, neřekl bych vám to. Není to moje zášť. Ani vaše.“
+
+Felix se neptal dál. Dlouho potom ale nemohl usnout.
 
 * * *
 
-Na desátý den, nebo co Felix považoval za desátý den, našli svatyni.
+Desátý den, nebo co Felix za desátý den považoval, našli svatyni.
 
-Byla to malá odbočka z hlavní silnice undgrinu, úzký výklenek ve skále s nízkým stropem. Na jeho konci stál oltář a nad ním socha. Felix ji poznal, i když ji nikdy předtím neviděl. Byl to trpaslík s hřebenem vlasů, nahý do pasu, s tělem pokrytým vyrytými tetováními, se dvěma sekerami v rukou a s výrazem tak divokým a nezkrotným, že se Felixovi při pohledu na něj zježily chlupy na zátylku. Grimnir, předek, který kdysi odešel na sever, do Pustin Chaosu, zavřít bránu, kterou Chaos vtrhl do světa, a už se nikdy nevrátil. Patron všech trolobijců.
+Byl to výklenek stranou silnice, nízký, s oltářem a se sochou. Felix ji poznal, ačkoli ji nikdy neviděl. Trpaslík nahý do pasu, s hřebenem, s tetováním vyrytým do kamene a se sekerou v každé ruce. Grimnir. Předek, který odešel na sever zavřít bránu, kterou do světa vtrhl Chaos, a nevrátil se. Patron trolobijců.
 
-„Grimnirův kámen,“ řekl Orri tiše. „Trolobijci, kteří jdou tudy na sever, se tu zastavují. Nechávají tu oběti. Pramen vousu, minci, kapku krve. Je to starý zvyk.“
+„Grimnirův kámen,“ řekl Orri tiše. „Trolobijci, co jdou tudy do Pustin, se tu zastavují. Nechají pramen vousu, minci, kapku krve. Starý zvyk.“
 
-Tentokrát tu ale oběti nenechal žádný trolobijce. Tentokrát byli oběťmi trolobijci sami.
+Dnes tu žádný trolobijce nic nenechal. Dnes tu leželi sami.
 
-Bylo jich pět. Leželi před oltářem v řadě, na zádech, s rukama složenýma na hrudi, jako by je někdo pečlivě uložil k věčnému spánku. Byli mrtví několik dní. V chladu undgrinu se jejich těla nerozkládala tak rychle jako nahoře, ale přesto už byla cítit nasládlým, těžkým pachem, který Felix znal z bojišť. Všichni byli trolobijci, poznal to podle tetování, podle jizev, podle zbraní, které jim ležely u nohou.
+Bylo jich pět. Leželi před oltářem v řadě, na zádech, s rukama složenýma na hrudi, uložení pečlivě jako ke spánku. V tom chladu se těla kazila pomalu, ale nasládlý pach už tu byl. Felix ho znal z bojišť. Podle tetování a jizev to byli trolobijci.
 
-Ale neměli hřebeny.
+Hřebeny neměli.
 
-Někdo jim je usekl. Ne ostříhal, ale usekl, i s kůží, takže na temeni každého z nich zela krvavá, zaschlá rána, holá kost obklopená cáry kůže. A na hrudi, přes všechna ta krásná, pečlivě vypracovaná tetování, přes runy a spirály a výjevy z bitev, měl každý z nich vyřezaný znak. Byl to hrubý, hluboký znak, vyrytý ostřím do živého masa, nebo možná do mrtvého, Felix doufal, že do mrtvého. Felix ho nepoznal. Byly to tři čáry, které se sbíhaly do jednoho bodu a pod ním se zase rozbíhaly, a celé to připomínalo stylizovanou lebku, nebo možná sekeru, nebo obojí najednou.
+Někdo jim je usekl i s kůží. Na temeni každého z nich zela zaschlá rána a v ní kost. A na hrudi, přes runy a spirály, které jim tatéři rok za rokem vpichovali do kůže, měl každý vyřezaný znak. Tři hluboké čáry, které se sbíhaly do jednoho bodu a pod ním se zase rozbíhaly. Felixovi to připomnělo lebku. Nebo sekeru.
 
-A na oltáři, pod sochou Grimnira, zasychala krev. Byla jí tam celá louže, tmavá, skoro černá, a z ní stékala po stranách oltáře v dlouhých, ztuhlých provazcích na zem. Soše Grimnira někdo urazil obě sekery, takže předek teď stál s prázdnýma rukama, zdviženýma do prázdna, jako by prosil o něco, co mu nikdo nedá.
+Na oltáři zasychala louže krve. Stekla po bocích kamene v dlouhých provazcích. A soše někdo urazil obě sekery. Grimnir stál se zdviženými pažemi a s prázdnýma rukama.
 
-Trpaslíci z Kirgiho družiny se zastavili na prahu svatyně. Felix viděl, jak se některým zachvěly ruce na zbraních, jak se jiní mimoděk dotýkali amuletů na krku, jak Thrund zbledl tak, že se jeho černý vous zdál ještě černější. Kirgi stál bez hnutí. Orri Šedovous si sundal brýle a nenasadil si je zpátky.
+Trpaslíci zůstali na prahu. Několik se jich dotklo amuletů na krku. Thrund zbledl, až mu vous zčernal. Orri si sundal brýle a tentokrát je neleštil.
 
-Gotrek prošel mezi nimi a poklekl k prvnímu z mrtvých.
+Gotrek prošel mezi nimi a klekl si k prvnímu mrtvému.
 
-Dlouho se na něj díval. Pak natáhl ruku a velmi jemně, jemněji, než by Felix kdy čekal od těch obrovských zjizvených prstů, se dotkl vyřezaného znaku na jeho hrudi. Felix viděl, jak mu z tváře mizí barva. Bylo to pomalé, ne náhlé zblednutí, spíš jako když se z vody pomalu vytrácí světlo, když zapadá slunce.
+Položil mu na hruď dva prsty, na ten vyřezaný znak, a Felix nikdy neviděl ty ruce dotknout se něčeho tak zlehka. Trolobijci se z tváře vytratila barva.
 
-„Khorne,“ řekl Gotrek tiše.
+„Khorne,“ řekl.
 
-Bylo to jen jedno slovo, ale trpaslíci za Felixem zalapali po dechu, jako by do svatyně udeřil blesk.
+Za Felixem někdo zalapal po dechu.
 
-„Krvavý bůh,“ zašeptal Orri. „Tady? V undgrinu? To není… to nemůže… Grimnirův kámen stojí tisíc let a nikdy…“
+„Krvavý bůh?“ Orrimu se třásl hlas. „Tady? Grimnirův kámen stojí tisíc let a nikdy…“
 
-„Orci,“ řekl Thrund hlasitě, příliš hlasitě, jako by se snažil přesvědčit sám sebe. „Nebo goblini. Nebo ti zatracení seveřané, ti, co Khornovi slouží. Proklouzli sem nějak shora a…“
+„Orkové,“ řekl Thrund. Příliš nahlas. „Nebo seveřani, ti, co mu slouží. Protáhli se sem odněkud shora a…“
 
-„Orci nesekají takhle čistě,“ řekl Gotrek a ani se neotočil. Ukázal na ránu na hlavě mrtvého trolobijce, tam, kde mu chyběl hřeben. „Podívej se, holobrádku. Jeden úder. Jeden. Rovně, čistě, bez zaváhání. Orci sekají jako řezníci, nebo jako ožralí dřevaři. Seveřané sekají, jako by sekali dříví. Tohle je jinak. Tohle je trpasličí sekera, v trpasličí ruce, a ta ruka věděla přesně, co dělá.“
+„Orkové nesekají čistě.“ Gotrek ukázal na ránu na temeni. „Pojď sem, holobrádku. Podívej se. Jeden úder. Rovně a bez zaváhání. Orkové sekají jako řezníci. Seveřani jako by štípali dříví. Tohle je trpasličí sekera v trpasličí ruce.“
 
-Ticho, které po těch slovech zavládlo, bylo horší než předtím.
+Thrund se nepohnul.
 
-„To není možné,“ řekl Kirgi pomalu. „Žádný trpaslík by nikdy… žádný trpaslík by nezabil trolobijce. Natož takhle. Natož tady, na Grimnirově kameni.“
+„To není možné,“ řekl Kirgi pomalu. „Žádný trpaslík by nezabil trolobijce. Ne takhle. Ne tady.“
 
-„Podívej se na zem,“ řekl Gotrek.
+„Podívej se na zem.“
 
-Podívali se. Prach na podlaze svatyně byl rozšlapaný, pošlapaný, rozrytý. Felix by v tom nic nevyčetl, ale trpaslíci se podívali a zbledli ještě víc. Byly tam stopy, spousty stop. A všechny, bez výjimky, byly stopami trpasličích bot. Těžkých, okovaných, se širokou patou, jaké nosí trpaslíci od jednoho konce Hor na konci světa ke druhému.
+Podívali se. Prach na podlaze byl rozdupaný. Felix by z něj nevyčetl nic, ale trpaslíci četli a šedli. Felixovi to nakonec ukázal Orri, třesoucím se prstem. Otisky okovaných bot se širokou patou. Všechny stejné. Stejné, jaké za sebou nechávala Kirgiho družina.
 
-„Kdo by zabíjel trolobijce?“ řekl Orri. Jeho vrzavý hlas se třásl. „Kdo by, ve jménu všech předků…“
+„Kdo by zabíjel trolobijce?“ zašeptal strážce knihy. „Kdo, ve jménu všech předků…“
 
-Gotrek se postavil. Pomalu, opatrně, se zraněnou nohou. Dlouho se díval na sochu Grimnira s uraženými sekerami, na krev na oltáři, na pět mrtvých s rozťatými lebkami. A když promluvil, jeho hlas byl tak tichý, že ho Felix sotva slyšel.
+Gotrek se zvedl. Díval se na sochu s prázdnýma rukama.
 
 „Ten, kdo jim bere hřebeny,“ řekl.
 
-* * *
-
-Pohřbili je, nebo spíš udělali to, co se s mrtvými trolobijci dělá, a Felix nikdy předtím nevěděl, jak to vypadá. Trolobijci nemají hroby. Jsou pro svůj lid mrtví od chvíle, kdy složí přísahu, a jejich skutečná smrt je jen formalita, uzavření něčeho, co začalo dávno předtím. Takže je nepohřbívají do země ani nespalují. Nechávají je ležet tam, kde padli, se zbraněmi v rukou, a jen jim zavřou oči. Pokud je někdo zná, vyryje jejich jména do kamene vedle nich.
-
-Nikdo je neznal. Ale Orri Šedovous si sedl na zem vedle nich a s trpělivostí, jaká se dá získat jen za sedm set let, prohlédl každého z nich. Zkoumal jejich tetování, jejich zbraně, jejich jizvy, jejich šperky v uších a v nose. A pak, jednoho po druhém, je pojmenoval. Tenhle je z Karak Kadrinu, podle té runy na rameni. Tenhle z Karak Varnu, tihle dva bratři z Karaz-a-Karaku a tenhle… u tohohle Orri dlouho mlčel a pak řekl jen „ze Zhufbaru“ a dál nic. Vyryl jejich přibližná jména a jejich pevnosti do kamene vedle oltáře. Nebyla to přesná jména, Orri to přiznal, ale lepší než nic, a předkové, jak řekl, poznají, o koho jde.
-
-Gotrek mezitím stál před sochou Grimnira. Felix ho chvíli pozoroval a pak si všiml, že trolobijce drží v ruce kousek kamene, úlomek jedné z uražených seker, který našel na podlaze. Otáčel ho v prstech, pořád dokola, stejně jako Kirgi otáčel Narinovu třísku. Pak ho položil zpátky do kamenné ruky sochy a zůstal stát.
-
-Felix k němu nepřišel. Za ta léta se naučil, kdy je lepší nechat Gotreka o samotě.
+Felix čekal, že k tomu něco dodá. Nedodal.
 
 * * *
 
-Té noci se poprvé za celou cestu sešli všichni u jedné lampy.
+Trolobijci nemají hroby, vysvětlil Felixovi Orri, zatímco se šoural od jednoho mrtvého k druhému. Pro svůj lid umřeli v den přísahy a to, co přijde potom, je už jen dokončení. Nechávají se ležet, kde padli, se zbraní v ruce. Zavřou se jim oči. A zná-li je někdo, vyryje vedle nich do kamene jejich jméno.
 
-Nikdo to nenavrhl a nikdo o tom nemluvil, ale nějak se to stalo. Možná to bylo tím, co viděli ve svatyni. Takové věci lidi sbližují, a trpaslíky zřejmě taky. Možná to bylo prostě tím, že jim bylo zima a lampa svítila jen jedna, protože kámen v ostatních pohasínal a Orri ho šetřil na horší časy. V každém případě seděli najednou všichni v kruhu kolem toho jediného studeného modrého světla. Kirgi, Orri, Thrund, Kirgiho trpaslíci, Gotrek a Felix, a nikdo nemluvil.
+Neznal je nikdo. Orri si k nim přesto sedl na zem a prohlížel jim tetování, zbraně a kroužky v uších tak důkladně, jak to umí jen někdo, kdo má za sebou sedm set let záznamů.
 
-Nakonec promluvil Kirgi.
+„Tenhle je z Karak Kadrinu. Ta runa na rameni, to je tamní tatér, znám jeho ruku. Tenhle z Karak Varnu. Tihle dva jsou bratři, podívejte se na uši. Karaz-a-Karak.“ U pátého mlčel dlouho. „Ze Zhufbaru,“ řekl potom a víc k němu neřekl.
 
-„Jak umřel?“ řekl. Nedíval se na Gotreka. Díval se do světla, na Narinovu třísku, kterou držel v ruce. „Myslím… celé. Od začátku. Chci to slyšet celé.“
+Vyryl vedle oltáře pět řádků. Jména nebyla přesná a přiznal to. „Předkové si to přeberou,“ řekl.
 
-Felix čekal, že Gotrek odmítne. Že zabručí něco o tom, že už to řekl, že nechce mluvit, že není vypravěč. Gotrek nikdy nemluvil o mrtvých. Za dvacet let Felix neslyšel, že by mluvil o kterémkoli ze svých mrtvých druhů. Ani o Snorrim Nosohryzovi, o kterém nevěděl, jestli ještě žije, ani o Varekovi, ani o trolobijcích, kteří padli v Praag.
+Gotrek zatím stál před sochou. Držel úlomek kamene, kus jedné z uražených seker, který sebral z podlahy, a otáčel ho v prstech. Stejně otáčel Kirgi třískou. Potom se natáhl a vložil úlomek soše zpátky do dlaně. Držel tam jen tak tak.
 
-Ale Gotrek promluvil.
+Felix za ním nešel. Za dvacet let se naučil poznat, kdy u toho být nemá.
 
-Vyprávěl to celé, od začátku. Vyprávěl, jak Narin poprvé přišel do jejich družiny v Karak Hirnu, s tou zatracenou třískou ve vousech a s úsměvem od ucha k uchu, a představil se jako Narin Blowhardsson, aby dráždil otce. Několik Kirgiho trpaslíků se při tom tlumeně zasmálo a Kirgi se zamračil, ale Felix viděl, že mu cuklo v koutku úst. Vyprávěl, jak Narin po celou cestu škádlil Drurika, jak mu říkal „bratranče“ a jak mu dokazoval, že Druttiho štít byl stejně jen ozdobný talíř, který po tisíc let visel na stěně a nikdo ho nikdy nevzal do bitvy. Thrund při tom zaťal zuby, ale nic neřekl. Vyprávěl, jak Narin bojoval u Brány rohů, jak bojoval v dolech, jak bojoval ve velké síni. Vyprávěl to strohými, krátkými větami, jak Gotrek vyprávěl všechno. Ale vyprávěl to celé a Felix poznal, že nevynechává nic. Ani to, co nebylo hrdinské. Ani to, co nebylo hezké.
+Té noci se poprvé všichni sešli u jedné lampy. Nikdo to nenavrhl. Kámen v ostatních lampách pohasínal a Orri jím šetřil, a po tom, co viděli, se nikomu nechtělo sedět ve tmě. Seděli v kruhu kolem modrého světla, Železné kůže, tři Kamenokupci, Gotrek a Felix, a nikdo nemluvil.
 
-Vyprávěl, jak se dostali do té jámy pod Karak Hirnem, plné orků, kterým ta věc dole vzala rozum a dala místo něj zlaté obojky. Jak je ti orkové napadli. Jak Felix skočil jednomu z nich na záda a strhl mu obojek z krku. Felix si to pamatoval, pamatoval si, jak ho ork škrtil, jak se mu tmělo před očima a jak se mu zdálo, že už je konec. Jak se pak orkovi vrátila jeho přirozená zuřivost, jak zuřil a mával kolem sebe palcátem. A jak Narin, s tím svým věčným úsměvem a s výkřikem „Cha!“, se rozběhl a ťal toho orka sekerou do hrudi, tak silně, že mu rozdrtil žebra.
+Začal Kirgi. Díval se přitom na třísku ve své dlani.
 
-„Byla to dobrá rána,“ řekl Gotrek. „Já bych ji neudělal líp.“
+„Jak umřel?“ Odkašlal si. „Celé. Od začátku. Chci to slyšet celé.“
 
-A jak ork, ve chvíli smrti, máchl palcátem a zasáhl Narina do hrudi.
+Felix čekal, že Gotrek zabručí, že už to jednou řekl. Trolobijce o mrtvých nemluvil. Za dvacet let ho Felix neslyšel vyprávět o Snorrim Nosohryzovi, o kterém ani nevěděli, jestli žije, ani o mladém Varekovi, ani o těch, co padli na hradbách Praag.
 
-Gotrek se odmlčel. Nikdo nepromluvil. Felix viděl, jak se Kirgimu chvěje ruka s třískou.
+Gotrek si položil sekeru přes kolena.
 
-„Ještě chvíli žil,“ řekl Gotrek. „Dost dlouho na to, aby se smál. Řekl, že konečně unikl tomu, aby se stal ténem.“ Gotrek se podíval na Kirgiho. „A že unikl své ženě.“
+„Přišel za námi v Karak Hirnu,“ řekl. „S tou třískou ve vousech a s hubou od ucha k uchu. Představil se jako Narin Blowhardsson.“
 
-Tentokrát se Kirgi doopravdy zasmál. Byl to podivný zvuk, zlomený a chraplavý, napůl smích a napůl něco úplně jiného.
+Několik trpaslíků se tlumeně zasmálo. Kirgi se zamračil, ale cuklo mu v koutku.
 
-„Hildi,“ řekl. „Jeho žena se jmenuje Hildi. Je to dcera mého starého přítele a má ruku jako kovářské kladivo. Narin se jí bál víc než orků.“ Kirgi si otřel oči hřbetem ruky, rychle, jako by mu do nich jen vlétl prach. „Já jsem ho k té svatbě donutil. Myslel jsem, že ho to usadí. Že z něj udělá ténu. Že přestane chodit po světě, bojovat za cizí peníze s cizími lidmi a vracet se domů s jizvami, o kterých nechce mluvit.“ Kirgi zavrtěl hlavou. „Byl to paličatý blázen. Po matce. Ta taky nikdy neposlouchala.“
+„Druricovi říkal bratranče. Celou cestu. A dokazoval mu, že ten váš štít byl stejně jen ozdobný talíř, který tisíc let visel na zdi a v bitvě nebyl ani jednou.“
+
+Thrund zaťal zuby. Mlčel.
+
+Gotrek vyprávěl, jak vyprávěl všechno, v krátkých větách, bez příkras. Bránu rohů. Doly. Velkou síň. Kde Narin stál a koho zabil. Nevynechal, že se syn téna jednou ráno opil tak, že ho museli budit vědrem vody, ani že v dolech málem zabloudil, protože se přel s Druricem a nedíval se na cestu. Kirgi poslouchal s hlavou skloněnou.
+
+Pak přišla jáma pod pevností, plná orků se zlatými obojky.
+
+„Človíček jednomu skočil na záda a ten obojek mu strhl,“ řekl Gotrek.
+
+Felix si to pamatoval hlavně jako ruku na vlastním hrdle a černé kruhy před očima.
+
+„Ork se vzpamatoval. Vzpomněl si, že je ork, a začal mlátit kolem sebe. Šel po mně. Narin zařval ‚Cha!‘ a ťal ho do hrudi. Rozdrtil mu žebra.“ Gotrek kývl. „Dobrá rána. Líp bych ji neudělal.“
+
+Odmlčel se.
+
+„Ork ještě stačil máchnout palcátem.“
+
+Lampa svítila. Někde daleko v chodbě ukápla voda.
+
+„Chvíli žil,“ řekl Gotrek. „Dost dlouho, aby se smál. Říkal, že se mu to nakonec povedlo. Že unikl tomu, aby se stal ténem.“ Podíval se na Kirgiho. „A své ženě.“
+
+Kirgi se zasmál. Byl to zvuk zlomený vejpůl, z jedné strany smích a z druhé něco jiného.
+
+„Hildi,“ řekl. „Jmenuje se Hildi. Dcera mého starého přítele. Ruku má jako kovářské kladivo a Narin se jí bál víc než orků.“ Rychle si přejel hřbetem ruky přes oči. „Do té svatby jsem ho dotlačil já. Myslel jsem, že ho usadí. Že z něj bude tén. Že se přestane toulat po světě a bít se za cizí peníze.“ Zavrtěl hlavou. „Paličatý blázen. Jeho matka taky nikdy neposlechla.“
 
 „Umřel jako trpaslík,“ řekl Gotrek. „A zasmál se tomu.“
 
-Kirgi dlouho mlčel. Pak řekl:
+„To svede málokdo.“ Kirgi zvedl oči. Odpuštění v nich nebylo, na to nebyl ten druh trpaslíka. Bylo tam něco, co s ním sousedí. „Děkuju, trolobijce. Že jsi mi to řekl celé.“
 
-„To je víc, než většina z nás dokáže.“ Podíval se na Gotreka a v jeho modrých očích bylo něco, co tam Felix předtím neviděl. Nebylo to odpuštění, na to Kirgi nebyl ten typ trpaslíka. Ale bylo to něco blízkého. Snad uznání. „Děkuju, trolobijce. Že jsi mi to řekl. Celé.“
+„Dlužil jsem mu to. Tobě taky.“
 
-„Byl jsem mu to dlužný,“ řekl Gotrek. „Tobě taky.“
-
-Chvíli bylo ticho. Pak se Kirgi zeptal:
+Tříska se v Kirgiho prstech otočila. Jednou, dvakrát.
 
 „A Hamnir?“
 
-Gotrek se na něj podíval, a Felix viděl, jak se mu v tom jediném oku něco zavřelo. Jako když se zabouchnou dveře.
+Gotrekovo oko se zavřelo jako okenice.
 
-„Hamnira řeknu před Grimnirem,“ řekl Gotrek. „Jednou. Ne dvakrát.“
+„Hamnira řeknu před Grimnirem,“ řekl. „Jednou. Ne dvakrát.“
 
-Kirgi se na něj dlouho díval. Pak kývl, pomalu, jako by to chápal.
+Kirgi přikývl. Pomalu, jako by s tou odpovědí počítal.
 
-A Felix si uvědomil, že tohle byla první pravda, kterou za celou tu dlouhou cestu od Karak Hirnu někdo z nich řekl nahlas. A že ji neřekl on.
+Felix seděl mezi dvěma trpaslíky, jejichž jména neznal, a díval se do lampy. Od Karak Hirnu to byla první pravda, kterou někdo z nich dvou řekl nahlas. On to nebyl.
 
 * * *
 
-Té noci měl Felix hlídku.
+Tu noc měl hlídku.
 
-Seděl u lampy, zabalený do pláště, s Karaghulem na kolenou, a poslouchal ticho undgrinu. Ostatní spali. Trpaslíci spali tak, jak spí trpaslíci, hlasitě, s chrápáním, které se odráželo od stěn a vracelo se ozvěnou, takže to znělo, jako by v chodbě spalo celé vojsko. Gotrek spal stranou, zády ke stěně, se sekerou v náručí. Felix ho slyšel dýchat a poznal, že trolobijce nespí doopravdy, jen leží se zavřeným okem a čeká, až přijde ráno.
+Seděl u lampy zabalený do pláště, s Karaghulem přes kolena. Trpaslíci spali po trpasličím způsobu, tedy nahlas. Chrápání se odráželo od pilířů a vracelo se, takže to znělo, jako by v chodbě nocovalo vojsko. Gotrek ležel stranou, zády ke stěně a se sekerou v náručí. Felix ho znal dost dlouho, aby podle dechu poznal, že nespí. Ležel se zavřeným okem a čekal na ráno.
 
-Felix přemýšlel o Gorrilově dopise. O tom, co mu Kuno řekl při loučení. O tom, co Orri řekl o stránce, kterou nikdo nečte nahlas. O pěti mrtvých trolobijcích bez hřebenů a o soše Grimnira s uraženými sekerami.
+Felix myslel na Gorrilův dopis. Na stránku, kterou nikdo nečte nahlas. Na pět řádků vyrytých vedle oltáře.
 
-A pak něco uslyšel.
+Pak něco zaslechl.
 
-Bylo to tiché, velmi tiché, a vzdálené, někde hluboko v chodbě, tam, kam nedosáhlo světlo lampy. Znělo to jako cinkání. Jako když se o sebe tře kov o kov. Jako řetěz.
+Bylo to slabé a přicházelo to z hloubi chodby, odkud nedosáhlo světlo. Cinknutí. Kov o kov. Článek řetězu o článek.
 
-Felix ztuhl. Poslouchal a nedýchal.
+Přestal dýchat.
 
-Cinkání se ozvalo znovu, tentokrát o něco blíž, nebo se mu to aspoň tak zdálo. Pak utichlo.
+Cinklo to znovu. Blíž, nebo se mu to zdálo. Sevřel jílec.
 
-Felix seděl bez hnutí a čekal. Srdce mu bušilo tak hlasitě, že měl dojem, že ho musí slyšet všichni v chodbě. Dlouho se nic nedělo. Pak, pomalu, se cinkání vzdálilo, slábnoucí, až docela utichlo.
+Potom dlouho nic. A pak ještě jednou, už dál, a naposledy tak slabě, že si nebyl jistý, jestli to slyšel.
 
-Felix neřekl nic. Nevzbudil nikoho. Říkal si, že se mu to jen zdálo, že je to ozvěna, že to byl Orriho řetízek od brýlí nebo Kirgiho kroužková košile, že trpaslíci se ve spánku převalují a jejich zbroj cinká. Říkal si to pořád dokola, až skoro uvěřil.
+Nikoho nevzbudil. Řekl si, že to byl řetízek od Orriho brýlí. Nebo Kirgiho kroužková košile, trpaslíci se ve spánku převalují a zbroj cinká. Řekl si to několikrát, pokaždé trochu jinými slovy. Jako spisovatel věděl, co to znamená, když se věta musí tolikrát přepisovat.
 
 Ráno našli dýku.
 
-Byla zaražená do štěrbiny ve skále na kraji jejich tábora, sotva deset kroků od místa, kde Felix seděl na hlídce. Černá trpasličí dýka s jednoduchou, nezdobenou rukojetí. A na ní byl navlečený hřeben. Čerstvý, oranžový hřeben, natužený lojem, i s kusem kůže, ze které ještě kapala krev.
+Vězela ve štěrbině ve skále na kraji ležení, deset kroků od místa, kde Felix seděl. Černá, trpasličí, s holou rukojetí. Na čepeli byl navlečený hřeben. Čerstvý, oranžový, natužený lojem, s kusem kůže, ze které ještě odkapávalo.
 
-Kolem čepele dýky byl ovinutý proužek pergamenu.
+Pod ním byl kolem ostří ovinutý pruh pergamenu.
 
-Nikdo se nepohnul. Pak Gotrek prošel mezi nimi, pomalu, kulhavě, a vytáhl dýku ze skály. Hřeben spadl do prachu u jeho nohou. Trolobijce sundal z čepele pergamen a rozvinul ho.
+Felix se podíval na skálu, pak na svůj plášť, který ještě ležel u lampy. Deset kroků. Thrund se podíval stejným směrem a potom na něj. Poprvé za celou cestu neřekl o lidech nic.
 
-Felix mu stál dost blízko na to, aby viděl, co tam stojí. Byly to trpasličí runy, hranaté a pečlivé, a Felix je neuměl přečíst. Ale viděl, že to není dopis ani vzkaz. Byla to stránka, vytržená z nějaké knihy, s okraji zčernalými stářím a s vybledlým inkoustem. A na ní několik řádků textu, a pod nimi, novějším, tmavším inkoustem, ještě jeden řádek, krátký.
+Gotrek prošel mezi nimi a vytáhl dýku ze skály. Hřeben spadl do prachu. Trolobijce sundal pergamen a rozvinul ho.
 
-Orri Šedovous se mu přes rameno podíval na stránku a zalapal po dechu.
+Felix mu viděl přes rameno. Runy číst neuměl. Viděl ale, že dopis to není. Byla to stránka vytržená z knihy, s okraji zhnědlými stářím a s vybledlým písmem. Pod starými řádky stál jeden nový, krátký, černým inkoustem.
 
-„To je stránka z knihy zášti,“ řekl tiše. „Stará. Velmi stará. Starší než já.“ Zvedl oči ke Gotrekovi. „Synu Gurniho, to je…“
+Orri se naklonil z druhé strany a hvízdl mezi zuby.
 
-Gotrek pergamen zmačkal v pěsti.
+„To je list z knihy zášti. Starý. Starší než já.“ Zvedl oči. „Synu Gurniho, to je přece…“
 
-Udělal to tak rychle a tak prudce, že Orri ucouvl o krok. Trolobijce stál s pěstí sevřenou kolem pergamenu, a Felix viděl, jak se mu ta pěst třese. Ne vztekem, ten Felix u Gotreka znal a vypadal jinak. Třásla se tak, jak se třese ruka starého muže, který zvedá něco, co je pro něj příliš těžké.
+Gotrek pergamen zmačkal.
 
-Gotrekova tvář byla šedá jako kámen undgrinu.
+Orri uskočil. Trolobijce stál s pěstí sevřenou kolem stránky a ta pěst se třásla. Felix znal Gotrekův vztek a tohle vztek nebyl. Takhle se třese ruka starci, který zvedá něco nad své síly.
 
-„Co tam stojí?“ zeptal se Felix tiše. „Gotreku, co tam…“
+Tvář měl šedou jako stěny kolem.
 
-Gotrek zastrčil zmačkaný pergamen do váčku u opasku, do toho samého, ve kterém tři týdny nosil Narinovu třísku. Pak se sehnul, zvedl ze země useknutý hřeben a dlouho se na něj díval.
+„Co tam stojí?“ zeptal se Felix. „Gotreku.“
+
+Gotrek zastrčil pergamen do váčku u opasku. Do toho, ve kterém tři týdny nosil třísku. Pak se sehnul, zvedl z prachu useknutý hřeben a podržel si ho na dlani.
 
 „Jdeme,“ řekl.
 
-A vykročil na sever, do tmy, aniž by se ohlédl.
+Vykročil na sever, do tmy, a lampu si nevzal.
