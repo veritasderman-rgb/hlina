@@ -18,7 +18,7 @@ Neměla. Nashkel byl malé, úhledné, bohabojné městečko pod horami: chrám 
 
 První cesta mířila, jak jinak, do místního obchodu. Koupili jsme suchary, sušené maso, sůl, nový měch na vodu, protože ten starý jsem propálil, když jsem cvičil žár, a Avalach si dlouho a pečlivě vybíral tětivy. Kupec se na jeho rukavice díval úkosem. Zaplatil jsem já a měšec mi po tom povážlivě zplihl.
 
-A pak, hned jak jsme nakoupili, co jsme potřebovali, jsme se vydali do místního hostince. Rok a kus jsem jedl to, co Avalach ulovil a co jsem já připálil. Chtěl jsem židli. Chtěl jsem stůl. Chtěl jsem jídlo, které mi někdo přinese na talíři a u kterého nebudu muset nejdřív zjišťovat, co to bylo zač.
+A pak, hned jak jsme nakoupili, co jsme potřebovali, jsme se vydali do místního hostince. Rok a kus jsem jedl to, co Avalach ulovil a co jsem já připálil. Chtěl jsem židli, stůl a jídlo na talíři.
 
 Při vstupu jsem zaregistroval poměrně pestrou společnost. Pár elfů u okna, v cestovním, nejspíš zvědové ve službách Amnu. Stráže, těch bylo nejvíc, celý dlouhý stůl uprostřed, helmy na lavici, korbele v rukou. Několik hobitů, kteří se o něco hádali nad miskou. Dva horníci černí od prachu. A v koutě u krbu rytíř v plné zbroji, se znakem otevřeného oka na prsou, který seděl rovně jako svíce a pil vodu.
 
@@ -248,11 +248,7 @@ Bez nehody jsme se dostali zpět do Nashkelu, kde nám poděkovali za splnění 
 
 Ze strážnice jsme šli rovnou do útulné hospody. Rád bych napsal, že do nějaké jiné, kde nás ještě neznali. Jelikož zde ale nebyla žádná jiná, zamířili jsme rovnou do té hospody, ve které bylo vše už profláknuto. Snad to lidem nebude vadit. Doufám.
 
-Vadilo jim to méně, než jsem čekal. Když vejde do výčepu drow poprvé, je to strašidlo. Když vejde podruhé a mezitím zabil dva ogrillony, kteří žrali formany, je to pořád strašidlo, ale naše. Hostinský nám beze slova ukázal na stůl pod schody a postavil na něj džbán vody. Nikdo netasil. Jeden z hobitů dokonce kývl.
-
-Avalach šel nahoru spát. Drowové den nemilují a on po té noci v koruně buku vypadal, pokud to u něj šlo poznat, unaveně. Já spát nemohl. Byl jsem příliš rozlámaný a příliš vzhůru.
-
-Celé odpoledne jsem bloumal po městě. Nabízelo veškeré vymoženosti, jen mít peníze. Kovář měl vyvěšené dýky s rukojetí z jeleního parohu. V krámku u chrámu prodávali lektvary v zelených lahvičkách, proti horečce, proti jedu, proti uřknutí. Stará žena u kašny pekla na plechu placky s tvarohem a medem a vonělo to přes celou náves. A švec měl ve výloze boty. Opravdové, na míru, z měkké hnědé kůže. Já chodil pořád v těch, co mi před dvěma lety hodil z člunu půlork Kuna, po někom, kdo měl větší nohu, a vycpával jsem si je mechem.
+Celé odpoledne jsem bloumal po městě. Nabízelo veškeré vymoženosti, jen mít peníze: dýky s rukojetí z parohu u kováře, lektvary v zelených lahvičkách, placky s medem u kašny a ve výloze u ševce boty. Opravdové, na míru. Já chodil pořád v těch, co mi před dvěma lety hodil z člunu půlork Kuna, po někom, kdo měl větší nohu, a vycpával jsem si je mechem.
 
 Sedl jsem si na okraj kašny a vysypal si měšec do dlaně.
 
@@ -265,8 +261,6 @@ Byl zde. Jako vždy a všude včas. Seděl pod schody, kápi shozenou, protože 
 „Hostinský!“ zavolal jsem, a protože člověk má být velkorysý aspoň ve chvílích, kdy si to nemůže dovolit: „Korbílek piva pro přítele a pro mě pohár vína. A ať má řádnou míru!“
 
 Kde se vzal, tu se vzal, stál tu korbílek, přetékající pivem s bohatě nakadeřenou pěnou. A pohár, plný po okraj, červeného. Prostě pro nás jen to nejlepší. Ogrilloni dělají s úvěrem divy.
-
-Napil jsem se. Rozhlédl se po výčepu. Bylo tu plno, vojáci po službě, horníci po šichtě, kouř z dýmek visel pod trámy jako mlha a u vedlejšího stolu někdo vyprávěl, už potřetí a pokaždé hlasitěji, jak temný elf slétl z nebe s plamenným mečem. Podle té verze měl křídla.
 
 „Nepůjdeme se projít?“ řekl jsem. „Je zde přece jen trochu těsno.“
 
@@ -284,7 +278,7 @@ Zaposlouchal jsem se do jejich písně. Písně oslavy života. Zelená matka ve
 
 Vzpomínal jsem na své bratry. Na Aelara, jak říká „snesitelné“. Na Thamiora se spáleným obočím. Na Ivellia a jeho měsíc. Vzpomínal jsem na dobu vyrůstání, na Velen, na otce na cvičišti, na matku, jak mi u pečení dává hádanky. Bylo mi přece jen sto patnáct let. Tak mi to bratři spočítali a já si od té doby nepřipsal ani rok, připadalo by mi to jako zrada. Bylo mi sto patnáct a přece jsem se cítil mladý. Na elfa to byl nízký věk a mnozí starší pohrdali námi mladými.
 
-Těšil jsem se, až zestárnu a poznám moudrosti, léčky a pasti tohoto světa. Tak jsem si to tam na tom mostě říkal, s pohárem v ruce. Dnes je mi padesát podle lidského počtu a mohu vám sdělit, že s moudrostmi je to slabší. Léček a pastí jsem poznal dost.
+Těšil jsem se, až zestárnu a poznám moudrosti, léčky a pasti tohoto světa.
 
 „Au!“
 

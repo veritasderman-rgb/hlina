@@ -112,11 +112,13 @@ Alwarin Bílý se na mě podíval. Díval se dlouho, těma roztržitýma modrým
 
 „Tomu nerozumím,“ řekl. „Studna, která chodí. To nedává smysl. Uzlina je místo, ne…“ Zarazil se.
 
-Viděl jsem, jak mu to dochází. Bylo to, jako když se díváte na člověka, který jde po ledě a slyší první prasknutí.
+Chvíli se mi zdálo, že mu něco dochází. Bylo to, jako když se díváte na člověka, který jde po ledě a slyší první prasknutí. Potom zavrtěl hlavou, prudce, až se mu rozhoupal vous.
 
-„Ne,“ řekl. „Ne, to by přece… To by věděl. To by můj bratr věděl, kdyby… On měřil. Měl tě ve věži a měřil a zapisoval a říkal mi, že jsi zvláštní případ, že jsi nádoba, že se v tobě Umění hromadí jako voda v sudu. Nádoba. Sud má dno, chlapče. Sud se dá vylít. Kdyby věděl, že nejsi sud…“
+„Ne,“ řekl. „Ne, to je nesmysl. Studna nechodí. Alaundo byl básník, a básníci, chlapče, píšou obrazy, a mágové si z nich pak tisíc let lámou zuby. Můj bratr tě měřil. Měl tě ve věži a měřil a zapisoval a říkal mi, že jsi nádoba, zvláštní případ, že se v tobě Umění hromadí jako voda v sudu. On je všelijaký, ale měřit umí. Jsi sud. Velký. To je celé.“
 
-„Co když na to přišel až potom?“ zeptal jsem se. „Odnesl si ty zápisky. Měl na ně pět let.“
+Znělo to, jako by přemlouval sám sebe. Nechal jsem to být. Sud mi stačil. Být sudem je aspoň něco, čemu se dá rozumět.
+
+„Odnesl si ty zápisky,“ řekl jsem jen. „Měl na ně pět let.“
 
 Stařec vstal. Šel k oknu, k tomu, na které se předtím ohlížel, a zatáhl závěs.
 
@@ -330,11 +332,13 @@ Na krku měl ten vlk cár červené látky. Zbytek pláště, který se při pro
 
 Stál jsem na rohu a zíral. Pompézní, nadutý, nesnesitelný Rauko Daerond, který se nezouvá a mluví s kostlivci jako se sluhy. Držel most. Sám. Zuby.
 
-Nebyl sám dlouho. Z kouře na druhém břehu se vynořil štít, a za štítem paladin, a z jeho meče šlo světlo, opravdové, zlaté, a kde dopadlo, tam ženci padali po třech. Vedle něj, o krok vzadu, postava v kuželovitém klobouku a s dlouhým prohnutým mečem. Neviděl jsem ho udeřit. Viděl jsem jen, že prošel řadou černých a ta řada za ním ležela. A nad nimi, na zábradlí mostu, lehký jako pták, elf s plavými vlasy a s čepelí, která zpívala. Slyšel jsem ji až na roh. Vysoký, třaslavý tón, jako když se přejede mokrým prstem po okraji sklenice.
+Nebyl sám dlouho. Z kouře na druhém břehu se vynořil štít, a za štítem paladin, a z jeho meče šlo světlo, opravdové, zlaté, a kde dopadlo, tam ženci padali po třech. Vedle něj, o krok vzadu, postava v kuželovitém klobouku a s dlouhým prohnutým mečem. Neviděl jsem ho udeřit. Viděl jsem jen, že prošel řadou černých a ta řada za ním ležela. A na druhém konci mostu, u palácové brány, kam ti lidé prchali, stál malý shrbený stařec s vousem do pasu a držel nad hlavou obě ruce. Nad branou se klenulo cosi jako mýdlová bublina, veliká, duhová, a kdo pod ni vběhl, ten byl v bezpečí. Bublina se chvěla. Stařec taky. Tak jsem viděl Alwarina Bílého naposled živého.
+
+Nad těmi čtyřmi, na zábradlí mostu, lehký jako pták, tančil elf s plavými vlasy a s čepelí, která zpívala. Slyšel jsem ji až na roh. Vysoký, třaslavý tón, jako když se přejede mokrým prstem po okraji sklenice.
 
 Toho elfa jsem neznal. Přišel k nim místo Pavouka. Avalach mi o něm později řekl jen: „Tančí. Aspoň někdo.“
 
-Bojovali tam čtyři proti stovkám a vyhrávali. Na tom mostě, tu chvíli, vyhrávali. A já, který jsem je pět let potkával po hospodách a klášterech a nikdy jsem přesně nevěděl, co si o nich myslet, jsem tam stál s lampičkou a brečel jako želva a šeptal: Držte. Držte to. Prosím vás.
+Bojovali tam proti stovkám a vyhrávali. Na tom mostě, tu chvíli, vyhrávali. A já, který jsem je pět let potkával po hospodách a klášterech a nikdy jsem přesně nevěděl, co si o nich myslet, jsem tam stál s lampičkou a brečel jako želva a šeptal: Držte. Držte to. Prosím vás.
 
 Potom jsem se otočil a běžel pro Dorku, protože to byla moje práce.
 
@@ -384,9 +388,9 @@ Thalaxia je nechal jít. Ani se za nimi neohlédl. Díval se na mě, s hlavou tr
 
 „A nejsem,“ řekl jsem. V ústech jsem měl sucho. Stál jsem. Chodidla na dlažbě, kolena volná, dech dole. Šest koní.
 
-„Nejsi. Jsi pramen. Rozdíl je ten, že nádobu rozbiješ a máš, co v ní bylo. Pramen musíš přeložit.“ Listoval. „Mí noví přátelé tomu rozumějí. Mají na to slovo, mají na to nástroje. Mají třináct takových, víš? Po světě. V kameni, ve stromě, v hoře. Už u nich sedí. A potom se dozvěděli ode mě, z těchhle poznámek, že existuje čtrnáctý, který se dá odnést. Nevěřili mi. Musel jsem jim to dokazovat.“ Zvedl oči od knihy. „Dnešek, tohle všechno,“ mávl rukou k hořícímu městu, k tomu cínovému slunci, „není kvůli tobě, nelichoť si. Přišli si pro královnu a pro ty její hrdiny. Ale já jsem si vyprosil jednu ulici. Tuhle. Za odměnu.“
+„Nejsi. A víš, co je na tom nejlepší? Že ti neřeknu, co jsi.“ Listoval. „Pět let ses to snažil zjistit, viď? Chodil jsi po klášteřích, po mrtvých, po mém ubohém bratrovi. A já to vím. Mí noví přátelé mi to řekli hned, jak si přečetli tyhle poznámky, a smáli se mi, že jsem na to nepřišel sám. Je to tak prosté, až je to k pláči. Mají na to slovo. Mají na to nástroje.“ Zvedl oči od knihy. „Dnešek, tohle všechno,“ mávl rukou k hořícímu městu, k tomu cínovému slunci, „není kvůli tobě, nelichoť si. Přišli si pro královnu a pro ty její hrdiny. Ale já jsem si vyprosil jednu ulici. Tuhle. Za odměnu.“
 
-Uzel se ve mně pohnul. Ne vztekem. Něčím horším. Poznáním. Slyšel jsem slovo pramen a slovo studna a slovo třináct a všechno to do sebe zapadlo jako zuby dvou kol, cvak, a to veliké uprostřed mě řeklo: Ano. To jsem.
+Uzel se ve mně pohnul. Ne vztekem. Něčím horším. Zvědavostí. Ten parchant to věděl. Stál pět kroků ode mě, čistotný a zdvořilý, a měl v té knížce odpověď na všechno, na co jsem se kdy ptal.
 
 „Tak pojď,“ řekl Thalaxia mile. „Nebude to bolet tolik jako posledně. Posledně jsem to neuměl.“
 
@@ -400,7 +404,7 @@ Stál jsem. Tři roky mě učili stát. Stáhl jsem uzel, tak jako v domě na ko
 
 Thalaxia se zasmál.
 
-„Ano, to jsi udělal tomu chudákovi Absargovi, slyšel jsem. Pěkné. Jenže Absarg sál brčkem, chlapče. Já mám pumpu.“
+„Ano, to jsi udělal tomu chudákovi Absargovi, slyšel jsem. Pěkné. Jenže Absarg sál brčkem, chlapče. Já mám pumpu. Půjčenou, ale dobrou.“
 
 Stín došlápl. Kruh se uzavřel. A tah se zdesateronásobil.
 
@@ -422,7 +426,7 @@ Celý život jsem ho držel. Nevěděl jsem o tom, ale držel. Strachem, studem,
 
 On tahá, pomyslel jsem si. Tak mu to dej. Všechno. Naráz.
 
-Chceš pramen, ty čistotný parchante? Tak se napij.
+Chceš pít, ty čistotný parchante? Tak se napij.
 
 Pustil jsem.
 
@@ -452,6 +456,6 @@ To všechno vím z vyprávění. Já sám si pamatuji jen to, že jsem klečel n
 
 Bylo to nejkrásnější ticho mého života a trvalo asi tři nádechy.
 
-Potom jsem ucítil, jak to někde hluboko, ze země, z kamene, z ničeho, začíná zase prosakovat. Kapka. Druhá. Pramen neteče z nádrže, to přece říkal. Pramen teče odněkud.
+Potom jsem ucítil, jak to někde hluboko, ze země, z kamene, z ničeho, začíná zase prosakovat. Kapka. Druhá. Ať jsem byl cokoli, sud to nebyl. Sud se sám nedolévá.
 
 Poslední, co jsem viděl, než jsem se složil tváří do hnoje, byla lampa. Ležela na boku vedle mé ruky. Hořela.
