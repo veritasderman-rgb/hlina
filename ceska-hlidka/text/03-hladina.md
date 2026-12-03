@@ -36,9 +36,9 @@ Balil jsem v kuchyni, protože polovina mých věcí bydlí tam. Jan stál opře
 
 „Díky, Jane.“
 
-Díval se, jak teploměr balím do ponožky. U něj nikdy nevím, kolik je v tom pohledu posměchu a kolik starosti, a mám podezření, že on to neví taky.
+Díval se, jak teploměr balím do ponožky. U něj nikdy nevím, kolik je v tom pohledu posměchu a kolik starosti.
 
-„A nevař čaj cizím lidem,“ řekl, když jsem zapínal přezku. „Odpočívej.“
+„A nevař čaj cizím lidem,“ řekl ještě. „Odpočívej.“
 
 Tereza jela se mnou. Restaurátoři na AVU měli týden volna, aspoň to tvrdila, a chtěla kreslit někde, kde nejsou fasády.
 
@@ -72,9 +72,9 @@ Poctivě jsem to uvážil. „Ne.“
 
 Zvedl se jí koutek, sotva znatelně. Vrátila se k bloku a já ke střelci na c4.
 
-V Třeboni jsme vystoupili do pachu vody a bahna. Je v tom městě všude, pod podloubím na náměstí i mezi regály v samoobsluze, a po hodině ho přestanete vnímat. Všimnete si ho znovu, až když odjedete a chybí.
+V Třeboni jsme vystoupili do pachu vody a bahna. Je v tom městě všude, pod podloubím na náměstí i mezi regály v samoobsluze, a po hodině ho přestanete vnímat.
 
-Penzion stál za hradbami u rybníka Svět. Paní domácí bylo kolem padesáti, voněla vanilkovým cukrem a usmívala se i na knihu hostů. Dala nám podkroví se šikmým stropem, o který jsem se do večera dvakrát uhodil, a s oknem na rybník.
+Penzion stál za hradbami u rybníka Svět. Paní domácí bylo kolem padesáti, voněla vanilkovým cukrem a usmívala se i na knihu hostů. Dala nám podkroví se šikmým stropem a s oknem na rybník.
 
 Jenže rybník v tom okně nebyl.
 
@@ -86,7 +86,7 @@ Tam, kde měla být voda až k obzoru, ležela šedohnědá pláň rozrytá stru
 
 „Rožmberk drží. Ale taky už ho pouštějí, za tejden je výlov.“
 
-Prázdný rybník, oprava hráze. Normální věc, přesně podle objednávky. Stál jsem u okna a měl jsem chuť zatáhnout záclonu. Znám to z bytů, kam nás volají v noci: všechno je na svém místě, hrnky umyté, a člověk přesto ve dveřích ví, že se tu něco stalo.
+Prázdný rybník, oprava hráze. Normální věc, přesně podle objednávky. Stál jsem u okna a měl jsem chuť zatáhnout záclonu. Znám to z bytů, kam nás volají v noci: všechno je na svém místě a člověk přesto ve dveřích ví, že se tu něco stalo.
 
 „Co je?“ zeptala se Tereza.
 
@@ -98,9 +98,9 @@ Prázdný rybník, oprava hráze. Normální věc, přesně podle objednávky. S
 
 ## 3.
 
-Třeboň se v říjnu nesnaží, a sluší jí to. Kaštany v zámeckém parku pouštěly listí na cesty, pod podloubím seděli lázeňští hosté nad koláčem a kolem zámku se trousilo pár lidí s foťáky. Z truhlárny za bránou voněla pryskyřice.
+Třeboň se v říjnu nesnaží, a sluší jí to. Kaštany v zámeckém parku pouštěly listí na cesty, pod podloubím seděli lázeňští hosté nad koláčem a z truhlárny za bránou voněla pryskyřice.
 
-Na Rožmberk je to z města dobrá hodina pěšky podél Zlaté stoky. Největší rybník v Čechách, pět set hektarů, hráz dva kilometry dlouhá a na ní duby, které jeden člověk neobejme. Hladinu měli kvůli výlovu spuštěnou, pod hrází se táhl pruh obnaženého bahna, ale voda pořád sahala k rákosí na protějším břehu a za rákosím stál les. Foukalo slabě, od lesa.
+Na Rožmberk je to z města dobrá hodina pěšky podél Zlaté stoky. Největší rybník v Čechách, pět set hektarů, hráz dva kilometry dlouhá a na ní duby, které jeden člověk neobejme. Hladinu měli kvůli výlovu spuštěnou, pod hrází se táhl pruh obnaženého bahna, ale voda pořád sahala k rákosí na protějším břehu a za rákosím stál les.
 
 Sedl jsem si na kámen u výpusti, rozložil šachovnici a nalil čaj. Tereza si lehla do trávy a dívala se do nebe.
 
@@ -184,13 +184,11 @@ Tereza odložila rohlík. „Já se taky divně vyspala.“
 
 „Ruce. Vzbudily mě, svrběly. Tak mě svrbí, když je v šeru položím na starou strukturu a ona má svou frekvenci. Jenže já v žádném šeru nebyla. Ležela jsem pod peřinou.“
 
-Paní domácí přinesla talíř s koláčem a popřála nám hezký den u vody. Počkali jsme, až za ní zapadnou dveře do kuchyně.
-
 „Pojďme na to dno,“ řekl jsem.
 
 ## 5.
 
-Pod hrází Světa stál bagr a jeřáb, chlapi v helmách lili beton do bednění a někde u maringotky hrálo rádio. Obešli jsme je a pustili se do pláně. Boty se bořily po kotníky a každý krok mlaskl. Smrdělo to rybinou a shnilým rákosem. Hladina půl století schovávala, co do ní kdo hodil: konzervy, lahve od piva, přední kolo z bicyklu, pneumatiku, ve které se usadily škeble.
+Pod hrází Světa stál bagr a jeřáb a chlapi v helmách lili beton do bednění. Obešli jsme je a pustili se do pláně. Boty se bořily po kotníky a každý krok mlaskl. Smrdělo to rybinou a shnilým rákosem. Hladina půl století schovávala, co do ní kdo hodil: konzervy, lahve od piva, přední kolo z bicyklu, pneumatiku, ve které se usadily škeble.
 
 Tereza se sehnula a vytáhla něco z bahna.
 
@@ -230,7 +228,7 @@ Na kraji pláně, u zbytku staré hráze, stál chlap v montérkách a díval se
 
 „Kapři se přece v bahně pasou,“ řekla Tereza.
 
-„Pasou se na tom, co v něm leze. Tohle je čistej jíl. Z hloubky, kde nic neleze a kam kapr nemá proč strkat hubu.“ Podíval se na mě, na Terezu a zase na mě. „Nevím, co se tu děje. Ale nelíbí se mi to.“
+„Pasou se na tom, co v něm leze. Tohle je čistej jíl. Z hloubky, kde nic neleze.“ Podíval se na mě, na Terezu a zase na mě. „Nevím, co se tu děje. Ale nelíbí se mi to.“
 
 ## 6.
 
@@ -250,13 +248,9 @@ Přisedl jsem si a objednal.
 
 „A vrata.“
 
-Stínovala kůl. „To je z nějaké příručky, nebo sis to vymyslel v autobuse?“
+„To máš odkud?“
 
 „Z Eliščiných poznámek. Půlku jsem si domyslel.“
-
-„Kterou půlku?“
-
-„Tu s lakem.“
 
 Hospodský přinesl pivo. Když odešel, uviděl jsem, že Terezina tužka mezitím sjela pod spodní okraj dna a kreslí dál.
 
@@ -264,7 +258,7 @@ Hospodský přinesl pivo. Když odešel, uviděl jsem, že Terezina tužka mezit
 
 „Vidím.“
 
-Čáry se větvily a spojovaly. Neměla předlohu a na papír se nedívala. Dívala se na vlastní ruku, tak jak se člověk dívá na cizího psa, o kterém neví, co udělá. Když ruka dojela, položila tužku vedle půllitru.
+Čáry se větvily a spojovaly. Neměla předlohu a na papír se nedívala. Dívala se na vlastní ruku jako na cizího psa. Když ruka dojela, položila tužku vedle půllitru.
 
 „Tohle jsem nekreslila já.“
 
@@ -302,7 +296,7 @@ Mlčel. Slyšel jsem, jak mu na druhém konci zapraskal knot.
 
 „Protože jsi to ty, Chvale.“
 
-Zavěsil jsem. Stál jsem u kašny s telefonem v ruce a lampa nad podloubím začala bzučet. Žárovka v ní zežloutla, potom zbělela. Odříkal jsem si latinské číslovky od dvaceti dolů, pomalu, a u *septem* se lampa uklidnila. Tomu člověku je skoro sedm set let a za celou tu dobu se nenaučil větu, která by měla jen jeden význam. A já mu na to po devíti letech pořád skáču.
+Zavěsil jsem. Stál jsem u kašny s telefonem v ruce a lampa nad podloubím začala bzučet. Žárovka v ní zežloutla, potom zbělela. Odříkal jsem si latinské číslovky od dvaceti dolů, pomalu, a u *septem* se lampa uklidnila. Tomu člověku je skoro sedm set let a za celou tu dobu se nenaučil větu, která by měla jen jeden význam.
 
 Vrátil jsem se dovnitř. Tereza seděla nad blokem.
 
@@ -396,7 +390,7 @@ Od té doby stavím. Voda na čaj musí mít osmdesát stupňů a pat se musí d
 
 A teď mi něco pod rybníkem říkalo *pusť*.
 
-Potřeboval jsem vědět víc, a ne z Prahy. Eliška by hledala týden a poslala čtyřicet stran s poznámkami pod čarou. Rybníky tady ale někdo vykopal, před nějakými pěti sty lety, a musel vědět, do čeho kope.
+Potřeboval jsem vědět víc, a ne z Prahy. Eliška by hledala týden a poslala čtyřicet stran. Rybníky tady ale někdo vykopal, před nějakými pěti sty lety, a musel vědět, do čeho kope.
 
 „Pojď do knihovny,“ řekl jsem Tereze.
 
@@ -414,7 +408,7 @@ Třeboňská knihovna sídlila v přízemí radnice a voněla linoleem a starým
 
 „Regál čtyři, druhá police. Máme tam Sedláčka, Míku a Holého.“
 
-Sedláček napsal monografii o třeboňské soustavě. Kdy se který rybník stavěl, jak je velký, kolik se z něj vylovilo. Užitečná kniha pro každého, kdo chce chovat kapry.
+Sedláček napsal monografii o třeboňské soustavě. Kdy se který rybník stavěl, jak je velký, kolik se z něj vylovilo. Užitečné, pokud chcete chovat kapry.
 
 Míka psal o Rožmbercích. Vilém z Rožmberka, šestnácté století: nejvyšší purkrabí, diplomat, mecenáš, stavitel rybníků. Na straně dvě stě sedmnáct jsem přestal listovat.
 
@@ -430,7 +424,7 @@ Tereza zvedla hlavu od Holého. „Cože?“
 
 „Právě.“
 
-Jaký, to Míka buď nevěděl, nebo nenapsal. Hospodářský nebyl a politický těžko. Vilém sedával u císařského stolu, uměl počítat a z hlouposti nedělal nic. Důvod měl. Jen nestál v žádné knize z regálu čtyři.
+Jaký, to Míka buď nevěděl, nebo nenapsal. Hospodářský nebyl a politický těžko. Vilém uměl počítat a z hlouposti nedělal nic. Důvod měl. Jen nestál v žádné knize z regálu čtyři.
 
 Vrátil jsem se k pultu. „Je tu někdo, kdo se Rožmberky zabývá? Kronikář, místní historik?“
 
@@ -492,7 +486,7 @@ Horáček se na mě díval přes ty soví brýle. „Vy tomu rozumíte,“ řekl
 
 „Dvacet let to říkám. Že rybníky nejsou hospodářská stavba. Že jsou… já nevím. Ochrana. Štít. V muzeu mi poradili, ať to pošlu do rybářského časopisu.“ Naklonil se přes stůl. „Co je pod nimi?“
 
-Držel jsem pergamen a myslel na toho, kdo ho popsal. Viděl totéž co já předešlé noci. Neutekl a meč taky netasil. Zavolal si rybníkáře.
+Držel jsem pergamen a myslel na toho, kdo ho popsal. Viděl totéž co já předešlé noci. Neutekl. Zavolal si rybníkáře.
 
 „Nevím, jak tomu říkat,“ řekl jsem. „Tady se píše pramen. Oheň. Je to staré a velké a roste to, pomalu. Vilém na to položil vodu, aby to zpomalil.“
 
@@ -540,7 +534,7 @@ Odložila hrnek na parapet. „Chvale, ty pustit neumíš. Na tom celý stojíš
 
 „Nepustíš všechno. Pustíš tolik, kolik to potřebuje. Škvírou.“ Zatočila rukou ve vzduchu. „Jako ventilem.“
 
-Ventil. Každý rybník v tomhle kraji má v hrázi výpust: dubovou rouru a v ní čep, kterým se dá pustit přesně tolik vody, kolik stoka unese. Čtyři sta let to tu dělají a hráze stojí.
+Ventil. Každý rybník v tomhle kraji má v hrázi výpust: dubovou rouru a v ní čep, kterým se dá pustit přesně tolik vody, kolik stoka unese.
 
 „A ty mě budeš hlídat,“ řekl jsem.
 
@@ -586,7 +580,7 @@ Vzal jsem si kopii. Čeština šestnáctého století, samé spřežky, ale čí
 
 „A Svět je na suchu.“
 
-Seděli jsme nad dopisem. Skoro pět set let to drželo, protože někdo každé jaro došel na hráz a změřil vodu. Vilém se tam dole nepral. Dohodl se, zaplatil vodou a koupil tím zemi čas. Ten čas teď docházel a na hrázi stál bagr.
+Seděli jsme nad dopisem. Skoro pět set let to drželo, protože někdo každé jaro došel na hráz a změřil vodu. Vilém se tam dole nepral. Dohodl se a zaplatil vodou. Teď stál na hrázi bagr.
 
 „Pane Horáčku.“
 
@@ -626,7 +620,7 @@ Pod ní čekal Pramen. Cítil jsem ho i tady, bez šera, slabě: hučení trafos
 
 Počítal jsem, co vlastně v noci otevřu. Ranní čaj a večerní čaj. Partie. Stránka Augustina před spaním. Třicet let po sobě, cihla k cihle, a za tím hoří to, s čím jsem se narodil. To, co rozbíjelo sklenice a pořezalo mámu.
 
-Bourat nebudu. Tereza měla pravdu, stačí čep: povytáhnout, pustit, co je potřeba, a zarazit zpátky. Výpust jsem měl deset metrů od sebe. Dubové trámy zčernalé stářím, a vodu pouštěly po troškách, jak jim kdo řekl.
+Bourat nebudu. Tereza měla pravdu, stačí čep: povytáhnout, pustit, co je potřeba, a zarazit zpátky. Výpust jsem měl deset metrů od sebe. Zčernalé dubové trámy pouštěly vodu po troškách, jak jim kdo řekl.
 
 Táhl jsem jezdcem. Pat. Překvapení žádné.
 
@@ -638,7 +632,7 @@ Tereza přišla k večeru a přinesla termosku. Nalila mi. Nebyl to čaj ze sá�
 
 „Uvařila. V penzionu. Paní domácí mi půjčila konvici a teploměr na zavařování.“
 
-Napil jsem se. Dobrý. Skoro jako můj. Kdyby nechala vodu o půl minuty déle odstát, řekl bych jí to, ale takhle jsem mlčel a pil.
+Napil jsem se. Dobrý. Skoro jako můj.
 
 „Terezo.“
 
@@ -740,7 +734,7 @@ Správce stál na hrázi a díval se na hladinu.
 
 „Hm.“ Prohlédl si moje boty, Tereziny ovázané prsty a zase vodu. „Ať to bylo co chtělo, jsem rád, že to přestalo.“
 
-Na dně Světa brumlal bagr a u maringotky hrálo rádio. Vzduch se dýchal snáz. Prošli jsme stejnou cestou jako tenkrát. Hřeben, mince a knoflík ležely v bahně tam, kde jsme je nechali, a nic nového vedle nich nepřibylo.
+Na dně Světa brumlal bagr a u maringotky hrálo rádio. Vzduch se dýchal snáz. Prošli jsme stejnou cestou jako předtím. Hřeben, mince a knoflík ležely v bahně tam, kde jsme je nechali, a nic nového vedle nich nepřibylo.
 
 Tereza si klekla, zabořila dlaně do bahna a zavřela oči. Potom si ruce otřela o kalhoty.
 
@@ -766,7 +760,7 @@ Zamyslel jsem se. „Dost.“
 
 „Pojďte dál.“
 
-Na kuchyňském stole bylo uklizeno. To znamená, že papíry ležely srovnané do tří hromad. Horáček si nás prohlížel přes ta soví skla a seděl opřený, s rukama na břiše, jak sedí člověk, kterému po dvaceti letech dali za pravdu.
+Na kuchyňském stole bylo uklizeno. To znamená, že papíry ležely srovnané do tří hromad. Horáček si nás prohlížel přes ta soví skla a seděl jako člověk, kterému po dvaceti letech dali za pravdu.
 
 Vytáhl jsem z náprsní kapsy obálku. „Ten pergamen. Vracím vám ho.“
 
@@ -820,7 +814,7 @@ Měl jsem termosku. Svůj čaj, uvařený ráno v penzionu podle teploměru na z
 
 „Výborný. Ale neřeknu ti to, zvedl bys nos.“
 
-Pili jsme a za oknem ubíhaly jižní Čechy. Čekal jsem, kdy mi začne chybět to, co zůstalo pod Rožmberkem. U Tábora jsem čekat přestal. Seděl jsem opřený, což v autobuse obvykle nedělám, a bylo mi tak, jako když si v přetopené místnosti konečně sundáte kabát a teprve potom zjistíte, jaké v něm bylo horko.
+Pili jsme a za oknem ubíhaly jižní Čechy. Čekal jsem, kdy mi začne chybět to, co zůstalo pod Rožmberkem. U Tábora jsem čekat přestal. Seděl jsem opřený, což v autobuse obvykle nedělám. Tak je člověku, když si v přetopené místnosti konečně sundá kabát a teprve potom zjistí, jaké v něm bylo horko.
 
 „Chvale.“
 
@@ -858,7 +852,7 @@ Líp bych to neřekl, tak jsem mlčel.
 
 Usmála se a vrátila se ke kresbě. Já k šachům. Bílý na tahu, sicilská obrana.
 
-Pat se začal rýsovat někde u Benešova. Dohrál jsem ho a figurky jsem nesklidil. Nechal jsem je stát až na Florenc, bílé i černé, každou na svém poli. Mezi zdí a povodní je ještě stavidlo. Trvalo mi třicet let, než jsem na to přišel, a musela mi to říct restaurátorka nad hrnkem čaje ze sáčku.
+Pat se začal rýsovat někde u Benešova. Dohrál jsem ho a figurky jsem nesklidil. Nechal jsem je stát až na Florenc, bílé i černé, každou na svém poli.
 
 Praha. Florenc. Domů.
 
@@ -894,7 +888,7 @@ Napil se a chvíli mlčel. „Chvale.“
 
 Seděli jsme. Neřekl jsem mu, že jsem rád doma, ani že lidi z téhle kuchyně mám na světě nejblíž. Takové věci neříkám, já dolévám. Dolil jsem mu.
 
-Pod Třeboňskem, pod vodou, bahnem a jílem, spal Pramen s kouskem mého ohně v sobě. Možná z toho zrna jednou něco vzejde. Vilém by věděl co, já to nevím. Za pár dní vyloví Rožmberk, na jaře ho napustí a hladina nad tím vším bude stát rovně a tvářit se, že se nic nestalo. Někdo by ji měl jet změřit. Zapsal jsem si to do diáře na duben.
+Pod Třeboňskem, pod vodou, bahnem a jílem, spal Pramen s kouskem mého ohně v sobě. Možná z toho zrna jednou něco vzejde. Hladina nad tím vším stojí rovně a tváří se, že se nic nestalo. Někdo by ji měl jet na jaře změřit. Zapsal jsem si to do diáře.
 
 Rozložil jsem šachovnici a táhl střelcem. Pat.
 

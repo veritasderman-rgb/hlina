@@ -42,7 +42,7 @@ Nalila si. Chutnalo jí; poznal jsem to podle toho, že si přilila, sotva se Ch
 
 Poslední přišla Tereza. Batoh, džínová bunda, sešit. Sedla si vedle mě a začala kreslit dřív, než si sundala šálu.
 
-Pět lidí u jednoho stolu, z toho jeden v pyžamu. Existuje pro to slovo, ale ode mě ho nikdo neuslyší. Když něco cítím, udělám z toho poznámku, za kterou se dá schovat. Je to bezpečnější a líp se to cituje.
+Pět lidí u jednoho stolu, z toho jeden v pyžamu. Existuje pro to slovo, ale ode mě ho nikdo neuslyší. Když něco cítím, udělám z toho poznámku, za kterou se dá schovat.
 
 ---
 
@@ -50,7 +50,7 @@ Pět lidí u jednoho stolu, z toho jeden v pyžamu. Existuje pro to slovo, ale o
 
 Na chodbě vedle kuchyně visí rozpis služeb. Oldřich ho píše ručně, plnicím perem, a za každé jméno dává do závorky kategorii, jako by šlo o platovou třídu.
 
-Gabriel (3). Bojový specialista, šerovou entitu rozebere na součástky. Chval (4), jenže s tím vulkánem, co v sobě nosil, ho čtyřka vystihuje asi tak, jako „menší požár“ vystihuje Vesuv. Markéta (4), diagnostička, vidí do lidí jako rentgen. U Terezy je závorka prázdná, protože Tereza se do žádné tabulky nevejde. Sebe Oldřich na rozpis nepíše. Je mimo kategorie, je mu skoro sedm set let a o tom radši moc nepřemýšlím.
+Gabriel (3). Bojový specialista, šerovou entitu rozebere na součástky. Chval (4), což ho s tím vulkánem, co v sobě nosil, vystihuje asi jako „menší požár“ Vesuv. Markéta (4), diagnostička, vidí do lidí jako rentgen. U Terezy je závorka prázdná, protože Tereza se do žádné tabulky nevejde. Sebe Oldřich na rozpis nepíše. Je mimo kategorie, je mu skoro sedm set let a o tom radši moc nepřemýšlím.
 
 A úplně dole: Strachoň (5).
 
@@ -126,7 +126,7 @@ Odpoledne přišel Vrána.
 
 Na centrále už byl mockrát: jednat, hádat se, kvůli KRYSE, kvůli predátorům. Tentokrát přišel na návštěvu, a to je precedens.
 
-Stál ve dveřích kuchyně. Černá kůže, černé vlasy a pohled, kterým by šel krájet chleba. Šéf Temné hlídky, mimo kategorie. Říká se o něm, že by sežral slunce, kdyby ho to napadlo.
+Stál ve dveřích kuchyně: černá kůže, černé vlasy a pohled, kterým by šel krájet chleba. Šéf Temné hlídky, mimo kategorie. Říká se o něm, že by sežral slunce, kdyby ho to napadlo.
 
 V ruce držel basu piv.
 
@@ -164,17 +164,17 @@ Potom už se nemluvilo o ničem zásadním. O pivu. O tom, jestli bude tuhá zim
 
 Večer hlídka. Moje trasa vede z centrály přes Karlův most do Josefova, pak po nábřeží na Vyšehrad a zpátky. Do šera se cestou dívám po kouskách; tahá ze mě teplo rychleji než z ostatních a po pár minutách necítím prsty.
 
-Vyšel jsem po deváté. V Oldřichově kanceláři hořely svíčky a za sklem seděla jeho silueta. Sedí tam v deset večer, sedí tam ve tři ráno, a kdyby šlo nahlédnout staletí zpátky, seděl by tam taky. Sedm set let vstává a chodí do práce. Já mám po třech letech dojem, že bych si zasloužil dovolenou.
+Vyšel jsem po deváté. V Oldřichově kanceláři hořely svíčky a za sklem seděla jeho silueta. Sedí tam v deset večer, sedí tam ve tři ráno, a kdyby šlo nahlédnout staletí zpátky, seděl by tam taky. Sedm set let vstává a chodí do práce. Já jsem po třech letech zralý na dovolenou.
 
 Praha je v noci v šeru krásná. To slovo se mi příčí, pátá kategorie má do hlášení psát *v pořádku, bez anomálií*. Ale krásná je.
 
-Na Karlově mostě svítily uzly pod sochami, modře a zeleně, pod Nepomukem do zlata. Energie tekla pilíři dolů do řeky a řekou se vracela, pořád dokola jako krev. Stál jsem tam, dokud mi nezdřevěněly ruce, a poprvé jsem tu síť cítil celou, od Hradu po jezy.
+Na Karlově mostě svítily uzly pod sochami, modře a zeleně, pod Nepomukem do zlata. Energie tekla pilíři dolů do řeky a řekou se vracela, pořád dokola. Stál jsem tam, dokud mi nezdřevěněly ruce, a poprvé jsem tu síť cítil celou, od Hradu po jezy.
 
 V Josefově je klid od té doby, co Tereza opravila jádro. Prošel jsem Maiselovou, kde jsem tenkrát potkal Bretislava, a nahlédl přes zeď na Starý židovský hřbitov. Náhrobky tam v šeru žhnou jako knoty těsně po sfouknutí. Nic se nehýbalo. Tohle jsme zachránili.
 
-Na Vyšehradě je šero nejstarší v Praze. Stojí v něm zdi, které v normálním světě rozebrali na stavební kámen před staletími, a pod nimi leží další a další, vrstva na vrstvě, jako spis, do kterého se tisíc let jen zakládá.
+Na Vyšehradě je šero nejstarší v Praze. Stojí v něm zdi, které v normálním světě rozebrali na stavební kámen před staletími, a pod nimi leží další a další, vrstva na vrstvě, jako spis, do kterého se jen zakládá.
 
-Zpátky jsem šel po nábřeží. Město spalo a mně došlo, že hlídáme hlavně takovéhle noci: krize jsou výjimka, pravidlo je, že se nestane nic a někdo je u toho vzhůru.
+Zpátky jsem šel po nábřeží. Město spalo. Hlídáme hlavně takovéhle noci: krize jsou výjimka, pravidlo je, že se nestane nic a někdo je u toho vzhůru.
 
 Někde u Výtoně mě napadla ještě jedna věc: tohle je moje. Vlastnictví to není, na Prahu nemám list ani nabývací titul. Spíš já patřím k ní, jako příslušenství k věci hlavní. U zkoušky z občana jsem tu definici neuměl. Dneska bych ji dal.
 
@@ -186,7 +186,7 @@ Na most jsem se vrátil kolem jedenácté. Opřel jsem se o zábradlí a díval 
 
 Myslel jsem na lidi z centrály.
 
-Gabriel. Sedm let bojový specialista, trojka, strach místo motoru. V Josefově byl napjatý a úsečný. Úsečný je dál. Jenže v Kutné Hoře na něj zpoza brány mluvil hlas jeho otce, a nebyl to otec, byl to hlad, který si otce oblékl. Nebojí se od té doby míň. Bojí se ale o jiné než o sebe a dá se s ním vydržet.
+Gabriel. Sedm let bojový specialista, trojka, strach místo motoru. V Josefově byl napjatý a úsečný. Úsečný je dál. Jenže v Kutné Hoře na něj zpoza brány mluvil hlas jeho otce, a nebyl to otec, byl to hlad, který si otce oblékl. Míň se od té doby nebojí. Bojí se ale o jiné než o sebe a dá se s ním vydržet.
 
 Chval. Devět let ve službě, čtvrtá kategorie a pod čajem vulkán. Na Třeboňsku dal kus toho ohně Prameni a vrátil se lehčí; jako když člověku po letech dovolí sundat batoh s kamením. I čaj má od té doby lepší. Jemu to neřeknu.
 
@@ -194,7 +194,7 @@ Vrána. Pod Žižkovem našel predátora, který mu padesát let žral lidi. Mí
 
 Oldřich. Věra přišla a odešla, kabát visí dál ve skříni a Oldřich si ráno bere šedý oblek jako každý den. Jenže jí konečně řekl to, co čtyřicet let neřekl, a vypadá od té doby líp. Kámen mu nespadl ze srdce. Měl ho v krku, a ty jsou horší.
 
-Markéta. Na Šumavě poprvé za celou kariéru přestala jenom pozorovat. Otevřela ten svůj rentgen a půjčila ho Tereze, dívaly se spolu. Od té doby se umí smát i jinak než diagnosticky. Větvička na jejím nočním stolku svítí.
+Markéta. Na Šumavě poprvé za celou kariéru přestala jenom pozorovat. Otevřela ten svůj rentgen a půjčila ho Tereze. Od té doby se umí smát i jinak než diagnosticky. Větvička na jejím nočním stolku svítí.
 
 A Tereza. Holka, kterou jsem přivedl z josefovského hřbitova: studentka restaurování, průhledná aura a ruce, které spravují, co se rozpadá. V Josefově opravila jádro, v Kutné Hoře přeladila stříbro. Na Třeboňsku držela Chvala a na Šumavě přeladila uzel. Všude byla tichá a uprostřed, jako ten uzel, na kterém visí zbytek sítě.
 
@@ -224,7 +224,7 @@ Teď hlavu zvedla a sundala si brýle. „Ty chceš otázku. Obvykle chceš odpo
 
 „Dneska mám odpovědí dost a nevím, k čemu patří.“
 
-Opřela se, až židle zavrzala, a zapálila si. „Tak mluv.“
+Opřela se a zapálila si. „Tak mluv.“
 
 „Proč to děláme?“
 
@@ -272,7 +272,7 @@ Rozesmál jsem se, nahlas, o půlnoci, v archivu. Starej uraženě seskočil ze 
 
 ## 8.
 
-Spát jsem nešel. V jednu ráno hořely v Oldřichově kanceláři svíčky, na zdi visel portrét a pod ním meč, všechno na svém místě.
+Spát jsem nešel. V jednu ráno hořely v Oldřichově kanceláři svíčky. Portrét na zdi, pod ním meč.
 
 Vešel jsem bez klepání. Neklepu; vejdu do místnosti, jako by mi patřila, a čekám, kdo mě vyhodí. Oldřich mě zatím nevyhodil.
 
@@ -386,7 +386,7 @@ Srovnal jsem lahve do basy. Jsou zálohované, Vrána si pro ně přijde.
 
 Ve čtyři jsem byl na centrále sám.
 
-V konvici zbyl Chvalův čaj. Studený, ale i studený je lepší než cokoli, co bych uvařil já. Nalil jsem si a sedl si k oknu na Gabrielovo místo.
+V konvici zbyl Chvalův čaj. Studený, a pořád lepší než cokoli, co uvařím já. Nalil jsem si a sedl si k oknu na Gabrielovo místo.
 
 Praha spala. Milion a čtvrt lidí v postelích a nikdo z nich netuší, že mu pod městem tepe šero. Pod Josefovem spí jádro, pod Žižkovem dřímá něco, co jednou za měsíc dostane najíst. A dál od Prahy: pod Třeboňskem leží Pramen, pod Kutnou Horou čeká brána, na Šumavě dýchá les. Nevědí o tom a vědět nemusí, od toho je hlídka.
 
@@ -418,10 +418,6 @@ V kuchyni Chval u plotny s konvicí. Osmdesát stupňů, dva gramy, čtyři minu
 
 Gabriel u okna, v černém, mlčky. Markéta rovnou z noční a zase v pyžamu, neptám se. Tereza se sešitem.
 
-„To je zase čaj,“ řekla Markéta.
-
-„Je,“ řekl Chval a nalil jí.
-
 Sedl jsem si na svoje místo. Hrnek pálil do dlaní. Na chodbě visel nový rozpis: Gabriel (3), Chval (4), Markéta (4), Tereza a prázdná závorka. Dole Strachoň (5), noční trasa, každý den až do neděle.
 
 Pátá kategorie. Nejslabší na centrále, a na rozpisu sedmkrát.
@@ -434,7 +430,7 @@ Tereza přestala kreslit a nechala tužku ležet na papíře. Podíval jsem se n
 
 Karlův most, ráno, slunce nad Prahou.
 
-Šel jsem po něm v normálním světě, bez šera. Turisté se fotili s Nepomukem a prodavač akvarelů teprve rozkládal stojan. Někde u Kampy ladil chlap banjo a nedařilo se mu.
+Šel jsem po něm v normálním světě, bez šera. Turisté se fotili s Nepomukem a prodavač akvarelů teprve rozkládal stojan. U Kampy někdo ladil banjo.
 
 Pod nohama, pod dlažbou a hluboko v pilířích, držely uzly. Oldřichovy, staré stovky let. Drží, den co den.
 
