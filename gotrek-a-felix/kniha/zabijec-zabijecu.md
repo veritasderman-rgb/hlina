@@ -76,7 +76,9 @@ Chvíli bylo ticho. Pak se široká ramena pohnula.
 
 Byla to první slova od včerejšího poledne. Felix se rozhodl, že je bude považovat za pokrok.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Pochodovali celé dopoledne. Kolona se roztáhla do dlouhého hada, který se co chvíli zastavoval, protože vpředu uvázl vůz v závěji nebo se některý kůň splašil z padajícího kamení. V čele jeli kopiníci mladého pána z Hraničních knížectví. Jmenoval se Aurelio z Montecorvy a byl synem vévody, knížete nebo samozvaného krále. Felix to přesně nevěděl a zdálo se, že si tím není docela jistý ani Aurelio. Za jezdci šli Tileánci s píkami přes rameno. Každou chvíli některý z nich zavadil hrotem o skálu a celá řada to ocenila novou kletbou. Pak Estaliánci, zamlklí, s kušemi zabalenými do navoskovaného plátna. A úplně vzadu, v rozšlapané břečce, která zbyla po všech ostatních, táhlo deset trpaslíků z Karak Izoru dělo.
 
@@ -188,7 +190,9 @@ Felix se zarazil uprostřed kroku. Tu větu mu Gotrek řekl hned na začátku, k
 
 Přitáhl si plášť ke krku a šel dál.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Večer se utábořili v mělké kamenité kotlině, kterou ze tří stran kryly svahy. Na jejím severním konci stály nad cestou trosky trpasličí strážní věže. Z dálky vypadaly jako hromada kamení. Zblízka Felix rozeznal zdi z kvádrů slícovaných tak, že by mezi ně nevsunul nůž, a rozvalenou bránu s kamennou plošinou pro děla. Nad vchodem byla vytesaná trpasličí tvář. Mráz jí ubral nos a půlku vousů, ale oči dál přísně hleděly do průsmyku.
 
@@ -240,7 +244,9 @@ Kývl. Jednou, krátce. Pak se zase otočil k průsmyku.
 
 Felix si přitáhl deku pod bradu a zjistil, že se mu třesou ruce. Schoval je do podpaží a řekl si, že je to zimou.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 V noci se mu zdálo o Hamnirovi.
 
@@ -312,7 +318,9 @@ Felix polkl. „Gotreku, ty přece nemyslíš… Po všech těch letech?“
 
 „Tak ať přijde,“ řekl Gotrek do tmy. „Počkám na něj.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Vysoko nad kotlinou, v jeskyni tak plné páchnoucích kožichů, že v ní nebylo k hnutí, si šedý věštec Thanquol olízl z drápů ogří krev a s neskonalou spokojeností si říhl.
 
@@ -538,7 +546,9 @@ Gotrek se otočil zpátky k průsmyku.
 
 Nebylo to ne. Felix si tu větu dvakrát přeříkal, aby si byl jistý, a pak slezl dolů naostřit meč.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Přišli hodinu po půlnoci. Vánice ustala, mraky se roztrhaly a nad průsmyk vylezl Morrslieb, velký jako dno kotle. V jeho světle vypadaly zasněžené svahy jako vybělené kosti.
 
@@ -616,7 +626,9 @@ Gotrek na něj zíral. Pak se zachechtal, krátce a chraplavě, jako když se sy
 
 Dvůr se otřásl znovu.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Thanquol stál na římse a odmítal věřit vlastním očím.
 
@@ -654,7 +666,9 @@ A ten člověk, Felix Jaeger, stál kousek stranou s mečem v ruce a nedíval se
 
 Thanquol měl náhle velmi určitý pocit, že nadešel čas na strategický přesun.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Lurk Rozeklaný jazyk umíral dlouho a draho.
 
@@ -688,7 +702,9 @@ Na římse nad svahem stála bílá postava s jedním rohem. Byla sama.
 
 Felix už běžel.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Svah byl strmý a pod sněhem samý volný kámen. Felix dvakrát uklouzl. Podruhé sjel o pět kroků zpátky, rozedřel si pravou dlaň o hranu skály a zaklel tak, že by se začervenal i Kuno. Zaryl volnou ruku do sněhu a lezl dál.
 
@@ -732,7 +748,9 @@ Felix zavřel oči a nasál vzduch. Síra se táhla po větru dolů, do vedlejš
 
 Šel po čichu jako pes.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Našel ho na dně rokle mezi balvany, kde se sníh navál do závějí hlubokých po pás.
 
@@ -804,7 +822,9 @@ Rozmáchl se a hodil.
 
 Felix čekal na šplouchnutí nebo na ťuknutí o kámen. Nepřišlo. Řeka hučela dál.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Tělo spálili. Felix na tom trval a Gotrek se nepřel. Svezli ho po svahu do tábora, kde dohořívaly stany Aurelia z Montecorvy, které zapálil černý blesk, a hodili ho do ohně. Kuno se k nim beze slova přišoural s lahví lampového oleje. Čelo měl rozražené, prachovnici prázdnou a z klobouku mu zbyla půlka. Vylil na hranici olej do poslední kapky a odplivl si do plamenů. Bílá srst chytla zeleně a zasmrděla tak, že všichni ustoupili o deset kroků a jeden z Tileánců se pozvracel.
 
@@ -980,7 +1000,9 @@ Tvář se mu nepohnula. Do vousu mu sjela jedna slza a ztratila se v něm.
 
 „Já vím.“ Kirgi zavřel oči. „Já ho poslal.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Co následovalo, by Felix před lety považoval za směšné. Po dvaceti letech mezi trpaslíky to považoval za nevyhnutelné.
 
@@ -1036,7 +1058,9 @@ Kdysi v Karak Kadrinu mu starý Borek Vidlívous vyprávěl o sloupu přísahy. 
 
 Felix tomu tenkrát nerozuměl. Nerozuměl tomu ani teď. Jen mu poprvé připadalo, že by rozumět měl.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Loučení s kolonou bylo krátké.
 
@@ -1082,7 +1106,9 @@ Trpaslíci city mají, pomyslel si Felix. Jen je drží v tak hlubokém sklepě,
 
 Orri se zamyslel. „Za krále Skorriho Mrzouta, řekl bych. Nebo za jeho otce. Tři sta let? Čtyři?“ Mávl rukou. „Kámen se nemění tak rychle jako lidé, Herr Jaeger. To je na něm to pěkné.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Bránu by Felix sám nenašel, ani kdyby kolem chodil sto let.
 
@@ -1160,7 +1186,9 @@ Strážce knihy si ho prohlížel přes tlustá skla.
 
 Felix se neptal dál. Dlouho potom ale nemohl usnout.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Desátý den, nebo co Felix za desátý den považoval, našli svatyni.
 
@@ -1210,7 +1238,9 @@ Gotrek se zvedl. Díval se na sochu s prázdnýma rukama.
 
 Felix čekal, že k tomu něco dodá. Nedodal.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Trolobijci nemají hroby, vysvětlil Felixovi Orri, zatímco se šoural od jednoho mrtvého k druhému. Pro svůj lid umřeli v den přísahy a to, co přijde potom, je už jen dokončení. Nechávají se ležet, kde padli, se zbraní v ruce. Zavřou se jim oči. A zná-li je někdo, vyryje vedle nich do kamene jejich jméno.
 
@@ -1282,7 +1312,9 @@ Kirgi přikývl. Pomalu, jako by s tou odpovědí počítal.
 
 Felix seděl mezi dvěma trpaslíky, jejichž jména neznal, a díval se do lampy. Od Karak Hirnu to byla první pravda, kterou někdo z nich dvou řekl nahlas. On to nebyl.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Tu noc měl hlídku.
 
@@ -1372,7 +1404,9 @@ Brokk padl se sekerou v ruce a čelem k nepříteli. Byla to dobrá smrt. Grimni
 
 Tenhle na řetěz nepatřil. Tenhle měl jinou cestu.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Když Brokka uložili, sedl si Skarn stranou a položil si na kolena knihu.
 
@@ -1450,7 +1484,9 @@ Skarn chvíli seděl. Pak zavřel knihu, vstal, přehodil si řetěz přes ramen
 
 „Představit se.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Stál ve tmě, opřený o kamenného předka, a poslouchal.
 
@@ -1494,7 +1530,9 @@ Skarn počkal do deseti. Pak se otočil a šel zpátky tmou ke svým.
 
 Kamínek v botě zatlačil, jen trochu. Skarn šel dál.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Karak Kadrin uviděli pátý den po nálezu dýky a Felix ho nepoznal.
 
@@ -1544,7 +1582,9 @@ Gotrek šel ulicí a nerozhlížel se. U jednoho krámku přesto zpomalil. Sedě
 
 Gotrek odvrátil hlavu a přidal do kroku.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Král trolobijců je přijal ještě téhož dne.
 
@@ -1612,7 +1652,9 @@ Král se podíval na Gotreka.
 
 Gotrek mlčel. Ruka na topůrku se mu nepohnula.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Borkův dopis přinesl po audienci písař, drobný vrásčitý trpaslík s inkoustem na prstech i ve vousech.
 
@@ -1652,7 +1694,9 @@ Na chodbě si to zdůvodnil. Gotrek bude zítra stát před sloupem a řekne to 
 
 Znělo to dobře. Felix psal dost dlouho na to, aby věděl, že věty, které znějí dobře, bývají podezřelé. Možná se prostě bál.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Hargrim pro něj přišel večer, když se ve městě rozsvítily lampy.
 
@@ -1894,7 +1938,9 @@ Tén si změřil trolobijce od hřebene po boty. „Stojí,“ uznal.
 
 „Pak do úsvitu.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Felix seděl v cele, kterou mu přidělili, nad otevřeným deníkem. Napsal *Soud se konal při západu slunce* a hodinu se díval na tu řádku.
 
@@ -2070,7 +2116,9 @@ Skarn se díval na mrtvého Kamenokupce se sekerou v ruce. Potom na Gotreka.
 
 Odešel pozpátku, tváří k nim, až k bráně. Tam se otočil. Gotrek udělal tři kroky za ním a noha se mu podlomila. Zůstal klečet na jednom koleni uprostřed svatyně, opřený o sekeru, a díval se, jak se brána vyprazdňuje.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Do svítání zbývaly dvě hodiny a nikdo je nepočítal.
 
@@ -2180,7 +2228,9 @@ Gotrek se díval na dláto. Dlouho. Pak kývl, jednou, tím krátkým trhnutím 
 
 Ungrimm se zasmál. Krátce, jako když kladivo sklouzne po kovadlině. Několik trolobijců u stěny se zasmálo s ním, a bylo to poprvé od půlnoci, co v té síni někdo vydal jiný zvuk než sténání.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 „Nemůžu ti dát vojsko,“ řekl Ungrimm později, už bez ozvěny. Stáli u stolu v jeho síni, pod zlámanými sekerami, a král ukazoval do mapy vyškrábané do kamenné desky. „Sedm set jich táhne k Middenheimu. Tady mi zbylo dvě stě trolobijců, kterým věřím od dnešního rána, a posádka, která neudrží bránu, když ji někdo otevře zevnitř. Nejdřív musím vědět, že mám dům zamčený. Pak přijdu. S každým, kdo ukázal čistou hruď.“
 
@@ -2222,7 +2272,9 @@ Ungrimm sevřel okraj stolu. Felix si vzpomněl, co za strach viděl v těch oč
 
 „Hargrim říkal totéž, když ho nesli kolem,“ řekl tiše. „Opakoval jedno slovo. Myslel jsem, že blouzní.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Hargrim neblouznil. Ležel v nízké cele u lazaretu, bílý jako vosk, a když Felix vešel, otevřel oči dřív, než za sebou zavřel dveře.
 
@@ -2248,7 +2300,9 @@ Felix nevěděl, co na to říct. Pokýval hlavou.
 
 „Přijdu,“ řekl Hargrim. „S králem, nebo sám. Ten, kdo jim šeptá, mi snědl otce před očima. Přísahám při jeho jménu, že u toho budu, až mu to kladivo někdo vrátí do lebky.“ Pustil Felixovu ruku. „Teď běž. Chci spát a ty máš před sebou Sylvánii. To je horší než břicho.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Kirgiho našel Felix ve svatyni. Tén stál u hranice, bez přilby a bez kroužkové košile, a díval se do ohně. Kolem něj stála jeho družina, sedmnáct trpaslíků, kteří přežili noc. Orri Šedovous držel knihu oběma rukama, jako by mu ji někdo chtěl vzít.
 
@@ -2306,7 +2360,9 @@ Trolobijce ho rozbalil a položil do plamenů, opatrně, jak se pokládá poleno
 
 „Tenhle odmítl,“ řekl, nikomu určitému. Stránku z váčku nevytáhl.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Rozloučili se u brány, pod hradbami, na kterých už stály trojité stráže.
 
@@ -2510,7 +2566,9 @@ Pak tam nebyla.
 
 Felix si sedl. Kirgi už zase ležel. Gotrek seděl za plameny jako balvan a Felix se díval na jeho záda až do rána a hledal větu, kterou by to vzal zpátky. Žádnou nenašel. Uměl jich napsat tisíce a tahle jedna mu chyběla.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Šli celý den beze slova.
 
@@ -2618,7 +2676,9 @@ Poprvé za den se Gotrek a Felix podívali jeden na druhého. Trvalo to okamžik
 
 Kotouček na Felixově hrudi hřál. Už si nenamlouval, že od chůze.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Slunce zapadalo za kopec a kameny na něm zčernaly.
 
@@ -2756,7 +2816,9 @@ Mannfred vstal a přehodil si plášť přes rameno. U dveří se zastavil.
 
 Mannfred za sebou tiše zavřel.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Na ochozu foukalo. Zastavil se u cimbuří a díval se na svou zemi, jak to dělal každou noc od svého návratu. Byla ošklivá. Vždycky byla. Vlad ji miloval a Konrád ji týral a on ji zdědil jako pes zdědí blechy, a přece to byla jediná věc na světě, o které kdy řekl *moje* a myslel to vážně.
 
@@ -2800,7 +2862,9 @@ Zvedl ruku. V okně nad velkou síní, desátém v řadě, vzplálo rudé světl
 
 „Čtvrtý pád,“ řekl do větru a usmál se. Pak si vzpomněl na trpaslíka u brány, na to, jak ten starý řekl *zkus*, a úsměv mu vydržel o něco kratší dobu, než měl ve zvyku.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Šli v noci a spali ve dne. Totiž Felix a Kirgi spali ve dne. Snorri spal, kdykoli se zastavili, vestoje, vsedě, jednou opřený o kozí chlívek, a budil se s úsměvem. Ulrika za svítání mizela a za soumraku se vracela a nikdo se jí neptal kam.
 
@@ -2868,7 +2932,9 @@ Gotrekovi cuklo v koutku. Felix seděl o dva stoly dál a viděl to přes celou 
 
 Zaplatil druhé pivo taky.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Poslední den přečkali ve zřícené ovčárně pod hřebenem. Kirgi držel hlídku u vchodu a brousil si hlavici kladiva kamenem, což u kladiva nedávalo smysl, ale Felix se neptal. Snorri rozdělal ohníček velký jako dlaň a ohříval si nad ním kotlík.
 
@@ -2898,7 +2964,9 @@ Felix zavřel oči a předstíral spánek. Styděl se. Ani ne tak za to, že se 
 
 *Kdo z nás tří tu smí soudit.* Jednu větu už si přál vzít zpátky. Druhou k ní přidávat nebude.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Za soumraku přišla Ulrika a posadila se vedle něj na zbytek zdi. Ostatní balili. Bylo to poprvé, co si k němu sedla.
 
@@ -2950,7 +3018,9 @@ Ulrika si přitáhla kolena k bradě. Tak sedávala u ohně na cestě do Pustin,
 
 Odešla k ostatním. Felix zůstal sedět na zdi a přebíral si to, a čím déle si to přebíral, tím méně se mu to líbilo, protože měla pravdu.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Hřeben přešli o půlnoci.
 
@@ -3070,7 +3140,9 @@ Gabriella zvedla obočí. „Pan Nosohryz. Vy mě nepoznáváte.“
 
 „Škoda.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Vyložila jim to věcně, jako se vykládá jízdní řád dostavníků.
 
@@ -3110,7 +3182,9 @@ Hraběnka přikývla, jako by s tím počítala. Nejspíš počítala.
 
 „Trpaslíka by schodiště nepustilo. Dítě taky ne, hrabě ucítí svou krev na tři patra. Ale po Drakenhofu chodí čtyřicet živých sluhů. Nosí dříví, vynášejí, co je třeba vynést. Nikdo z pánů se jim nedívá do tváře.“ Sáhla vedle sebe a podala mu dva pruhy plátna. „Omotejte si předloktí. Obě. Podle toho se tu pozná člověk, který sem patří.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Nesl tác. Byla na něm miska ovesné kaše, krajíc a džbánek vody a byl to nejtěžší tác, jaký kdy nesl.
 
@@ -3284,7 +3358,9 @@ Felix sebral tác. Kaše na něm vystydla.
 
 Felix se zastavil ve dveřích. Kdyby tak čaroděj věděl. Ale to byla zpověď na jindy a starci v křesle klesla brada na prsa a tentokrát to byl jen spánek.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Dolů to šlo rychleji. Rytíř ve výklenku se nepohnul. Felix prošel kuchyní, kde tři ženy s obvázanými pažemi loupaly tuřín a ani jedna nezvedla hlavu, a sešel po schodech do sklepa s tácem pořád v rukou.
 
@@ -3524,7 +3600,9 @@ Kirgi se opíral o kladivo. Z ramene mu tekla krev do bílého vousu a zubil se.
 
 „Tak jsem vyhrál.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Řetězy rozsekl Gotrek. Dvěma údery, krátkými, a tentokrát mu Felix nemusel říkat, kam nemá mířit.
 
@@ -3576,7 +3654,9 @@ Gotrek na něj hleděl ještě chvilku. Potom si odfrkl, a v tom odfrknutí bylo
 
 „I ta naslepo. I když je to fušeřina.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Hraběnka přišla, když Ulrika seděla na okenním parapetu a obvazovala si předloktí pruhem z vlastní košile. Rána se už zatahovala. Kůže kolem ní byla šedá.
 
@@ -3788,7 +3868,9 @@ Felix udělal krok k němu.
 
 „Nesahej na mě, človíčku,“ řekl Gotrek. Řekl to tiše a zuby mu při tom drkotaly. „Teď ne.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Den přečkali ve stejné ovčárně jako předtím. Ulrika zalezla do sklípku pod podlahou a přitáhla za sebou poklop. Maxe uložili do sena. Usnul dřív, než mu Felix podložil hlavu, a ze spaní se usmíval. Kirgi si nechal od Snorriho zašít stehno. Snorri šil dratví a stehy měl jako na pytli brambor, ale držely.
 
@@ -3908,7 +3990,9 @@ Felix seděl a měl pocit, že mu někdo vrátil něco, o čem nevěděl, že to
 
 Snědl ji celou.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Felix zůstal na zápraží, i když Gotrek zalezl dovnitř. Vytáhl deník a olůvko. Prsty měl zkřehlé a písmo mu ujíždělo.
 
@@ -3992,7 +4076,9 @@ Všichni se podívali na Felixe.
 
 „Tak to bude v pořádku,“ řekla Gabriella. „Tihle vás taky nebudou mít rádi.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Loučila se krátce. S Maxem jedním kývnutím. Ti dva se měřili pohledem, stařec s bílým vousem a žena, která nezestárla za tři sta let, a Felix si vzpomněl, že už před sedmnácti lety spolu mluvili jako dva šermíři, kteří odložili kordy jen na dobu večeře.
 
@@ -4058,7 +4144,9 @@ Odešla pěšky, do kopce, k hradu, ve kterém nesvítilo jediné okno. Hubený 
 
 „To je hraběnka,“ řekla Ulrika.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Jeli nocí. Felix seděl na kozlíku a opratě měl omotané kolem zápěstí, protože vraníci táhli, jako by za nimi hořelo. Nefrkali. Kopyta dopadala na zmrzlou cestu v dokonale stejném rytmu a za celou první noc ani jeden z nich nezakopl. Bylo to horší, než kdyby se plašili.
 
@@ -4178,7 +4266,9 @@ Nad dlaní se rozsvítil plamínek. Byl žlutý a drobný. Ale neblikal, a hoře
 
 Kirgi usoudil, že je vhodná chvíle, a s velkým rachotem otevřel konzervu.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Čtvrtý den koupil Felix ve vsi u Krugenheimu pytel ovsa. Koně ho nepotřebovali, ale kočár se čtyřmi vraníky, který nikdy nekrmí, budil pozornost, a pozornost bylo to poslední, co chtěli. Ves byla napůl prázdná. Kdo zůstal, díval se na ně zpoza okenic.
 
@@ -4256,7 +4346,9 @@ Bylo to drzé. Před měsícem by se to neodvážil říct. Trolobijce mu ale p�
 
 „Jo,“ řekl Gotrek. Pustil mu ruku. „Ale ne kvůli sobě.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Sedmou noc vyjeli z lesa na holý hřeben a Felix zatáhl za opratě tak prudce, že vraníci poprvé zaváhali.
 
@@ -4416,7 +4508,9 @@ U talabheimského přívozu je vyložili za svítání. Gerda se neptala na jmé
 
 Pramice odrazila.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Trpaslíky uviděli devátý den, v poledne, na staré říšské silnici za Bergsburgem.
 
@@ -4512,7 +4606,9 @@ Stáli u krajnice, dokud neprošlo poslední dělo. Prach se usazoval.
 
 „Podruhé kvůli tomu, že posílá sedm set seker do lidské války a nechává doma svého syna s tři sta.“ Bývalý tén si přehodil plášť přes ramena. „Měl jsem pravdu. Nikdy jsem si nepřál mít pravdu míň.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Dopis otevřel Felix až večer. Seděl na kozlíku, koně šli sami a Morrslieb svítil dost na čtení.
 
@@ -4556,7 +4652,9 @@ Felix se usmál do tmy. Trolobijce o Hamnirovi promluvil. Sám, bez ptaní, popr
 
 Zapsal si ji ještě tu noc, aby ji nezapomněl.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Následujícího dne v poledne zastavili u potoka. Felix si šel umýt obličej. Když se vrátil, našel Kirgiho, Snorriho a Maxe, jak stojí v půlkruhu kolem zadního kola a mlčí.
 
@@ -4610,7 +4708,9 @@ Když se Gotrek probudil, slunce stálo nízko. Posadil se, promnul si oko a roz
 
 Gotrek vstal, protáhl se, až mu luplo v obou ramenou, a šel k potoku. Felix se díval, jak jde. Kulhal. Ale ramena nesl jinak.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Koně se rozpadli sedmnáctý den, o čtyři dny dřív, než hraběnka slíbila.
 
@@ -4692,7 +4792,9 @@ Pak uviděl toho, kdo klepal.
 
 „Děkuji, Ludvíku. Jistě pomohla.“ Max se opřel o veřeje. „Mám v tom domě ještě postel?“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Ulrikstrasse číslo tři byl úzký dům o čtyřech patrech, napěchovaný knihami tak, že se po schodech chodilo bokem. Řád Zlatého kladiva, tajné bratrstvo, které prý třicet let bdělo nad Říší z téhle adresy, se skládal ze tří starců, jedné hospodyně a dvanácti učňů, z nichž nejstaršímu bylo devatenáct.
 
@@ -4776,7 +4878,9 @@ Kuno ho vyvedl ven a tvářil se soucitně.
 
 „Visí stejně,“ řekl. „Pamatuješ? Ať máš pravdu, nebo ne.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Skarn Haldriksson stál na okraji jámy a díval se, jak se plní.
 
@@ -4896,7 +5000,9 @@ Díval se na skálu, která hořela, a myslel na trpaslíka, který před osmdes
 
 Tři noci.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Felix se probudil vestoje.
 
@@ -5030,7 +5136,9 @@ Loď minula jižní bránu tak nízko, že jí Felix viděl do oken. Zahlédl v 
 
 Kašna to nepřežila.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Vylézali po provazových žebřících. Bylo jich sto dvacet. Ti zbylí, vysvětlil později Ungrimm, šli pěšky s vojskem a dorazí, až bude co vyprošťovat.
 
@@ -5136,7 +5244,9 @@ Gotrek se na něj díval. Felix v jeho tváři viděl něco, co tam nevídal. Z�
 
 „Tak si pospěš. Ten cirkusovej stan dlouho nevydrží.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Odpoledne stáli Gotrek a Kirgi na jižní hradbě. Felix seděl kus od nich, zády k cimbuří, a psal. Neposlouchal. Slyšel to stejně.
 
@@ -5168,7 +5278,9 @@ Gotrek si odfrkl. Kirgi také. U trpaslíků to stačilo.
 
 Felix si to zapsal. Rovně.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Třetího dne ráno přišli orkové.
 
@@ -5274,7 +5386,9 @@ Felix polkl.
 
 „Tak vidíš.“ Gotrek zatnul sekeru do dlažby mezi svýma nohama, až vylétly jiskry, a opřel se o ni oběma rukama. „Stůj tu se mnou. Bude to dlouhé.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Bylo to dlouhé.
 
@@ -5314,7 +5428,9 @@ Dole mezi hřebeny se zvedl řev. Jiný než předtím. Viděl, i bez skla, jak 
 
 Gotrek držel topůrko. Dřevo skřípalo.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Přinesli ho za soumraku, když výpad zatroubil k návratu. Nesli ho na štítě čtyři trolobijci a Kirgi šel vedle a držel mu hlavu.
 
@@ -5392,7 +5508,9 @@ Snorri se napil. Polkl.
 
 Potom už neřekl nic.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Zpívali mu na Königsplatzu, v dešti, mezi troskami kašny a břichem vzducholodi.
 
@@ -5484,7 +5602,9 @@ Gotrek se za ním díval.
 
 „Otočil jsem se a šel dál.“ Trolobijce si odplivl na dlažbu krypty. „Někdo se u něj zastavil místo mě.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Ulrika přišla hodinu před půlnocí. Vklouzla do krypty postranním schodištěm, mezi dvěma fanatiky, kteří ji měli za markytánku, a z pláště jí kapala voda.
 
@@ -5544,7 +5664,9 @@ Podal ruku Gotrekovi. Trolobijce ji stiskl. Trvalo to přesně tak dlouho, jak t
 
 Vyšel po schodech. Nahoře, než zmizel, bylo slyšet, jak si začal pohvizdovat.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Felix to viděl z viaduktu.
 
@@ -5584,7 +5706,9 @@ Slyšel. Hluboko pod nohama, ve skále, tlumené, jako když někdo bije na dve�
 
 Běželi.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Zeď v kryptě vydržela tři rány.
 
@@ -5672,7 +5796,9 @@ Felix nevěřil vlastním očím. Skarn Haldriksson pustil z ruky řetěz, na kt
 
 Zmizel v prachu. Ti s kůží za ním.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Kirgi ležel na zádech. Spánek měl vmáčknutý dovnitř a z ucha mu tekla krev, tenká, světlá.
 
@@ -5732,7 +5858,9 @@ Trolobijce si sáhl do vousů. Rozdělil je. Zapletl třísku do vlastního copu
 
 Vstal.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Krypta byla jejich. Stálo v ní čtyřicet oranžových hřebenů. Ze sta dvaceti, které přiletěly. Na dlažbě leželi ostatní, a leželo tam dvakrát tolik černých. Nikdo z těch s runou nepožádal o milost. Nikdo by ji nedal.
 
@@ -5838,7 +5966,9 @@ Naklonila se. Políbila ho na čelo, zlehka, jako se líbají děti a mrtví. Po
 
 Zůstal sedět na schodech. Srdce mu bilo. Nakřivo, říkala. Nikdy si toho nevšiml.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Max seděl v knihovně, v křesle, které tu na něj tři roky čekalo. Na kolenou měl otevřený foliant a nečetl. Když Felix vešel, zvedl hlavu.
 
@@ -5908,7 +6038,9 @@ Max vzal amulet do kapesníku. Nedotkl se ho holou rukou.
 
 „Jako čaroděj jsem tři roky seděl v křesle a někdo jiný mi hýbal ústy.“ Zavázal kapesník na uzel. „Udělal bych totéž. Běž za ním. Sedí na střeše.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Na střechu domu číslo tři v Ulrikstrasse se lezlo po žebříku a pak vikýřem. Felix to zvládl napodruhé.
 
@@ -6190,7 +6322,9 @@ Bylo teplé. Bylo to jako vzít do dlaně něčí ruku. Váha mu stáhla paži k
 
 „Mám ho!“ křikl. Nevěděl komu. „Gotreku, mám ho!“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Gotrek ho slyšel.
 
@@ -6306,7 +6440,9 @@ Skarn Haldriksson se podíval na své ruce, na to, co z něj vytékalo. Potom na
 
 Zemřel vkleče. Nepřevrátil se.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Mísa praskla.
 
@@ -6604,7 +6740,9 @@ Oko zůstalo otevřené. Dívalo se na nebe.
 
 Felix seděl.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Přišli. Nevěděl kdy.
 
@@ -6754,7 +6892,9 @@ Ungrimm slezl z lešení. Položil dláto zpátky do důlku.
 
 „Zůstane tu,“ řekl. „Na příště.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Kladivo vrátil Felix téhož dne.
 
@@ -6778,7 +6918,9 @@ Sedlo. Runy se rozsvítily, jednou, slabě, a pohasly.
 
 „Já vím. Proto ti to říkám.“
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Zůstal v Karak Kadrinu tři dny. Druhého přišel posel.
 
@@ -6846,7 +6988,9 @@ Felix si hodil tlumok na záda.
 
 Sešel z hradby po zadním schodišti a vyšel postranní brankou. Nečekal, jak to dopadne. Nebyla to jeho zášť. A měl dojem, že Ungrimm by nechtěl, aby u toho, co řekne, seděl pamětník s olůvkem.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Tu noc spal pod širým nebem, u brodu, kde se před půl rokem zouval.
 
@@ -6870,7 +7014,9 @@ Probudil se před svítáním. Oheň vyhasl. Na druhém břehu stála hora a kou
 
 Zapsal si to. Co viděl. Kdo byl ten druhý, to si nedomyslel.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Cesta domů trvala do podzimu. Zapisuji z ní jen to, co k tomu patří.
 
@@ -6922,7 +7068,9 @@ Otto se zeptal, jestli je toho víc.
 
 Řekl jsem, že jeden svazek. Poslední.
 
-<p style="text-align:center">* * *</p>
+::: predel
+\* \* \*
+:::
 
 Borkův dopis jsem přečetl až doma.
 
