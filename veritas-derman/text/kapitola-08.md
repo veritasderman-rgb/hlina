@@ -548,7 +548,7 @@ Jeden z lapků se obrátil k ohni a já mu uviděl do tváře. Oči měl prázdn
 
 Udělal jsem krok dozadu a šlápl na větev. Samozřejmě. Aelar se v hrobě obrátil. Tábor vyletěl, šedý plášť přirazil víko a skočil na koně, a než Faelar stačil založit šíp, byli pryč do tmy. V trávě u vozu zůstalo ležet pár mincí.
 
-Sebral jsem jednu. Stříbrná. Na líci věž, nad ní tři hvězdy v oblouku a kolem písmena. Tu ražbu jsem znal. Stejnou minci jsem před pěti lety sebral u lapky v lese u Murannu a nosil ji zašitou v lemu kabátce, dokud mi kabátec i s ní nevzali v Athkatle.
+Sebral jsem jednu. Stříbrná. Na líci věž, nad ní tři hvězdy v oblouku a kolem písmena. Tu ražbu jsem znal. Stejnou minci jsem před pěti lety sebral u lapky v lese u Murannu a nosil ji zašitou v lemu kabátce, dokud mi kabátec i s ní nevzali v Čarotvrzi.
 
 Ráno jsem ji položil na stůl před Raistlina. Vzal ji do prstů a zbledl.
 

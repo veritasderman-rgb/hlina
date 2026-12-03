@@ -4,7 +4,7 @@ Fakta zavedená v rukopisu nad rámec osnovy. Při dalších úpravách je drže
 
 ## Stříbro Raslemtarů
 - Pečeť i ražba: věž a nad ní tři hvězdy v oblouku. Veritase stříbro brní v prstech.
-- Minci od lapky (1366) nosil Veritas zašitou v lemu kabátce; přišel o ni v Athkatle 1368. Stejnou ražbu najde 1371 u Nashkelu.
+- Minci od lapky (1366) nosil Veritas zašitou v lemu kabátce; přišel o ni 1368 při příjezdu do Čarotvrze, kde mu vzali šaty. Stejnou ražbu najde 1371 u Nashkelu.
 - Stříbrný prach pod víčky je pojivo kouzla podrobení (Zonr, lapka u Nashkelu); vymývá se vinným octem.
 - Thalaxia je od Castle Tethyr slepý na levé oko. Měl knihu ve stříbrných deskách a stříbrný srp na vytržení uzlu; obojí shořelo s ním v Darromaru 12. Mirtulu 1377.
 
