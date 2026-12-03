@@ -371,3 +371,243 @@ Raistlin seděl na palubě, sestřinu hlavu v klíně. Spala. Hladil ji po vlase
 Avalach, který ležel na zádech vedle stěžně a díval se do plachet, k tomu řekl jen: „Lidé. Dva tisíce let na jedno sloveso.“
 
 A potom, protože byl vždycky včas, usnul.
+
+* * *
+
+Domů jsem šel tři měsíce a nikdo mě nehonil.
+
+Na to se nedá zvyknout hned. Prvních pár nocí jsem se budil a čekal chlad zpode dveří. Čekal jsem mravenčení. Sahal jsem si pod žebra. Avalach, který šel s námi až po Iriaebor, mi nakonec řekl, že jestli si na to místo sáhnu ještě jednou, uváže mi ruku k opasku.
+
+V Iriaeboru jsme se rozešli. Raistlin a Alana zamířili na sever, do Hlubiny, do toho domu s kaplí, kde otcové kladli synům ruku na hlavu. Alana chtěla tu kapli předělat na knihovnu. Raistlin chtěl učit děti loross, pořádně, i se všemi významy každého slova. Objal mě u brány tak, že mi vyrazil dech, a řekl, že mi bude psát. Píše. Každý měsíc, dvanáct stran, a jedenáct z nich je o gramatice. Někdy si při tom čtení vzpomenu na Black Johna a musím odložit brýle.
+
+Avalach se neloučil. To se od něj ani nečekalo. Jednoho rána prostě seděl na koni, obráceném k západu, k moři, k hradu jisté vdovy po paladinovi, které dlužil poslední hlášení.
+
+„Co jí napíšeš?“ zeptal jsem se.
+
+Zamyslel se.
+
+„Žije. Je to hlupák. Už netřeba.“
+
+„To je všechno?“
+
+„Vždycky to bylo všechno.“ Pobídl koně. Po deseti krocích ho zastavil, aniž se otočil. „Světlý bratře.“
+
+„Ano?“
+
+„Tenkrát u toho ohně. To maso. Bylo krysí. Nikdy jsem ti to neřekl.“
+
+Odjel dřív, než jsem po něm stačil něčím hodit. Vídám ho. Jednou za pár let se objeví ve dveřích, vždycky když ho nejmíň čekám a nejvíc potřebuji, nezestárlý ani o den, vypije mi nejlepší víno a kritizuje mi knoty. Naposledy přivezl s sebou mladou drowku, kterou představil jako svou žačku, a ta se na mě dívala, jako by si pod pověstným lampářem představovala někoho vyššího.
+
+Do Darromaru jsem došel na podzim, sám, pěšky, s holí, na které visela zhaslá lampa, a s pánvičkou v ranci.
+
+Dorka věšela prádlo na dvorku. Viděla mě přes plot. Neupustila koš, na to je příliš praktická, postavila ho pečlivě na zem, utřela si ruce do zástěry a došla k brance.
+
+„Tak co,“ řekla. Hlas měla úplně klidný. Jen ty ruce pořád utírala. „Mravenčí?“
+
+„Nemravenčí. Už nikdy.“
+
+Podívala se mi do očí. Dlouho. Hledala v nich to, co tam vídala těch osm let, tu věc vzadu, kvůli které se v noci budila a poslouchala, jestli dýchám normálně.
+
+Nenašla ji. Viděl jsem, jak jí to dochází, jak se jí pomalu, po kouskách, uvolňují ramena.
+
+„No sláva,“ řekla Dorka. „To bude dříví.“
+
+Vytáhl jsem z rance pánvičku a podal jí ji. Vzala ji, obrátila, přejela palcem po té nové prohlubni na dně.
+
+„Co to je?“
+
+„Drowka. Trefil jsem ji.“
+
+„Tys někoho trefil?“
+
+„Napoprvé.“
+
+Dorka si přitiskla pánvičku k hrudi jako dítě. A teprve potom, s tou litinou mezi námi, mě objala a rozbrečela se, nahlas, vztekle, a mezi vzlyky mi vyčetla, že jsem hubený, špinavý, že jsem se tři měsíce neozval, že kuře jsem určitě nesnědl první, a že jestli jí to ještě jednou udělám, tak uvidím.
+
+„Vezmeš si mě?“ zeptal jsem se, když se nadechovala.
+
+„Ne,“ řekla do mého ramene. „Ale ptej se dál. Mně se to líbí.“
+
+Ptám se každý rok, v ten den. Patnáctkrát řekla ne. Loni řekla, že si to rozmyslí, a já z toho měl takovou radost, že jsem rozbil dva korbele.
+
+Matka seděla nahoře u okna. Když jsem vešel, neotočila se hned. Dívala se k jihu, na nebe, na kterém nebylo nic.
+
+„Přestalo to,“ řekla. „V létě, jedné noci. Seděla jsem tady a najednou jsem věděla, že jsi to pustil. Pětatřicet let jsem tě cítila, chlapče, na dálku, jako když bolí zub. A pak ne.“ Teprve teď se obrátila. Byla drobná a stará a usmívala se tak, jak jsem ji neviděl usmívat se od Velenu. „Tak pojď. Ať se podívám na obyčejného kluka. Vždycky jsem jednoho chtěla.“
+
+* * *
+
+Zbytek jsou léta a o těch se dá psát rychle.
+
+Zlomený obouručák jsem donesl do Athkatly, do domu Řádu zářícího srdce. Trvalo mi dva roky, než jsem se k tomu odhodlal, protože jsem se bál brány, u které mi kdysi unavený voják řekl, ať mě sper ďas, zmetka kouzelnickýho. Stál tam jiný voják. Zeptal se na důvod návštěvy. Řekl jsem mu, že už nejsem ani zmetek, ani kouzelnický, a on na mě civěl, jako bych spadl z měsíce. Prelát Ungur přijal meč vkleče. Visí teď v jejich kapli pod oknem na východ a každé ráno na něj svítí slunce. Black Johnovi by se to líbilo. Dvě hodiny by o tom vykládal.
+
+Medailonek s Tormovou rukavicí jsem nesl dál. Na jedno místo v Tethyru, k jedné díře v zemi, ke které se chodí jen v noci a jen když musíte. Dolů jsem nešel. Stál jsem u vchodu a zavolal jméno. Vyšel ven po hodině, bledý muž ve středních letech, s Johnovým nosem a s Johnovou bradou a s očima, jaké John nikdy neměl. José. Panoš upíra. Vzal ten medailonek do dlaně a díval se na něj a já mu řekl, co jsem měl vyřídit: že ho bratr hledal čtyřicet let. Že by ho hledal dalších čtyřicet. A že u Torma je místo i pro ty, kdo sloužili špatnému pánu, pokud sloužili věrně.
+
+„Můj pán není špatný,“ řekl José. Byla to první věta, kterou jsem od něj kdy slyšel. „Jen je mrtvý. To je rozdíl.“
+
+„Já vím,“ řekl jsem. „Znal jsem ho. Jmenoval se jako já.“
+
+Pověsil si medailonek na krk a vrátil se do tmy. Nevím, co s ním je. Nevím, co je s jeho pánem. Vím jen, že se o dva měsíce později, ráno, na prahu mého krámu v Kotlářské ulici našel balíček bez podpisu, a v něm knot. Jeden jediný, máčený podle receptu z Neverwinteru, stočený do kroužku. A lístek, písmem, které jsem neznal, protože jsem ho nikdy neviděl psát: *Na později.*
+
+Schoval jsem si ho.
+
+Roku 1387 vyhnalo královské loďstvo z Velenu poslední piráty. Černovous prý neskončil dobře, ale to je jiná písnička a nezpívám ji já. Šel jsem se tam podívat, sám, poprvé od třiasedmdesátého. Čekal jsem trosky. Byly tam. Čekal jsem otcův hrob, na obecním hřbitově za hradbami, pod kamenem, který mu postavili jeho strážní. Byl tam taky.
+
+Nečekal jsem ticho.
+
+Ve Velenu se totiž odjakživa v noci zvonilo. Hlídka chodila ulicemi s loučemi a zvonci, aby odháněla to, co po setmění vystupovalo ze zdí. Vyrůstal jsem s tím. Usínal jsem při tom. A tu první noc, kdy jsem ležel v hospodě u přístavu, jsem do rána nezamhouřil oko, protože žádný zvon nezazněl.
+
+„Už dva roky,“ řekl mi hospodský ráno. „Od léta pětaosmdesátýho. Jedný noci prostě přestali chodit. Všichni. Starej kapitán, utopená nevěsta, ti oběšenci z mola. Jako když utne. Kněží říkaj, že je to zázrak. Já říkám, že je to škoda, cizinci se na ně jezdili dívat.“
+
+Absargův dům na konci města nestál. Shořel už za Černovouse. Zůstaly jen základy a v nich, uprostřed, kus podlahy z velké místnosti. Klekl jsem si tam. Položil jsem na ty dlaždice ruku. Byly teplé od slunce a nebylo v nich nic, vůbec nic, jen kámen. Kořen byl doma, hluboko, a spal.
+
+Za měsíc jsme se stěhovali.
+
+* * *
+
+Je rok 1400 a já mám hostinec.
+
+Stojí ve Velenu, u přístavu, třetí dům od mola, a jmenuje se U Flambované topinky. Hosté se ptají, co to znamená. Říkám jim, že je to jídlo. Dorka ho skutečně vymyslela, aby se neřeklo: chleba opečený na sádle, s česnekem, polije se pálenkou a zapálí u stolu. Jde to na dračku. Pokaždé, když ho nesu přes lokál a plamen mi olizuje palec, slyším hlas, který říká, že by nerad skončil jako flambovaná topinka jen proto, že mám špatnou náladu.
+
+V každém okně hoří lampa. To je moje podmínka a Dorka nad ní obrací oči, protože olej něco stojí. Lampy pořád prodávám, vzadu, v přístěnku, a rybáři tvrdí, že s mými lucernami se v mlze trefí domů líp. Nemají v sobě nic kouzelného. Vím to jistě. Jen dobrý knot a čisté sklo.
+
+Matka umřela před čtyřmi lety, v zimě, ve spaní. Leží vedle otce. Nechal jsem jim udělat jeden kámen a dal jsem na něj vytesat jen jména a pod ně jednu větu, kterou vymyslela Dorka: *On hlídal město. Ona hlídala jeho kluka.* Chodím tam v neděli. Vyprávím jim, co je nového. Otci hlavně o tom, kolik sudů se vytočilo, to by ho zajímalo.
+
+Chodí sem lidé. Někteří jen na pivo. Někteří kvůli mně, i když se tváří, že kvůli pivu.
+
+Loni na jaře přišla stará paní o holi, vyschlá, opálená, s vlasy bílými jako mořská pěna, sedla si ke stolu u okna a poručila si rum. Poznal jsem ji podle hlasu. Ten hlas jsem poprvé slyšel jako osmnáctiletý, zavřený v bedně v podpalubí. Kapitánka Licka, postrach Nelantheru, pirát s ženským jménem, kterému se všichni smáli, dokud ho nepotkali. Je jí přes osmdesát. *Rozmarná vdova* prý shnila v nějaké zátoce. Vypila tři rumy, nezaplatila a řekla mi, že jsem byl nejužitečnější náklad, jaký kdy vezla, protože se kolem mě nekazila voda v sudech. Dal jsem jí čtvrtý na účet podniku.
+
+Na podzim se tu stavili dva tlustí starci v medvědích pláštích se sobolími límci. Hádali se, komu z nich mám nalít první.
+
+A v létě, to je sotva pár měsíců, vedla kolem přístavu houf poutníků žena v zelené a temně modré. Musí jí být sedmdesát. Šla zpříma, s mošnou přes rameno, viditelně neozbrojená, a vypadala, že se nezalekne ani třicítky banditů. Sestra Tera Aermaner z kláštera Subotami. Vyběhl jsem ven i se zástěrou.
+
+Poznala mě hned. Usmála se a pohodila hlavou, úplně stejně jako tenkrát na cestě do Přátelské náruče.
+
+„Tak co, Veritasi,“ řekla. „Našel jsi svůj cíl?“
+
+„Našel,“ řekl jsem. „Asi. Nevím. Mám hospodu.“
+
+„A byla ta cesta k němu dlouhá?“
+
+„Hrozně.“
+
+„A s jakou vírou a jakou odvahou jsi po ní kráčel?“
+
+Zamyslel jsem se. Poctivě.
+
+„Většinou jsem po ní utíkal,“ přiznal jsem. „A zvracel. A třikrát jsem omdlel.“
+
+„Ale došel jsi?“
+
+„Došel.“
+
+„Tak vidíš,“ řekla Tera. „Kdo ti řekl, že se po cestě nesmí utíkat?“
+
+Pětatřicet let. Pětatřicet let ta ženská odpovídá otázkami a já jí na to pořád skáču. Dal jsem poutníkům polévku zadarmo. Dorka se zlobila až do večera.
+
+* * *
+
+Letos v zimě umřel arcimág Rauko.
+
+Přišlo to poštou, obyčejnou, pomalou, jakou teď chodí všechno, protože portály se sice vrátily, ale lidé si odvykli jim věřit. Pohřeb na panství Wolfburg, na den toho a toho. Nikdo mě nezval. Proč taky. Mluvil jsem s ním jednou v životě, na žebříku.
+
+Jel jsem. Čtyři neděle tam, čtyři zpátky, v mém věku a s mými koleny. Dorka prohlásila, že jsem zešílel, a zabalila mi kuře.
+
+Wolfburg je krásné místo. Vinice na svazích, kamenný dům, a všude vlci, velcí, šedí, ochočení jen napůl, kteří leželi kolem cesty a dívali se na smuteční hosty žlutýma očima, jako by je počítali. Přijela královna, stará už a o holi. Přijeli bitevní mágové, stovky, v šedém. Přijeli trpaslíci, elfové, vyslanci měst, z nichž polovina existovala jen proto, že ten člověk kdysi stál tam, kde stál.
+
+Uložili ho do rakve z křišťálu. Průhledné jako voda. Ležel v ní v červeném plášti, s rukama složenýma na jílci černého meče, a tetování na jeho hřbetech rukou se už nehýbala. Vypadal jako spící. Vypadal, a to mě rozčílilo, pořád pompézně.
+
+Stál jsem v zástupu, hodně vzadu, a díval se na něj. Pompézní pacholek z Athkatly, přivázaný k židli. Spratek. Arcimág. Muž, který mi řekl, že smůla není totéž co prohra, a měl pravdu, i když mu to přiznávám nerad i po smrti.
+
+A přísahám, že jak jsem se na tu křišťálovou rakev díval, měl jsem pocit, že v ní něco nesedí. Ne že by nebyl mrtvý. Mrtvý byl, to poznám, viděl jsem jich dost. Ale tak, jak je mrtvý herec na konci hry, který už v zákulisí stahuje paruku a myslí na další roli. V jednu chvíli, když na křišťál dopadlo slunce, zdálo se mi, že se v něm zeleně zablesklo. Jako jarní list.
+
+Vzpomněl jsem si na pyramidu a na kola a na muže v zelené zbroji. A řekl jsem si: Veritasi, tohle není tvůj příběh. Tys jim jen podržel dveře.
+
+U rakve stál celou dobu stařec.
+
+Malý, vyschlý jako kořen, v prostém šedém rouchu, bosý, bez klobouku, bez hole, s prázdnýma rukama. Vlasy měl bílé a tak řídké, že mu prosvítala kůže. Tvář pořád rozbitou. Stál tam nehybně od rána do večera a nikdo si netroufl ho oslovit.
+
+Večer, když se zástup rozešel k hostině, zůstal jsem. Nevím proč. Došel jsem k němu, těch pár kroků po trávě, a postavil se vedle. Dlouho jsme mlčeli.
+
+„Lampář,“ řekl nakonec. Přízvuk mu za ta léta trochu změkl. „Už nenosíš těžké.“
+
+„Už ne, mistře.“
+
+„To je vidět. Chodíš jako člověk, který nic nedrží.“ Pootočil ke mně tu svou masku. „Slyšel jsem, žes to udělal. Tenkrát. Nikdo mi to neřekl. Ale v jednu chvíli, na té věži, se celý svět nadechl. Poznal jsem to. Řekl jsem si: aha. Lampář.“
+
+Nevěděl jsem, co na to říct. Tak jsem řekl první hloupost, která mi přišla na jazyk.
+
+„Je pravda, že pěstujete rýži?“
+
+V rozbité tváři se cosi pohnulo. Tentokrát jsem si byl jistý. Byl to úsměv. Křivý, nepovedený, zarostlý jizvami, ale úsměv.
+
+„Na pobřeží. Všichni říkali, že to nepůjde. Špatná voda, špatné slunce.“ Sáhl do rukávu a vytáhl plátěný pytlíček, ne větší než pěst. Podal mi ho. Byl těžký a šustil. „Čtvrtý rok to vyrostlo. Uvař to své ženě. Hodně vody, málo soli, a nemíchat. Kdo míchá rýži, nemá trpělivost, a kdo nemá trpělivost, nemá nic.“
+
+Vzal jsem si ho oběma rukama.
+
+„Mistře,“ řekl jsem. „Ten v té rakvi. On je…“
+
+„Můj přítel,“ řekl starý Ho. Díval se na křišťál, na kterém dohasínalo slunce. „Čtyřicet let. A neptej se mě na to, na co se chceš zeptat, lampáři. Ty svoje dveře jsi už zavřel. Nech ostatním jejich.“
+
+Nechal jsem. Rýži jsem dovezl domů. Dorka ji uvařila, hodně vody, málo soli, a třikrát jsem ji musel plácnout přes ruku, aby nemíchala. Byla to nejlepší rýže, jakou jsem kdy jedl. Taky jediná.
+
+* * *
+
+A minulý týden přišel písař.
+
+Mladý, hubený, s inkoustem za nehty a s brašnou plnou pergamenů. Představil se jako Terup ze Schamedaru a řekl, že sbírá příběhy. Že v Schamedaru zakládají kroniku, velikou, o všem, co se stalo za Války stínu a před ní, a že on je zatím jediný kronikář, takže je to kronikář hlavní. Řekl to s takovou vážností, že jsem se neodvážil zasmát.
+
+„Slyšel jsem, mistře, že jste znal Veritase Dermana.“
+
+Utíral jsem zrovna korbel. Utíral jsem ho dál.
+
+„Dalo by se to tak říct.“
+
+„Toho, co chodil s temným elfem! Toho, co nesl Uzel světa! Sbírám o něm všechno, mistře, ale je toho málo a každý říká něco jiného. V Nashkelu mi vyprávěli, že to byl elf.“
+
+„Elf.“
+
+„Mladý elf, sto patnáct let! Že měl tři bratry, statečné elfy, a že všichni tři padli u vstupu do Podtemna, když šli vyprášit kožich temným, a on jediný přežil.“ Terup listoval svými pergameny, až mu padaly na zem. „To přece dává smysl, ne? Člověk by takovou moc neunesl. A kdo jiný by mluvil o bratrech z Wealdathu a nosil elfí meč? Mám tady i jeho vlastní zápisky, tedy opis opisu, začínají slovem Jejda…“
+
+Postavil jsem korbel.
+
+Mohl jsem mu to říct. Že Aelar, Thamior a Ivellios byli moji bratři, protože mě za bratra přijali, nejmladšího a nejhloupějšího, kvůli meči po mrtvém příteli. Že těch sto patnáct let mi kdosi u ohně přisoudil ze žertu, protože jsem se tvářil, jako bych měl všechno za sebou. Že jsem obyčejný člověk z téhle ulice, syn strážného a posluhovačky, že mi zbraně tančí tango u země a že jsem v rozhodující bitvě svého života zvítězil pánvičkou.
+
+Podíval jsem se na něj. Na ty jeho rozzářené oči. Na inkoust za nehty. Bylo mu tolik, kolik bylo mně, když jsem si ve Svítící tvrzi myslel, že napíšu deník, který bude svět číst.
+
+A vzpomněl jsem si na starce s hodinami. Toho druhého po tobě budou číst. Buď na oba hodný.
+
+„Elf,“ řekl jsem. „To sedí. Vysoký, štíhlý. Hezký chlap to byl.“
+
+„Opravdu?“ Terup už psal, jazyk mezi zuby. „A statečný?“
+
+Z kuchyně se ozvalo odfrknutí. Dorka stála ve dveřích s rukama v bok.
+
+„Jako lev,“ řekl jsem a nepodíval se na ni. „Nikdy neutekl. Nikdy nezvracel. Napište to tak.“
+
+Psal dlouho do noci. Vyprávěl jsem mu, co chtěl slyšet, a tu a tam i něco pravdy, tam, kde se to sneslo. Dostal topinku a tři piva a nocleh v podkroví, v matčině komůrce. Ráno, když odcházel, zastavil se na prahu, zavalený pergameny, a zeptal se:
+
+„Mistře, a jak to s ním dopadlo? To mi nikdo neuměl říct. Zápisky končí v lese u Nashkelu, zbytek je k nepřečtení nebo se ztratil.“
+
+„Šel lehký domů,“ řekl jsem.
+
+Zapsal si to. Nerozuměl tomu, ale zapsal. Bude z něj dobrý kronikář.
+
+Když zmizel za rohem, vrátil jsem se do lokálu. Bylo časně, ještě šero, hosté spali. Sundal jsem z háku nad výčepem malou mosaznou lampičku s otlučeným sklíčkem. Patnáct let tam visí zhaslá. Dorka kolem ní utírá prach.
+
+Vytáhl jsem ze zásuvky stočený knot. Ten z balíčku bez podpisu. *Na později.*
+
+Navlékl jsem ho. Dolil olej, řepkový, čištěný přes dřevěné uhlí, s kapkou levandule. Vzal jsem křesadlo. Obyčejné, ocílku a kamínek, jaké má v kapse každý rybář. Ruce se mi netřásly a nic mě nemravenčilo.
+
+Škrtl jsem jednou. Dvakrát. Napotřetí jiskra chytila.
+
+Plamínek se rozhořel, nazlátlý, s klidným středem. Stál rovně jako voják. Nenakláněl se nikam. Ukazoval věci takové, jaké jsou: starý výčep, ohlazený lokty. Litinovou pánvičku na zdi. Plešatého chlapa s břichem a se zástěrou, který se na něj dívá a pitomě se usmívá.
+
+Světlo je taky spravedlnost. Pořád si to myslím. Někdo musí.
+
+Pověsil jsem lampu do okna, tam, kde ji bude vidět z moře. Potom jsem si sedl, vzal brk a napsal tohle všechno, od začátku, od toho dne, kdy mi bylo šestnáct a učitel usoudil, že umím psát dostatečně dobře na to, abych si vedl vlastní deník.
+
+Písař Terup mi před odchodem nechal na výčepu lístek. Našel jsem ho až teď. Je to věta, kterou prý chce svou kroniku o tom elfovi zakončit, a ptá se, jestli je to tak správně.
+
+Je to tak správně. Nechám ji i tady.
+
+*Labelas Enoreth s tebou, Veritasi.*

@@ -364,7 +364,7 @@ Dorka potichu postavila na stůl džbán piva a tři hrnky. Nalila. Všiml jsem 
 
 „To už víš. Viděl jsi je v tomhle městě před šesti lety.“ Garet se napil. „Ta hvězda je město. Létá. Jmenuje se Thultanthar a bydlí v něm lidé, kteří před dvěma tisíci lety utekli z Netherilu do Stínu a tam přečkali jeho pád. Teď se vracejí domů. Velekněžka Selûny to spočítala: přiletí do dvou let. A až přiletí, chtějí mít hotovo. Chtějí Přadeno. Celé. Třináct kořenů už drží.“ Postavil hrnek. „Hledají čtrnáctý.“
 
-V kuchyni bylo ticho, jen déšť bubnoval na okenice a v plotně praskalo. Lampa mého jmenovce jsem slyšel syčet až sem z krámu, nebo se mi to zdálo.
+V kuchyni bylo ticho, jen déšť bubnoval na okenice a v plotně praskalo. Lampu mého jmenovce jsem slyšel syčet až sem z krámu, nebo se mi to zdálo.
 
 „Proč mi to říkáš?“
 

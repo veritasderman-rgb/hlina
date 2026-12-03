@@ -417,3 +417,163 @@ Raistlin se za nimi díval a v jeho tváři se pral soucit s úlevou.
 Sáhl jsem si na čelist. Hýbala se. Sáhl jsem si pod hrudní kost. Uzel tam byl a mlčel, uražený.
 
 „Doufám, že ano,“ řekl jsem.
+
+* * *
+
+Seděli jsme v hospodě a čekali na Avalacha, až přijde a řekne nám, jak dopadl. Mezitím jsem měl čas si našeho Raistlina, jak se nám představil, prohlédnout lépe.
+
+Byl o trochu vyšší než já. Vlasy měl podobně dlouhé jako já, až na ramena, ale jejich barva byla hnědá, teplá, a dělala mu k pleti velmi příjemný odstín, který byl takříkajíc akorát, ani příliš bledý, ani příliš opálený. Vypadal jako někdo, kdo vyrostl za oknem s výhledem do zahrady. Na zádech svého bílého pláště měl vyšitý jakýsi symbol, stříbrnou nití: kruh, v něm rozevřenou knihu a nad ní hvězdu o sedmi cípech. Připomínal mi něco, co bych měl znát. Neznal jsem to. Zatím.
+
+Náš rozhovor se točil okolo naprosto bezvýznamných věcí, počasí, cen vína a toho, jestli mě ještě bolí čelist, až do chvíle, kdy přišel Avalach. Ten prošel za Raistlinovými zády ke své židli, zavadil pohledem o ten znak a zůstal stát. Ze rtů mu splynulo jediné slovo, které znají snad všichni mágové, co jich na světě je.
+
+„Netheril.“
+
+Království tak mocné, že jeho zkázu způsobili samotní bohové. Mistr Runt o něm mluvil jen šeptem a se závistí. Mágové té doby používali magii tak silnou, že je od božství dělily jen pouhé zlomky. Jejich města létala. A to způsobilo jejich pýchu: jeden z nich sáhl po božství a poté následovala nevyhnutelná zkáza, města spadla z nebe a z říše zbyla poušť. Poučení pro nás všechny, říkal Runt, a hned dodával, že by to přesto rád viděl. Jen několik rodů se zachránilo a od té doby prý sní o obnově ztraceného království. Raistlin měl na zádech znak jedné z těch rodin. Byl to šlechtic, a z velmi významného rodu.
+
+„Raistline,“ řekl Avalach a posadil se, „copak nám o sobě povíš?“
+
+Raistlin se podíval na mého skoro-bratra, na tu šedou tvář a rudé oči, které v šeru pod schody ještě neviděl pořádně. Lehce se usmál a začal své vyprávění.
+
+„Pocházím z Hlubiny, která leží na severu Faerûnu. Tam jsem se narodil, vystudoval a poté odešel. Jsem z rodu en Nausef.“ Řekl to prostě, bez nadutosti. „Bylo mi svěřeno proroctví, že skrze mne povstane království Netheril znova, ale již dokonalé, bez pýchy a pohrdání. Někde tady okolo, okolo Nashkelu, Beregostu a jiných blízkých měst, se nachází první stopa, která mě snad dovede dál.“
+
+První stopa. Málem jsem se zalkl vínem. Avalach mi pod stolem stoupl na nohu.
+
+„Vydal jsem se na cestu přesně dle proroctví a najal jsem si dva žoldáky, kteří se o mě měli starat. Cestou z Beregostu do Nashkelu nás přepadli. Co se stalo mým žoldnéřům, nevím. Já stačil jen taktak uprchnout. Prchal jsem k Nashkelu pro pomoc, ale po chvíli jsem za sebou uslyšel dusot koní, tak jsem se schoval v lese.“
+
+Podíval se při tom na svůj sněhově bílý plášť a v očích mu blesklo zklamání, protože byl teď, řekněme, lehce špinavý. Zřejmě od toho lezení v lese. A od řeky. A od mostu. Zvedl hlavu a pokračoval.
+
+„Shodou okolností se mi povedlo vyváznout. Jenže oni to nevzdali a na cestě mě dohonili dva z nich, oba na koních a slušně ozbrojení. Otočil jsem se, abych jim čelil, a když zaútočili, neměl jsem na výběr. Zkusil jsem je uspat. Jeden z nich upadl i se svým koněm do klidné dřímoty. Pod tím druhým usnul jen ten kůň. On sám pokračoval až sem pěšky. Byl to ten muž, který mě pronásledoval.“ Rozhodil rukama. „Toť vše. A co vy?“
+
+Celý svůj výstup zakončil mohutným upitím ze sklenice.
+
+„Zajímavý příběh,“ řekl Avalach. „Nemyslíš, můj světlý bratře?“ A tím docela nenápadným gestem mi předal slovo.
+
+„Ano. Velmi.“ Odkašlal jsem si. „Jmenuji se Veritas Derman. A toto je můj společník.“
+
+Ukázal jsem na něj. Raistlin se otočil s vlídným úsměvem. Světlý bratře, řekl ten vysoký v kápi. Každý by očekával elfa, mého bratra a přítele.
+
+Avalach si nemohl odpustit teatrální gesto. Shodil si kápi.
+
+Raistlina to docela překvapilo. Místo elfa viděl drowa. Sklenice mu zůstala na půl cesty k ústům a hnědé oči se mu rozšířily skoro tolik jako na mostě.
+
+„Neboj, vše je v pořádku,“ řekl jsem rychle. „Je celkem mírný a milý. Když chce.“
+
+Vrhl jsem na Avalacha pohled. Tyhle procedury by si mohl odpustit. Ale nevadí. Raistlin položil sklenici, polkl, a pak, a tím si mě získal, natáhl přes stůl ruku. K drowovi. Bez rukavice.
+
+„Zachránil jste mi život,“ řekl. „Těší mě.“
+
+Avalach se na tu ruku díval o něco déle, než bylo zdvořilé. Pak ji stiskl.
+
+Chvíli jsme ještě probírali nedůležité věci. A rozhodli jsme se, že Raistlinovi v jeho hledání pomůžeme. Řekl jsem, že je to ze soucitu. Avalach neřekl nic. O tom, co mi pošeptal mistr v chodbě pod Čarotvrzí, jsem pomlčel. Dvě první stopy u jednoho městečka. I já umím počítat do dvou.
+
+* * *
+
+Najednou někdo rozrazil dveře a vpustil dovnitř trochu čerstvého vzduchu, který rozvířil zatuchlost uvnitř. Vstoupil paladin Brannoc, ten s otevřeným okem, jenž včera rozpoznal naši neškodnost a tím nám zachránil život. Pohledem přelétl osazenstvo a vykřikl:
+
+„Někdo na nás útočí! Musíte nám pomoct!“
+
+Několik mužů včetně nás se sebralo a vydalo vpřed zachránit město před neznámými útočníky. Vyběhli jsme ven a následovali paladina k mostu přes řeku, kde jsme potkali Raistlina. Byla už noc, na mostě hořely pochodně.
+
+Stála tam desítka amnských vojáků. Víc jich velitel v tu chvíli nesehnal. A proti nim, na druhém břehu, se z tmy valilo asi čtyřicet ozbrojených lapků, banditů a jiných potulných živlů. Někteří na koních. Nekřičeli o kořist. Šli spořádaně, jako někdo, kdo ví, pro co jde.
+
+Vojáci vypustili první salvu šípů a několik banditů padlo pod jejich přesnými zásahy. Bohužel pro vojáky, na další salvu nezbyl čas. Byli příliš blízko. Došlo na boj muž proti muži, na mostě, ve světle pochodní.
+
+Avalach se do něj hrdinně zapojil a kosil jednoho za druhým. Zářivý meč opisoval oblouky. Paladin se ohlédl dozadu a vykřikl na Raistlina:
+
+„Doveď sem kněze z Lathanderova chrámu! Snad nám pomohou!“
+
+Raistlin se otočil a rozběhl se naznačeným směrem, roucho vyhrnuté nad kolena.
+
+Já zatím sledoval boj a přemýšlel, jak mohu pomoci, aniž bych při tom umřel. Žár jsem si netroufl. V té tlačenici bych z pěti pokusů trefil třikrát vlastní lidi. Stál jsem s holí u paty mostu a hledal mezeru.
+
+Nedaleko ode mne se mohutný paladin rozkročil a zasáhl jednoho z banditů palcátem přímo do hlavy.
+
+Mozek se rozstříkl všude po okolí. Kus mi přistál na botě.
+
+A můj žaludek na to reagoval obrácením svých funkcí. Začal jsem předvádět svou večeři. Na kolenou v prachu cesty jsem tiše zvracel a doufal, že se mi udělá lépe. Jednou. Viděl jsem v životě mrtvé, sám jsem jich pár způsobil, ale je rozdíl mezi mrtvým a mezi tím, co se z člověka stane pod palcátem.
+
+Mezitím se Raistlin vrátil, i se čtyřmi knězi Lathandera. Byli oděni v plátové zbroje, které se leskly v záři pochodní jako ranní slunce, a ihned se zapojili do bitvy, právě v kritický moment, kdy nepřátelé začali získávat výhodu. Já zatím stále zvracel. Raistlin stál na mostě s holí v ruce a sledoval probíhající bitvu, která se začala vyvíjet ve prospěch obránců.
+
+Za chvilku byl pobit i poslední útočník. Ale za strašnou cenu. Na naší straně nikdo neskončil nezraněn. Kromě mě a Raistlina.
+
+Paladin se otočil. Unaven dlouhou bitvou, zbroj pocákanou, se podíval na Raistlina, který stál na mostě a celou dobu se jen díval. Očividně ho to rozlítilo. Vydal se přímo k němu, s opovržením v očích se na něj zadíval a pravil:
+
+„Proč jsi nebojoval, když zde umírali mí přátelé, aby zachránili tvůj život?“
+
+Raistlin se na něj upřeně podíval a pak řekl, tím svým vzdělaným hlasem, naprosto poctivě:
+
+„Neměl jsem dostatečně silnou zbraň, abych jim mohl ublížit.“
+
+Paladin na něj vytřeštil oči, jako by ho viděl poprvé v životě. Vytrhl mu hůl z rukou, kde ji Raistlin křečovitě svíral, a zlomil ji o něj. Přes rameno. Prasklo to jako suchá větev.
+
+„Tohle je zbraň,“ řekl. „A takhle se používá.“
+
+Pak odešel pryč.
+
+Já se sebral ze země, kde jsem lízal prach, a trochu namáhavě se vydal do hospody, kde, jak jsem doufal, najdu klid a odpočinek. Raist a Avalach šli se mnou. Raistlin nesl obě půlky své hole a díval se na ně s výrazem člověka, kterému právě někdo vysvětlil něco důležitého a on ještě neví co.
+
+* * *
+
+V klidu jsme si najali pokoj a šli spát. Zhruba tak o půlnoci jsem uslyšel lehké klepání na dveře. Vzal jsem svou hůl a šel potichu otevřít.
+
+Za dveřmi stál Faelar.
+
+„Potřebuji tvou pomoc,“ řekl šeptem. „Chystám se objasnit, kdo nás napadl a proč.“
+
+„Ale Avalach by ti jistě byl lepší společník,“ namítl jsem.
+
+Zavrtěl hlavou. „V jiných případech možná. Ale zde půjde o použití magie. Tam mi můžeš pomoct jen ty. Doufám.“
+
+„Počkej. Vezmu si věci a půjdu.“
+
+Lehkou chůzí, Aelar by řekl snesitelnou, jsem došel k Avalachovi a vzbudil ho. Nespal. Nikdy nespal, když jsem ho budil.
+
+„Bratře. Budu muset odejít s naším přítelem elfem. Chceme prošetřit, kdo nás napadl a proč. Bude potřebovat mé magické znalosti. Snad mu pomohu.“
+
+Čekal jsem poznámku o znalostech. Drow se na mě jen dlouze podíval ve tmě.
+
+„Ať tě Solonor opatruje,“ řekl.
+
+Bylo to elfí požehnání, to, kterým mě vyprovázela Šalana. Od drowa jsem ho neslyšel nikdy předtím. Až na cestě mi došlo, že jsem mu ho já nikdy neřekl.
+
+Když jsme odcházeli z Nashkelu, ohlédl jsem se a doufal, že až se vrátím, budu moci označit viníky nočního přepadení. A vydal jsem se se svým elfím průvodcem vpřed do lesa.
+
+Tady moje tehdejší zápisky končí. List, na který jsem je psal, zmokl. Dopovím to z hlavy.
+
+Faelar mě vedl dvě hodiny, k rokli pod sedlem. „Tady stopy končí,“ řekl. „Čtyřicet mužů a koně nezmizí. Je tu závoj, cítím ho, ale neprohlédnu ho. Znám jedno slovo, které by ho strhlo, jen na něj nemám sílu. Ten paladin říkal, že když ses včera postavil vedle něj, viděl jeho bůh ostřeji.“ Podíval se na mě. „Postav se vedle mě.“
+
+Měch. Pim Pětiprsťák by se zasmál. Položil jsem mu ruku na rameno, našel konec a podal mu ho, jako lano z loďky. Faelar řekl své slovo a rokle před námi se zavlnila jako odraz ve vodě, do které někdo hodil kámen.
+
+Byl tam tábor. Stany, ohrada pro koně, vůz. Zbylo v něm sedm osm lapků, obvazovali se a hádali. A u vozu stál muž, který mezi ně nepatřil. Šedý plášť, čisté boty. Odpočítával z truhličky mince do natažených dlaní a říkal hlasem písaře:
+
+„Polovinu. Pán platí za výsledek. Toho v bílém živého, tak zněla smlouva. A kdyby se ukázal ten druhý, pramen, dvojnásob. Místo toho mi povídáte o drowovi s ohnivým mečem.“
+
+Pramen. Uzel se mi stáhl.
+
+Jeden z lapků se obrátil k ohni a já mu uviděl do tváře. Oči měl prázdné. A pod víčky se mu ve světle plamenů cosi jemně, stříbřitě zatřpytilo. Jako pel.
+
+Udělal jsem krok dozadu a šlápl na větev. Samozřejmě. Aelar se v hrobě obrátil. Tábor vyletěl, šedý plášť přirazil víko a skočil na koně, a než Faelar stačil založit šíp, byli pryč do tmy. V trávě u vozu zůstalo ležet pár mincí.
+
+Sebral jsem jednu. Stříbrná. Na líci věž, nad ní hvězda a kolem písmena. Tu ražbu jsem znal. Stejnou minci našel otec před pěti lety u mrtvého lapky v lese u Murannu, hodil ji do šuplíku a zapomněl na ni.
+
+Ráno jsem ji položil na stůl před Raistlina. Vzal ji do prstů a zbledl.
+
+„Raslemtar,“ řekl. „Tethyrský rod. Mágové, už po staletí. Jeden slouží koruně. O druhém se u nás doma mluví potichu a říká se mu Stříbrný.“ Položil minci, jako by pálila. „Proč by o mě stál tethyrský mág?“
+
+Avalach se díval na mě. Neřekl nic.
+
+Stopa samotná ležela v dolech, kde před třemi lety hnilo železo. Raistlinovo proroctví mluvilo o místě, kde pláče kov. Starý horník nás za mých posledních dvacet stříbrných svedl do nejhlubší, zatopené štoly, kam nikdo nechodil, protože tam prý v noci svítí voda. Ve stěně nad hladinou vězel úlomek. Černý jako sklo, velký jako dlaň, a běhaly po něm tenké čárky jako souhvězdí.
+
+Raistlin k němu přistoupil s rukou na srdci. Nic. Úlomek mlčel.
+
+Pak jsem udělal krok já, protože jsem přes něj neviděl.
+
+Rozzářil se. Celý, naráz, bledým světlem, a čárky na něm ožily a složily se do obrazu: město, které viselo v povětří, pod ním poušť, a kolem třináct světel v kruhu. A čtrnácté. To se hýbalo. Než jsem stačil mrknout, obraz zhasl a zbyla jediná čárka, jako střelka, a ukazovala k jihu.
+
+„Viděli jste?“ šeptal Raistlin. Po tvářích mu tekly slzy. „Poznalo mě to. Skrze mne povstane.“
+
+Otevřel jsem pusu. Avalach mi položil ruku na rameno a stiskl. Mlčel jsem. Bylo to poprvé, kdy jsem pochopil, že pravda, po které se jmenuju, se dá někdy z laskavosti chvíli podržet za zuby. A že můj drow ví o tom, co ve mně je, mnohem víc, než kdy přiznal.
+
+Večer jsme si na tom mostě slíbili cestu. Střelka ukazovala na jih, mince taky. Nejdřív do Athkatly, kde měl rod en Nausef svého správce a peníze a já nevyřízené účty a strach. A odtud dál, do Tethyru. Za Stříbrným, řekl Raistlin. Domů, říct to otci a matce, řekl jsem já. Avalach dopil pivo a řekl, že obojí je stejným směrem.
+
+Podali jsme si na to ruce, člověk, drow a dědic říše, která spadla z nebe. Když jsem se ohlédl po Nashkelu naposledy, nad Mračnými štíty vycházel měsíc. Ivellios by o tom napsal báseň.
