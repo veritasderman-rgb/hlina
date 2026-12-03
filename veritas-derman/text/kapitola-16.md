@@ -459,3 +459,179 @@ Bylo to nejkrásnější ticho mého života a trvalo asi tři nádechy.
 Potom jsem ucítil, jak to někde hluboko, ze země, z kamene, z ničeho, začíná zase prosakovat. Kapka. Druhá. Ať jsem byl cokoli, sud to nebyl. Sud se sám nedolévá.
 
 Poslední, co jsem viděl, než jsem se složil tváří do hnoje, byla lampa. Ležela na boku vedle mé ruky. Hořela.
+
+* * *
+
+Probudil jsem se devátého dne.
+
+Ležel jsem na slámě, pod plachtou, a první, co jsem uviděl, byl řád šunek. Visely nade mnou na hácích, osm kusů, uzené, a já si v tom polospánku řekl, že jsem umřel a že Tyr má pro jelita zvláštní nebe.
+
+„Nehejbej se,“ řekl Dorčin hlas. „Jestli se pohneš a zase omdlíš, tak tě tu nechám.“
+
+Byla to královská spižírna. Do palácových sklepů natahali po tom dni všechny, kdo přežili a neměli kam, a Dorka, která se k velení spižírny dostala stejně jako ke všemu, tedy tím, že přišla, ochutnala a někoho urazila, mi vybojovala místo pod šunkami, protože je tam sucho.
+
+Seděla vedle mě na obráceném vědru. Měla spálené obočí, ruku v šátku a na sobě cizí šaty, o číslo větší. Byla to nejkrásnější věc, jakou jsem viděl od… Už to říkám potřetí, já vím. Jenže ona to vždycky byla pravda.
+
+„Máma?“ zachraptěl jsem.
+
+„Spí. Vedle, u sudů s kyselým zelím. Zvonila do tmy, pak jí ten tvůj černej snes dolů na zádech. Má dlaně sedřený do masa a je pyšná, že by ji jeden praštil.“ Podala mi hrnek. Byl v něm vývar. Samozřejmě. „Pij. Pomalu.“
+
+Pil jsem. Ruce se mi třásly tak, že mi hrnek držela.
+
+„Lampa?“
+
+Ukázala bradou. Stála na zemi u mé hlavy, na obráceném hrnci. Hořela.
+
+„Dolejvala jsem. Devět dní. Dvakrát denně a knot jsem střihala svejma nůžkama, tak se nedívej, že je nakřivo.“ Odvrátila hlavu. „Kdybys umřel, tak jsem ji chtěla rozšlápnout. Tak víš.“
+
+Vzal jsem ji za ruku. Tu zdravou. Byla hrubá, popálená, cítit cibulí.
+
+„Dorko. Až odsud vylezeme. Ten zvoník, co chodil za mámou…“
+
+„Umřel.“
+
+„Já vím. Tak nezbejvá než já.“
+
+Dívala se na mě. Dlouho. Brada se jí třásla a ona s tím bojovala, zuřivě, jako se vším.
+
+„To bylo to nejblbější požádání o ruku, jaký kdy kdo slyšel,“ řekla.
+
+„Já vím.“
+
+„Leže. Pod šunkama.“
+
+„Já vím.“
+
+„Ne,“ řekla Dorka. „Takhle ne. Ale ptej se dál, až budeš stát na nohou. Mně se to líbí.“ A rozbrečela se, a jak mě varovala už v Ithmongu, byla k nevydržení. Držel jsem ji, jak jsem mohl, a vývar se vylil do slámy.
+
+Nevzali jsme se tenkrát. Ani za rok. Trvalo nám to ještě dlouho, z důvodů, které do téhle kapitoly nepatří, a nakonec to bylo jinak, než si kterýkoli z nás představoval. Ale ta otázka padla poprvé tam, ve sklepě, mezi mrtvými a šunkami, a já se od té doby ptát nepřestal.
+
+* * *
+
+Co se stalo s Darromarem, jsem se dozvídal po kouskách, tak jak jsem byl schopen to unést.
+
+Spodní město lehlo popelem ze dvou třetin. Hrnčířská čtvrť, Solná, Rybná. Mrtvé nikdo nespočítal. Královští písaři napsali osm tisíc a sami tomu číslu nevěřili. Hostinec U Sedmi zvonů shořel do základů i s Dorčinými zářezy na futře. Zvonice s Martou stála. Schody v ní byly od shora dolů kluzké tím černým, co nebyla krev, a na každém třetím ležela hladká přilba.
+
+Zesion zmizeli stejně, jak přišli. Ti, které bílé světlo nezahnalo, se stáhli se soumrakem do stínů a stíny se zkrátily a slunce začalo zase hřát. Nenechali za sebou jediné tělo. To, co po nich zbylo, se do rána rozpadlo na prach, který se nedal zamést, protože utíkal před koštětem.
+
+Královna Finian žila. Držela palác, s gardou a s těmi, kdo se k ní stáhli přes most.
+
+A Alwarin Bílý Raslemtar byl mrtev.
+
+Řekl mi to Rauko.
+
+Přišel do spižírny desátého dne, sám. Neměl plášť. Viděl jsem ho poprvé bez něj, v obyčejné košili, s rukou na pásce a s tváří, na které nebyla nadutost, protože na ni nezbylo místo. Sedl si na to vědro, kde sedávala Dorka. Dlouho neřekl nic.
+
+„Držel tu bublinu čtyři hodiny,“ pronesl nakonec. Díval se na šunky. „Starý muž. Arcimág, ale starý. Říkal jsem mu, ať toho nechá, že to převezmu. Řekl mi, ať jdu kousat. Doslova. Jdi kousat, Rauko, to ti jde líp než štíty.“ Koutek úst mu cukl a hned přestal. „Když přišlo to… to bílé. Z vaší čtvrti. Když začaly zvonit zvony. Spustil ruce. Podíval se tím směrem a řekl: Tak přece chodí. A sedl si na schod. Myslel jsem, že odpočívá.“
+
+Tak přece chodí.
+
+Nerozuměl jsem tomu. Tehdy ne. Ležel jsem pod šunkami s hlavou jako vymetenou a to, co mi v ten den na dvorku na okamžik docvaklo, zůstalo někde v tom bílém. Rauko se na mě díval, jako by čekal, že mu to vysvětlím, a já jen zavrtěl hlavou.
+
+„Byl to můj učitel,“ řekl Rauko. „První. Vzal si mě, když mě nikdo nechtěl, a to mě, Dermane, nechtěl nikdo z velmi dobrých důvodů.“ Vstal. Sáhl do košile a vytáhl složený pergamen. Runtův. „Tohle měl u sebe. Opsal si to. Četl jsem to. Nerozumím tomu o nic víc než on, ale jedno vím: to bílé jste byl vy.“
+
+Neřekl jsem nic.
+
+„Nebudu se ptát jak. Nemám čas. My…“ Zarazil se. Poprvé, co jsem ho znal, hledal slova. „Odcházíme. Dnes v noci. Nemohu říct kam, protože to sám nevím. Přišel si pro nás někdo, komu se neodmítá. Tihle, ti v černém, to nebyl útok. To byla zkouška. Chtěli vědět, co vydržíme. Příště přijdou všichni. A je místo, kde se to dá zastavit, a je jen jedna cesta, jak se tam dostat.“
+
+„Proč mi to říkáte?“
+
+„Protože tu zůstane město bez arcimága, bez nás, s polovinou gardy. A s vámi.“ Položil mi pergamen na prsa. „Nevím, co jste. On to nejspíš na tom schodu pochopil a nestihl mi to říct. Ale viděl jsem, co jste udělal. Jestli se vrátí, než se vrátíme my…“
+
+„Já to neumím udělat znovu,“ řekl jsem. „Ani nevím, jak jsem to udělal poprvé.“
+
+„To je váš styl, všiml jsem si,“ řekl Rauko Daerond. Bez posměchu. Skoro. „Zkuste to zjistit.“
+
+U dveří se zastavil, zády ke mně, tak jako na molu ve Skaugu.
+
+„Ty lampy,“ řekl. „Z kláštera. Patnáct jich bylo. Čtrnáct jsem rozdal cestou. Po jedné v každém přístavu. Lidem, kteří neměli čím svítit.“ Odmlčel se. „Tu poslední mám. Nesvítím s ní. Jen ji mám.“
+
+A šel.
+
+Tu noc, vyprávěla mi matka, která nespala, protože ji bolely dlaně, se nad palácovým pahorkem rozednilo. O půlnoci. Od východu, zlatě a růžově, jako v nejkrásnější letní ráno, jen bez slunce. Trvalo to, co bys odříkal ranní modlitbu k Lathanderovi. Potom zase tma.
+
+Ráno byly komnaty královské družiny prázdné. Postele ustlané. Zbraně pryč.
+
+Lidé v Darromaru jim to dlouho nemohli odpustit. Hrdinové, říkali, a zmizeli, když bylo třeba odklízet mrtvé. Slyšel jsem to u studní, v řadách na chleba. Mlčel jsem. Co jsem měl říkat? Že jsem je viděl na mostě? Viděl je každý. A přece.
+
+Až o hodně později, k zimě, začaly chodit zvěsti. Že byla bitva, někde, kde není nahoře ani dole. O něco, čemu se říká Tvář vědění. Že se při ní zastavil čas, nebo se o to někdo pokusil. Že bojovali proti těm samým, v černém, a proti tomu, co stojí za nimi, a že vyhráli, pokud se tomu tak dá říkat. Že ten východňan u toho nebyl, že ho vzalo něco jiného jinam. Že se vrátili ne všichni a ne stejní.
+
+Neviděl jsem to. Nebudu o tom psát. Je to jejich příběh a jiní ho umějí vyprávět líp. Já byl ten, kdo zatím v Darromaru nosil cihly.
+
+* * *
+
+Avalach odešel v měsíci Flamerule, když se ze spáleniště přestalo kouřit.
+
+Našel jsem ho na zvonici. Na té naší, u Marty. Seděl v lucerně, nohy přes okraj, a díval se na jih. Měl sbaleno. U něj to znamenalo, že měl luk, meč a váček.
+
+„Kam?“ zeptal jsem se. Nemělo cenu ptát se jestli.
+
+„Na jih. Je tam staré město. Mrtvé, zbořené, lidé se mu vyhýbají. Shoonach.“
+
+„Co tam budeš dělat?“
+
+„Chodit pod ním.“ Nedíval se na mě. „Ti černí přišli zdola, světlý bratře. Kanály, sklepy, studnami. Tři dny jsem je tu pod městem sledoval a nikomu nestačil říct, kudy vedou jejich cesty, protože jsem je neznal. Tohle se mi už nestane. Pod Shoonachem je toho víc než pod kterýmkoli městem na povrchu. Chodby, paláce, věci, které tam spí. Jednou tudy někdo půjde. Někdo, na kom bude záležet. A bude potřebovat průvodce, který ví, kde se zatáčí.“
+
+„To ti řekla ta, co tančí?“
+
+Trhl sebou. Maličko.
+
+„Pamatuješ si to.“
+
+„Řekls mi za šest let jednu věc o sobě. Bylo by těžké ji zapomenout.“
+
+Odfrkl si. Skoro jako Lampář.
+
+Seděli jsme. Pod námi lidé rozebírali trosky, cihlu po cihle, a skládali je na hromady. Na Solném trhu už stály první stánky, z ohořelých prken. Někdo tam prodával třešně. Pozdní.
+
+„Šest let,“ řekl jsem. „Od toho ohně u vchodu do Podtemna. Skočil jsem ti po krku a tys mi dal pečené maso.“
+
+„Bylo připálené.“
+
+„Bylo výborné.“ Polkl jsem. „Avalachu. Já vím, že mě hlídáš, protože ti to někdo uložil. Nejsem tak hloupý. Ale Ithmong, Velen, ta zvonice… To ti nikdo neuložil. Nést mou mámu po schodech na zádech ti nikdo neuložil.“
+
+Mlčel dlouho.
+
+„V mé řeči,“ řekl nakonec, „není slovo pro přítele. Je slovo pro spojence, to znamená někoho, koho ještě nebylo výhodné zabít. Je slovo pro bratra, to znamená někoho, kdo tě zabije první. Šest let ti říkám světlý bratře a šest let hledám, jak to říct tak, aby to neznamenalo to, co to znamená u nás.“ Vstal. Natáhl si kápi, i když bylo pod mrakem. „Nenašel jsem to. Tak si to domysli.“
+
+Podal mi ruku. Nikdy předtím to neudělal. Byla úzká, šedá, tvrdá, s puchýřem po plameni lampy, který se mu pořád ještě nezhojil.
+
+„Dolévej,“ řekl. „A až se z tebe zase začne kouřit, a začne, já tě znám, tak se nejdřív podívej, kdo stojí vedle.“
+
+Slezl ze zvonice po vnější zdi, protože schody podle něj byly pro lidi, a já ho neviděl sedm let.
+
+* * *
+
+Tak začalo to, čemu se později říkalo pět let klidu, a čemu jsme my, kdo jsme je prožili v Darromaru, říkali prostě stavění.
+
+John psal z Athkatly, špatně a krátce, jak slíbil. Přijel by, kdyby ho Řád pustil, jenže starý převor Kelten v zimě zemřel a na Johna, který kázal i při popravách, spadla polovina jeho povinností. Dvakrát do roka jezdil k mohylám. Psal, že José přibral, že krám ve Svícnové ulici má už čtyři učedníky, z toho tři mrtvé, a že jeho mistr vzkazuje pozdrav jmenovci a ptá se, jestli hoří. Odepsal jsem, že hoří.
+
+Raistlin poslal list po ptákovi. Opravdu to byl pták, jakého jsem neviděl: šedý, velký jako husa, s očima jako dva korálky z mléčného skla, a když odevzdal dopis, sedl si na komín a zkameněl. Stojí tam dodnes, tedy stál, než ten dům zbořili. V dopise bylo dvacet stran o stavbě knihovny, o řazení svitků a o tom, že jeho sestra je nejchytřejší člověk na světě a že ho nechává oprašovat. Na konci, připsáno jinou rukou, drobnou a ostrou: *Viděli jsme to světlo až sem. Ještě nechcete? A. e. N.*
+
+Odepsal jsem, že ještě ne. Že stavím.
+
+Stavěl jsem. Nový hostinec, na starých základech, s Dorkou a s matkou a s hostinským, kterému shořelo všechno kromě dluhů. Nosil jsem maltu. Uzel ve mně se plnil, pomalu, den za dnem, jako studna po suchém létě, a mravenčení se vrátilo do měsíce. Ale bylo jiné. Dřív to bylo cukání. Teď to byl tep. Klidný, hluboký, jako by to, co ve mně bydlelo, poprvé vědělo, že má dveře a že ty dveře jdou otevřít.
+
+Bál jsem se toho víc než čehokoli předtím. Protože jsem to věděl taky.
+
+A jedna věc mi nedala spát, i když jsem spát uměl. Ten, kdo se díval z rudé tmy za víčky, se po Darromaru díval dál. Ale nebyl už sám. Někde daleko, na samém kraji, kde člověk přestává rozeznávat sen od vzpomínky, se ke mně obrátily jiné oči. Mnoho očí. Neviděl jsem je. Jen jsem cítil, jak počítají. Do třinácti. A pak ještě jednou, pomalu, o jednu dál.
+
+Na podzim toho roku, když už hostinec měl střechu, zastavil před ním formanský vůz. Sedm beden, sbitých z prken, zaprášených, s vypáleným cejchem vah na víku. Forman měl dodací list starý šest let, zmačkaný, třikrát přeadresovaný: z Neverwinteru do Athkatly, z Athkatly do Castle Tethyr, odtamtud do Ithmongu a z Ithmongu, protože tam adresáta nenašli a někdo si vzpomněl na jméno, sem.
+
+„Veritas,“ přeslabikoval forman. „Prodej lamp a lampionů. To jste vy?“
+
+V bednách bylo ve slámě tři sta mosazných lamp. Zboží, které si světový prodejce objednal z domova na jaře roku 1372, zaplatil předem a nikdy se ho nedočkal.
+
+Stál jsem nad nimi dlouho. Dorka vedle mě si utírala ruce do zástěry.
+
+„Je tu doplatek za dopravu,“ řekl forman. „Jedenáct zlatých a čtyři stříbrné. Šest let skladného, pane, to se nasčítá.“
+
+Sáhl jsem do košile. Váček tam byl pořád, ten od Runta, nenačatý. Za Zonra, bez provize. Kup si za to něco k pití.
+
+Všechno má svoji cenu, i smrt. Někdy vyjde nastejno.
+
+„Ano,“ řekl jsem formanovi. „To jsem já.“
+
+Darromar byl ten podzim nejtemnější město v Tethyru. Půlka domů bez oken, ulice bez loučí, lidé, kteří se báli vlastního stínu, a měli proč.
+
+Tak jsem jim začal prodávat světlo.

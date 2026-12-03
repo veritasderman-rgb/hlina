@@ -306,7 +306,7 @@ Vyprávěla mi to mezi sousty. Jedla pomalu, spořádaně, jako člověk, který
 
 „Jaké dopisy?“
 
-„Ty se stříbrnou pečetí. Chodily mu roky. Co si pamatuju, co jsem u něj sloužila. Jednou za měsíc, někdy častěji, po lodi z Zazesspuru, a s každým váček. Nikdy jsem je nečetla, neumím to tak dobře jako ty. Ale pečeť jsem znala. Věž a nad ní půlměsíc, ve stříbrném vosku.“
+„Ty se stříbrnou pečetí. Chodily mu roky. Co si pamatuju, co jsem u něj sloužila. Jednou za měsíc, někdy častěji, po lodi z Zazesspuru, a s každým váček. Nikdy jsem je nečetla, neumím to tak dobře jako ty. Ale pečeť jsem znala. Věž a nad ní tři hvězdy v oblouku, ve stříbrném vosku.“
 
 Znal jsem ji taky. Viděl jsem ji jednou na Absargově stole, jako kluk, tu noc, co jsem se u něj schoval. A potom na mincích, kterými se platilo lapkům u Nashkelu, a potom na prstenu, na ruce, která se ke mně natahovala přes síň v Castle Tethyr.
 
@@ -568,7 +568,7 @@ Tak jsem místo toho mluvil. Špatně, zajíkavě, s pohledem upřeným na špi�
 
 Když jsem skončil, bylo ticho. Potom se ten mladý s kordem, Nathan, zvedl ze židle. Nasadil si brýle.
 
-„Kapitáne Asavire,“ řekl. Mluvil lehce, jako by objednával pití. „S dovolením. Umím jednu věc, kterou mě naučili daleko odtud a kvůli které mě v téhle společnosti většinou nikdo nechce k stolu. Vidím, kdo lže.“ Luskl prsty a cosi drobného a světlého mu přelétlo přes skla. Podíval se na mě. Dlouze. Potom na Černovouse. Potom zpátky. „Ten hubený mluví pravdu. Celou. Dokonce i to, co by radši neřekl. A náš přítel s vousem,“ usmál se, „má na sobě čtyři ochranná kouzla proti tomu, co právě dělám, a všechna jsou placená stejnou mincí jako ty kroužky. Věž a půlměsíc. Račte se podívat sami, pánové, kdo to stříbro razil.“
+„Kapitáne Asavire,“ řekl. Mluvil lehce, jako by objednával pití. „S dovolením. Umím jednu věc, kterou mě naučili daleko odtud a kvůli které mě v téhle společnosti většinou nikdo nechce k stolu. Vidím, kdo lže.“ Luskl prsty a cosi drobného a světlého mu přelétlo přes skla. Podíval se na mě. Dlouze. Potom na Černovouse. Potom zpátky. „Ten hubený mluví pravdu. Celou. Dokonce i to, co by radši neřekl. A náš přítel s vousem,“ usmál se, „má na sobě čtyři ochranná kouzla proti tomu, co právě dělám, a všechna jsou placená stejnou mincí jako ty kroužky. Věž a tři hvězdy. Račte se podívat sami, pánové, kdo to stříbro razil.“
 
 Tak tohle byl Nathan. Mluvil jsem s ním potom ještě jednou, v noci na molu, pět vět. Řekl mi, že pravda je na moři špatné zboží, protože se kazí rychleji než ryby. Měl jsem ho rád hned. Nikdy jsem se nedozvěděl, jak skončil.
 
@@ -608,7 +608,7 @@ Rauko Daerond se na mě podíval. Něco se mu pohnulo v té nadřazené tváři,
 
 „To je mu podobné,“ řekl. Otočil se a šel. Po třech krocích se zastavil, zády ke mně. „Pořád jsem mu dlužen tři rány,“ řekl. „Vyřiďte mu, že si je může kdykoli přijít vybrat. Budu sedět klidně.“
 
-Potom odešel za svými a já ho neviděl čtyři roky.
+Potom odešel za svými. Pořádně jsme spolu promluvili až za čtyři roky.
 
 *Rozmarná vdova* nás vysadila na tethyrském břehu o týden později. Matka seděla na přídi zabalená v Johnově plášti a dívala se na pevninu, kterou neviděla nikdy v životě, protože se narodila ve Velenu a nikdy z něj nevytáhla paty. V klíně držela otcovu kuši a mosazný zvoneček.
 

@@ -400,7 +400,7 @@ Seděl jsem ve tmě a myslel na Zonra. Na jeho chladné oči, které se na mě d
 
 Kdesi daleko, v nějaké věži nebo paláci, seděl člověk, který mě chtěl. Chtěl mě už ve Svítící tvrzi, když jsem ještě sám nevěděl, co jsem. A sypal lidem stříbro do očí.
 
-Vzpomněl jsem si na minci. Tu, kterou jsme tenkrát našli u jednoho z lapků v lese, stříbrnou, s ražbou, jakou otec neznal. Hodil ji do šuplíku a zapomněl na ni. Já taky.
+Vzpomněl jsem si na minci. Tu, kterou jsme tenkrát našli u jednoho z lapků v lese, stříbrnou, s ražbou, jakou otec neznal. Nosil jsem ji dva roky zašitou v lemu kabátce a nikomu jsem ji neukázal. Kabátec mi vzali v Athkatle i s ní.
 
 Druhý den jsem to všechno pověděl Bělplamovi, šeptem, nad tymiánem.
 

@@ -68,9 +68,20 @@ Tu noc jsem vytáhl ze dna rance váček z voskovaného plátna a z něj složen
 
 Bylo to pár veršů z Alaunda, toho vidoucího, jehož proroctví se ve Svítící tvrzi odříkávají bez přestání dnem i nocí. Jako student jsem je slýchal přes zeď a usínal při nich. Znal jsem je nazpaměť, jako se zná klapot mlýna.
 
-*Až Rytíř ponese na rameni cizí světlo*
-*a třináct kořenů sevře jedna dlaň,*
-*uzel, jenž nebyl uvázán rukou,*
+*Až třináct studní vypije stín*
+*a čtrnáctá půjde po svých,*
+*uzel, jejž nikdo nezavázal,*
+*rozváže se sám.*
+
+*Kdo světlo nosil, nebude svítit,*
+*kdo světlo prodával, ponese je tmou.*
+*Co mělo povstat, lehne si,*
+*a teprve vleže bude celé.*
+
+*Hledej ho mezi těmi,*
+*kdo stojí stranou a drží lampu.*
+
+*Uzel, jenž nebyl uvázán rukou,*
 *rukou rozvázán nebude.*
 *Rozváže se sám, anebo vůbec.*
 *A kdo jej ponese, půjde lehký domů.*

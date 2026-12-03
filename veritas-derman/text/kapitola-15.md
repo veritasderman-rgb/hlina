@@ -338,7 +338,7 @@ Vyšel s pytlem přes rameno, ve kterém to cinkalo. Arcimág královny Finian, 
 
 „Na lodi je tma,“ řekl. Nikdo se ho na nic neptal.
 
-Odešli na východ. Tak daleko na východ, že o nich dva roky chodily jen zvěsti, a ty zvěsti byly čím dál divočejší. Východňana jsem viděl znovu až za jedenáct let a to už neměl ani meč, ani tu zbroj, co se v ní ztrácel ve stínu. Na co se ho ptal Iskalon, na to mezitím přišel.
+Odešli na východ. Tak daleko na východ, že o nich dva roky chodily jen zvěsti, a ty zvěsti byly čím dál divočejší. Zblízka jsem východňana viděl znovu až za jedenáct let a to už neměl ani meč, ani tu zbroj, co se v ní ztrácel ve stínu. Na co se ho ptal Iskalon, na to mezitím přišel.
 
 * * *
 
@@ -512,6 +512,11 @@ A pod tím:
 
 *Hledej ho mezi těmi,*
 *kdo stojí stranou a drží lampu.*
+
+*Uzel, jenž nebyl uvázán rukou,*
+*rukou rozvázán nebude.*
+*Rozváže se sám, anebo vůbec.*
+*A kdo jej ponese, půjde lehký domů.*
 
 Pod veršem ještě jedna Runtova poznámka, drobně, u okraje: *Devět let ti říkám, že nemáš talent. Nemáš. Tohle je něco jiného a mně se to nelíbí. Neumírej dřív, než přijdeš na to, co to znamená, bylo by to mrhání mým inkoustem.*
 

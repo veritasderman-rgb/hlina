@@ -17,7 +17,8 @@ Veritas Derman z Velenu je jiná postava než Veritas, mnich Tyra z Tethyrské k
 | Soubor | Obsah |
 |---|---|
 | [01-osnova-a-bible.md](01-osnova-a-bible.md) | Východiska, styl, názvosloví, postavy, časová osa, osnova po kapitolách, stav postav na švech knih |
-| [text/](text/) | Rukopis: `kapitola-01.md` až `kapitola-20.md` |
+| [02-denik-kontinuity.md](02-denik-kontinuity.md) | Fakta zavedená v rukopisu, která musí další úpravy držet |
+| [text/](text/) | Rukopis: `kapitola-01.md` až `kapitola-20.md`, dohromady asi 990 tisíc znaků (550 normostran) |
 
 ## Knihy
 

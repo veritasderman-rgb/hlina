@@ -494,7 +494,7 @@ Dveře se za mnou zavřely. Had se stočil. Stál jsem na chodbě se svou truhlo
 
 Ale poslouchal jsem pozorně, s ušima vycvičenýma u Absargových klíčových dírek. A přísahal bych, že ke konci, když si myslel, že už jsem na schodech, ten smích přešel do něčeho, co smíchem nebylo.
 
-Peníze za Zonra mi opravdu poslal. Došly o čtyři roky později, oklikou přes troje ruce, sedmnáct zlatých a lístek: *Bez provize. Rozmyslel jsem si to. R. I.* Dal jsem je tehdy do kasičky v chrámu, kde se modlí za ty, kdo zemřeli a nevěděli proč.
+Peníze za Zonra mi opravdu poslal. Došly o devět let později, oklikou přes troje ruce, jedenáct zlatých a čtyři stříbrné, i s lístkem, že si provizi samozřejmě strhl. Na co jsem je nakonec utratil, to patří do jiné kapitoly.
 
 Před polednem jsem prošel branou Svítící tvrze. Strážce si prohlédl mou propustku, pak mě, a řekl jen: „Obklady z jmelí. Pamatuji si. Jděte.“ Na hradbách zpívali. Šel jsem po Lví cestě k hloučku lidí s ranci a holemi, kteří čekali u prvního milníku, a ten nápěv šel se mnou, ať jsem chtěl, nebo ne.
 
