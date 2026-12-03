@@ -56,7 +56,7 @@ A úplně dole: Strachoň (5).
 
 Pětka je tak slabá, že mě Gabriel v šeru přeskočí a nezpomalí. Chvalův čaj má silnější auru než já, když se zrovna vyspím.
 
-Každé ráno se u toho papíru zastavím a ptám se, co tady dělám. Bez sebelítosti, je to otázka spíš z pracovního práva: čím je zaměstnavateli prospěšná pátá kategorie v kolektivu, kde slouží trojka, dvě čtyřky a jeden člověk starší než Karlova univerzita?
+Každé ráno se u toho papíru ptám, co tady dělám. Bez sebelítosti, spíš jako v pracovním právu: k čemu je zaměstnavateli pátá kategorie v kolektivu, kde slouží trojka, dvě čtyřky a člověk starší než Karlova univerzita?
 
 Odpověď jsem dostal v Josefově. Stál jsem v Maiselově ulici, Terezu za zády, Bretislava před sebou, a prát jsem se neměl čím. Tak jsem se díval. A pak jsem ve správnou chvíli řekl jednu větu.
 
@@ -124,7 +124,7 @@ Tu větu jsem si ale schoval. Jako dopis do šuplíku pod složenky: nikomu ho n
 
 Odpoledne přišel Vrána.
 
-Na centrále už byl mockrát. Jednat, hádat se, kvůli KRYSE, kvůli predátorům, kvůli rovnováze. Tentokrát přišel na návštěvu, a to je v našich vztazích precedens.
+Na centrále už byl mockrát: jednat, hádat se, kvůli KRYSE, kvůli predátorům. Tentokrát přišel na návštěvu, a to je precedens.
 
 Stál ve dveřích kuchyně. Černá kůže, černé vlasy a pohled, kterým by šel krájet chleba. Šéf Temné hlídky, mimo kategorie. Říká se o něm, že by sežral slunce, kdyby ho to napadlo.
 
@@ -166,7 +166,7 @@ Večer hlídka. Moje trasa vede z centrály přes Karlův most do Josefova, pak 
 
 Vyšel jsem po deváté. V Oldřichově kanceláři hořely svíčky a za sklem seděla jeho silueta. Sedí tam v deset večer, sedí tam ve tři ráno, a kdyby šlo nahlédnout staletí zpátky, seděl by tam taky. Sedm set let vstává a chodí do práce. Já mám po třech letech dojem, že bych si zasloužil dovolenou.
 
-Praha je v noci v šeru krásná. To slovo se mi příčí, pátá kategorie má do hlášení psát *v pořádku, bez anomálií*. Ale krásná je, a do hlášení to stejně nenapíšu.
+Praha je v noci v šeru krásná. To slovo se mi příčí, pátá kategorie má do hlášení psát *v pořádku, bez anomálií*. Ale krásná je.
 
 Na Karlově mostě svítily uzly pod sochami, modře a zeleně, pod Nepomukem do zlata. Energie tekla pilíři dolů do řeky a řekou se vracela, pořád dokola jako krev. Stál jsem tam, dokud mi nezdřevěněly ruce, a poprvé jsem tu síť cítil celou, od Hradu po jezy.
 
@@ -182,13 +182,13 @@ Někde u Výtoně mě napadla ještě jedna věc: tohle je moje. Vlastnictví to
 
 ## 6.
 
-Na most jsem se vrátil kolem jedenácté. Opřel jsem se o zábradlí a díval se do Vltavy. V šeru je řeka temně zelená a svítí zevnitř jako nefrit proti lampě. Pod hladinou se pohybovaly tvary. Ryby, otisky, něčí vzpomínky; pod Vltavou je možné všechno a pátá kategorie se radši neptá.
+Na most jsem se vrátil kolem jedenácté. Opřel jsem se o zábradlí a díval se do Vltavy. V šeru je řeka temně zelená a svítí zevnitř jako nefrit proti lampě. Pod hladinou se pohybovaly tvary. Ryby, otisky, něčí vzpomínky; pod Vltavou je možné všechno.
 
 Myslel jsem na lidi z centrály.
 
-Gabriel. Sedm let bojový specialista, trojka, strach místo motoru. V Josefově byl napjatý a úsečný. Úsečný je dál. Jenže v Kutné Hoře na něj zpoza brány mluvil hlas jeho otce, a nebyl to otec, byl to hlad, který si otce oblékl. Od té doby se Gabriel nebojí o nic míň. Bojí se ale o jiné lidi než o sebe a dá se s ním vydržet v jedné místnosti.
+Gabriel. Sedm let bojový specialista, trojka, strach místo motoru. V Josefově byl napjatý a úsečný. Úsečný je dál. Jenže v Kutné Hoře na něj zpoza brány mluvil hlas jeho otce, a nebyl to otec, byl to hlad, který si otce oblékl. Nebojí se od té doby míň. Bojí se ale o jiné než o sebe a dá se s ním vydržet.
 
-Chval. Devět let ve službě, čtvrtá kategorie a pod čajem vulkán. Na Třeboňsku dal kus toho ohně Prameni a vrátil se lehčí; chodí od té doby jako člověk, kterému po letech dovolili sundat batoh s kamením. I čaj má od té doby lepší. Jemu to neřeknu.
+Chval. Devět let ve službě, čtvrtá kategorie a pod čajem vulkán. Na Třeboňsku dal kus toho ohně Prameni a vrátil se lehčí; jako když člověku po letech dovolí sundat batoh s kamením. I čaj má od té doby lepší. Jemu to neřeknu.
 
 Vrána. Pod Žižkovem našel predátora, který mu padesát let žral lidi. Místo bitvy vyjednával. Každý měsíc tu věc krmí vlastní energií a čtvrť má za to pokoj. Člověk, který v životě s nikým nespolupracoval, dneska přinesl do naší kuchyně basu piv.
 
@@ -200,7 +200,7 @@ A Tereza. Holka, kterou jsem přivedl z josefovského hřbitova: studentka resta
 
 Šest lidí a u každého se něco pohnulo. O kousek; Tereza by řekla o půltón, Chval o jeden hrnek.
 
-A pátá kategorie, specialista na sarkasmus a ústup, stojí před půlnocí na mostě a má to všechno spočítané. Bojovat, držet ani diagnostikovat neumím. Tohle ano. Prsty jsem už necítil, tak jsem z šera vystoupil a šel do archivu.
+A pátá kategorie, specialista na sarkasmus a ústup, to má všechno spočítané. Bojovat, držet ani diagnostikovat neumím. Tohle ano. Prsty jsem už necítil, tak jsem z šera vystoupil a šel do archivu.
 
 ---
 
@@ -238,7 +238,7 @@ Kouř stoupal ke stropu. Starej otevřel jedno oko a zase ho zavřel.
 
 „Rovnováha. Povinnost. Tradice. Protože to řekl Oldřich. Protože někdo musí, protože by se to bez nás rozsypalo.“ Pokrčil jsem rameny. „Všechny jsou správně a žádná nevysvětluje, proč ráno vstanu, jdu sem, vypiju Chvalův čaj, odchodím trasu a druhý den to udělám znovu.“
 
-Eliška kouřila. Pomalu a soustředěně; takhle u ní vypadá přemýšlení.
+Eliška kouřila; takhle u ní vypadá přemýšlení.
 
 „Kolik ti je, Jane?“
 
@@ -356,7 +356,7 @@ Dole na Újezdě zazvonila noční tramvaj.
 
 „Jo. A je to víc, než si myslíš.“
 
-Na to se nic chytrého říct nedá, tak jsem neřekl nic. Dopili jsme, on to svoje teplé. Nikdo nikoho nespravoval. Přes Hradčany se táhla mlha a Gabriel si za celou dobu nepřetáhl rukávy ani jednou.
+Na to se nic chytrého říct nedá, tak jsem neřekl nic. Dopili jsme, on to svoje teplé. Nikdo nikoho nespravoval. Gabriel si za celou dobu nepřetáhl rukávy ani jednou.
 
 ---
 
@@ -378,7 +378,7 @@ Na kuchyňském stole zůstala basa s prázdnými lahvemi a já si vzpomněl, ja
 
 A šel. Přes náměstí, do tmy, na Žižkov pod věž. Stál jsem ve dveřích, dokud nezahnul za roh. Člověk, který celý život bydlí ve tmě, přišel na návštěvu a poděkoval za vlastní pivo. Před třemi lety bych na to nevsadil korunu.
 
-Posbíral jsem po kuchyni zbylé lahve a srovnal je do basy. Jsou zálohované. Vrána si pro ně přijde, tím jsem si byl skoro jistý.
+Srovnal jsem lahve do basy. Jsou zálohované, Vrána si pro ně přijde.
 
 ---
 
@@ -422,7 +422,7 @@ Gabriel u okna, v černém, mlčky. Markéta rovnou z noční a zase v pyžamu, 
 
 „Je,“ řekl Chval a nalil jí.
 
-Sedl jsem si na svoje místo. Hrnek pálil do dlaní. Na chodbě visel nový rozpis, inkoust na něm ještě nestačil zmatnět: Gabriel (3), Chval (4), Markéta (4), Tereza a prázdná závorka. Dole Strachoň (5), noční trasa, každý den až do neděle.
+Sedl jsem si na svoje místo. Hrnek pálil do dlaní. Na chodbě visel nový rozpis: Gabriel (3), Chval (4), Markéta (4), Tereza a prázdná závorka. Dole Strachoň (5), noční trasa, každý den až do neděle.
 
 Pátá kategorie. Nejslabší na centrále, a na rozpisu sedmkrát.
 
@@ -436,7 +436,7 @@ Karlův most, ráno, slunce nad Prahou.
 
 Šel jsem po něm v normálním světě, bez šera. Turisté se fotili s Nepomukem a prodavač akvarelů teprve rozkládal stojan. Někde u Kampy ladil chlap banjo a nedařilo se mu.
 
-Pod nohama, pod dlažbou a hluboko v pilířích, držely uzly. Oldřichovy, staré stovky let. Nikdo z těch lidí na mostě o nich neví a uzly drží stejně, den co den.
+Pod nohama, pod dlažbou a hluboko v pilířích, držely uzly. Oldřichovy, staré stovky let. Drží, den co den.
 
 Šel jsem a říkal si věci, které nahlas neřeknu. Že mám rád ty lidi. Že mám rád tohle město. Že mám rád i šero, přestože mi v něm mrznou prsty a jsem v něm jenom pětka.
 

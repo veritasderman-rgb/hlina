@@ -258,7 +258,7 @@ Na dně jámy pod nimi něco sedělo.
 
 Tvar to nedrželo. Chvíli to byl velký shrbený chlap s rukama až na zem, chvíli stín, chvíli nic. Jenom oči zůstávaly: dvě, žluté, a dívaly se na mě.
 
-*Krmím se.* Slova to nebyla, šero se zachvělo a já tomu rozuměl. *Vždycky jsem se krmil. Tma je moje potrava.*
+*Krmím se.* Šero se zachvělo a já tomu rozuměl jako řeči. *Vždycky jsem se krmil. Tma je moje potrava.*
 
 „Pusť je,“ řekl jsem nahlas. V šeru má vyslovené slovo váhu, proto se tam tak málo mluví.
 
@@ -424,7 +424,7 @@ Oči se ke mně stočily, pomalu, jako světlo majáku.
 
 „Patříš sem. Žereš tmu, protože od toho tu jsi. Kdysi ti ji nosili. Před šedesáti lety přestali, tak sis začal brát sám.“
 
-*Hlad.* Jedno zachvění. Nebyla v tom zloba ani výmluva. Pes u prázdné misky.
+*Hlad.* Jedno zachvění. Pes u prázdné misky.
 
 „Já vím. Jdu tě nakrmit.“
 
@@ -500,7 +500,7 @@ Natočil dvě. Bartoš se napil opatrně, napřed si potřeboval ověřit, že j
 
 Díval se do pěny. „Tmu. A hlad, jenže ne můj. Něco mě pilo. Po troškách.“
 
-Kývl jsem. Přesně tak to bylo.
+Kývl jsem.
 
 „Šéfe.“
 
@@ -508,7 +508,7 @@ Kývl jsem. Přesně tak to bylo.
 
 „Díky.“
 
-„Díky nepotřebuju. Potřebuju, abys byl v pondělí v práci.“
+„Díky nepotřebuju. Potřebuju, abys byl zítra v práci.“
 
 Usmál se. Nakřivo a jen půlkou pusy, ale usmál.
 
@@ -560,7 +560,7 @@ To si s Kořínkem ještě vyřídím. „A?“
 
 „A jsem na tebe hrdý.“
 
-Oldřich váží, měří a počítá, sedm set let nedělá nic jiného. *Hrdý* do žádné jeho tabulky nepatří. Díval jsem se na ten meč na zdi, abych se nemusel dívat na něj.
+Oldřich váží a počítá, sedm set let nedělá nic jiného. *Hrdý* do žádné jeho tabulky nepatří. Díval jsem se na ten meč na zdi, abych se nemusel dívat na něj.
 
 „S hrdostí na mě nechoď,“ řekl jsem. „Až budeš příště vědět o něčem pod mým městem, řekneš mi to. Mně, do očí. A hned, ne za deset let.“
 
