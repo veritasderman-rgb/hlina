@@ -142,3 +142,45 @@ Průběžně doplňovaná fakta, která text ustanovil. Před psaním každé da
 - Felix si pamatuje celou Gotrekovu odpověď z K1 (dostavník, Geheimnisnacht), ale v textu se zatím cituje jen první polovina. **„Bratrovrah“ se vybaví až u soudu v kap. 5.**
 
 **Kliffhanger:** runy na Kladivu se rozzářily modrobíle, pulzují a Kladivo „zpívá“. Hargrim: „Takhle zpívalo naposledy v Karag Dumu, v noci předtím, než přišel Děs.“ Ve dveřích stojí Gotrek a **runy na jeho sekeře svítí ve stejném rytmu**. Gotrek řekl: „Je blízko. Cítím ho, človíčku. Stejně jako on cítí mě.“
+
+## Přepis kapitol JEDNA–ČTYŘI (redakční verze)
+
+Děj, postavy a všechna semínka výše platí dál. Přepis měnil stavbu scén a jazyk. Co se proti starším zápisům liší nebo přibylo:
+
+**Jednotně**
+- Pochod od Karak Hirnu trvá v kap. 1 **třetí týden** (starší zápis „po dvou týdnech mlčení“ neplatí).
+- Trpaslíci Felixovi **vykají a oslovují ho „Herr Jaeger“** (Dorn, Orri, písař, Hamnir ve snu). Tykají mu jen Kirgi a Thrund (z pohrdání), Gorril v dopise, Hargrim a Ungrimm ve formuli.
+- Kapitoly mají 4 700–5 800 slov, tedy méně než 7–8 tisíc z osnovy. Kratší rozsah je záměr přepisu, viz `07-osnova`, oddíl 8.
+
+**Kap. 1**
+- Kapitola začíná replikou „Chybí mi muž.“ Události pod Karak Hirnem se už nepodávají jedním blokem, vracejí se po částech.
+- **Nové:** Kuno se cestou zeptá na prince a Felix mu **zopakuje lež** („Padl v boji s orky…“). Gotrek jde deset kroků před nimi a nereaguje. Kuno tedy zná jen lživou verzi, dokud v kap. 3 neuslyší Kirgiho.
+- **Nové (z osnovy):** Gotrek si večer přejede palcem po ostří a krev poprvé **neotře**, nechá ji zaschnout.
+- Matea odtáhli okapoví běžci „včera v noci“ (ne předevčírem).
+- Felix Varzimu: „Jsou větší. A chodí po dvou.“
+
+**Kap. 2**
+- **Nové:** krátký rozhovor Varziho s Felixem („Kolik jich bývá?“ – „Vždycky víc, než kolik máte mužů.“).
+- Gotrek při pohledu na Thanquola na římse: „Zestárl.“
+- Thanquol svému útěku říká „strategický přesun“ (na římse i v závěji).
+- Šermířský mistr: „Každý obr, mladý pane, stojí na stejných šlachách jako vy.“
+- Svitek: Kuno radí hodit ho do ohně („Recept?“). Felix si ho nechá, přečíst by ho uměl „leda Max“.
+- Před Kirgiho příchodem zazní jen to, že **syn téna šel s nimi pod horu a nevrátil se**. Tříska a Narinovo jméno přicházejí až v kap. 3.
+- Bardin poznal korouhev: „Železné kůže.“
+
+**Kap. 3**
+- V průsmyku předá Gotrek jen **třísku a vzkaz** („lituje, že ti nedal dědice. Ale ne moc“ a přání štěstí v boji). Celou Narinovu smrt, včetně „unikl tomu stát se ténem a své ženě“, vypráví **až u lampy**, takže se nic neopakuje.
+- Gotrek u lampy nezamlčí, že se Narin jednou opil tak, že ho budili vědrem vody, a že v dolech málem zabloudil při hádce s Druricem.
+- Thrund k Felixovi: řada urážek lidí v přímé řeči (pradědečkové, padající domy). Jaegerův dům v Altdorfu stojí 120 let.
+- Undgrin vykládá Orri: sahal od Karak Ungoru po Karak Zorn, karavana šla z Karaz-a-Karaku do Karak Kadrinu tři týdny, posel osm dní. Drahokamy z očí soch vyloupali grobi před 800 lety.
+- Kuno k Baltasarovu požehnání: „Taky to může znamenat, že ti ukradli koně.“
+- Felix slyšel řetěz **třikrát**. Dýka vězela deset kroků od jeho místa a Thrund si toho všiml.
+- Gotrek odchází od dýky do tmy **bez lampy**.
+
+**Kap. 4**
+- Skarnova část je seřazená **chronologicky**: Brokkovo odmítnutí a souboj (živá scéna, začíná replikou) → kniha zášti a Děs → noc u ležení. Fakta se nemění.
+- Když Skarn řekne „Chtěl jsem spravedlnost“, **Grumni po něm střelí pohledem**. Dá se na to navázat.
+- Skarnovo „ticho“ z dětství (otcova síň, doly) zůstalo jako motiv, jen je kratší.
+- Ungrimm: „Šest let jsem tam nepověsil skoro nic“ (zbraně padlých na stěně síně).
+- U sloupu se Felix na jména **ptá** a Hargrim je hledá a čte. Na Gotrekovo jméno se Felix nezeptá.
+- Felix a Borkův dopis: zdůvodní si, proč nečetl dál, a hned tomu zdůvodnění nevěří.

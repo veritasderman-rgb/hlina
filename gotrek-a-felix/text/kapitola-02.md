@@ -4,239 +4,255 @@
 
 „Přijdou dnes v noci,“ řekl Gotrek.
 
-Řekl to tak samozřejmě a klidně, jako by oznamoval, že odpoledne bude pršet nebo že v sudu došlo pivo. Kapitán Varzi, který právě uprostřed tábora a za hlasitého souhlasu svých pikenýrů vykládal, proč je naprosto nezbytné vyrazit ještě před polednem a do setmění být z toho prokletého průsmyku venku, zmlkl uprostřed věty a pusu nechal pootevřenou.
+Oznámil to stejným hlasem, jakým by oznámil, že odpoledne bude pršet. Kapitán Varzi zrovna uprostřed tábora a za hlasitého souhlasu svých pikenýrů vykládal, proč je nezbytné vyrazit před polednem a do setmění být z toho prokletého průsmyku venku. Zmlkl v půli věty.
 
-„Kdo přijde?“ zeptal se nakonec.
+„Kdo přijde?“
 
-„Krysy,“ řekl Gotrek a dál si brousil sekeru.
+„Krysy.“ Gotrek dál táhl brouskem po ostří.
 
-Tilejec se podíval na Felixe, jako by čekal, že mu přeloží, co tím trpaslík ve skutečnosti myslí. Felix jen pokrčil rameny.
+Tilejec se podíval na Felixe, jako by čekal překlad.
 
-„On to myslí doopravdy,“ řekl. „On to myslí vždycky doopravdy, kapitáne. To je na něm to nejhorší.“
+„Myslí to doopravdy,“ řekl Felix. „On to myslí doopravdy vždycky, kapitáne. To je na něm to nejhorší.“
 
-Varzi si odfrkl, ale už se nesmál. Nesmál se nikdo. To ráno se totiž stalo několik věcí, které chuť do smíchu vzaly i těm nejotrlejším.
+Varzi si odfrkl, ale nezasmál se. Od svítání se nesmál nikdo.
 
-Nejdřív pohřbili ogra. Lépe řečeno to, co z ogra zbylo, a to bylo pořád ještě víc než dost na to, aby se šest Tileánců zapotilo, když to táhli k okraji kotliny. Zem byla zmrzlá na kost a nikdo neměl chuť ji kopat, a tak Bruga nakonec přikryli hromadou kamení, kterou trpaslíci z Karak Izoru během čtvrt hodiny proměnili v úhlednou, pravidelnou mohylu, jakou by se nemusel stydět postavit ani nějakému knížeti. Bardin nad ní pronesl několik slov v khazalidu. Felix se později zeptal, co to bylo, a Bardin mu s vážnou tváří vysvětlil, že to byla modlitba k Grungnimu, aby ogrovi v síních předků připravili dost jídla. „Jinak by tam sežral všechny ostatní,“ dodal, a Felix dodnes neví, jestli to myslel jako vtip.
+Nejdřív pohřbili ogra. Zem byla zmrzlá na kost, a tak Bruga zakryli kamením. Šest Tileánců ho táhlo k okraji kotliny a trpaslíci z Karak Izoru pak z hromady během čtvrt hodiny udělali mohylu tak pravidelnou, že by se za ni nemusel stydět kníže. Bardin nad ní pronesl pár slov v khazalidu.
 
-Při té práci našli stopy. Byly v rozbředlém blátě pod skalním převisem, kam nenapadl sníh, a bylo jich tolik, že se navzájem překrývaly a slévaly. Malé, úzké stopy s dlouhými, hubenými prsty a s rýhami po drápech. Desítky stop, možná stovky. Vedly od mohyly nahoru do svahu, mezi sutě, a tam se ztrácely na holé skále.
+„Co to bylo?“ zeptal se Felix, když se rozcházeli.
 
-A pak, o něco později, našli Matea.
+„Modlitba ke Grungnimu,“ řekl Bardin vážně. „Aby mu v síních předků připravili dost jídla.“ Narovnal si vous za opaskem. „Jinak by tam sežral všechny ostatní.“
 
-Estaliánský kušiník, o kterém kapitán Varzi tak sebejistě prohlašoval, že utekl domů, ležel v úzké rozsedlině dvě stě kroků nad táborem, kam ho někdo nebo něco odtáhlo. Neutekl. Felix se na něj podíval jen jednou a pak už ne. Z obličeje mu nezbylo nic, co by připomínalo lidskou tvář, a zbytek na tom nebyl o mnoho lépe. Seržant Baltasar nad ním dlouho klečel ve sněhu, bez hnutí, s rukou na bratrancově rameni. Pak vstal, otřel si oči hřbetem ruky a odešel. Nikomu nic neřekl. Celé dopoledne pak seděl u svého ohně a nabrušoval šipky do kuše, jednu po druhé, pomalu a pečlivě, a zvuk brousku na oceli se nesl tichým táborem jako tikání hodin.
+Felix do dneška neví, jestli to byl vtip.
 
-Od té chvíle o krysách nikdo nežertoval.
+Při té práci našli stopy. Pod skalním převisem, kam nenapadl sníh, bylo rozbředlé bláto a v něm otisky, úzké, s dlouhými prsty a s rýhami po drápech. Překrývaly se a slévaly, takže se nedaly spočítat. Vedly do svahu mezi sutě a na holé skále se ztrácely.
 
-Nakonec v kotlině zůstali. Nerozhodl o tom Gotrek, i když Felix měl podezření, že trolobijce by se z místa nehnul, ani kdyby se celá kolona rozhodla jít dál. Rozhodlo počasí. Kolem poledne se ze severu přihnala vánice, hustá a vzteklá, jaká v horách přichází jako na povel. Vítr hnal sníh skrz průsmyk tak prudce, že Felix neviděl na deset kroků a sotva slyšel vlastní slova. Vyrazit v takovém počasí na cestu by byla sebevražda, a dokonce i Varzi, který chtěl být z průsmyku venku víc než kdokoli jiný, to nakonec uznal.
+O hodinu později našli Matea.
 
-Bardin navrhl, aby se přesunuli do trosek strážní věže. Zdi byly z větší části ještě celé, dvůr za nimi se dal bránit a nad branou zůstala kamenná plošina, na kterou trpaslíci s nesmírným úsilím, s pomocí lan, kladek a obou poníků, a za doprovodu tolika kleteb, že by se z nich dala sestavit slušná modlitební kniha naruby, vytáhli Starou kovadlinu.
+Kušiník, o kterém Varzi tak jistě tvrdil, že utekl domů, ležel v rozsedlině dvě stě kroků nad táborem. Felix se podíval jednou. Z obličeje nezbylo nic, co by se dalo poznat, a zbytek na tom nebyl o mnoho líp. Seržant Baltasar klečel u bratrance dlouho, s rukou na jeho rameni. Pak vstal, otřel si oči hřbetem ruky a odešel. Zbytek dopoledne seděl u svého ohně a brousil šipky do kuše, jednu po druhé. Brousek na oceli byl slyšet po celém táboře.
 
-Aurelio z Montecorvy, který tam se svými kopiníky tábořil už od předchozího večera, přijal skutečnost, že bude muset svůj dvůr sdílet s pěšáky, s výrazem muže, kterému do salonu právě vběhlo stádo dobytka. Byl to vysoký, štíhlý mladík s tmavými kadeřemi, které si každé ráno nechával od sluhy natáčet, a s knírkem, o který pečoval s péčí zahradníka. Z celé kolony byl jediný, kdo se na válku oblékl, jako by šel na ples. Jeho zbroj byla vykládaná stříbrem a na přilbě mu vlála péra tří barev. Felix ho zpočátku považoval za hlupáka. Pak ale viděl, jak sedí v sedle a jak zachází s kopím, a usoudil, že je to hlupák, který umí bojovat, což je ve válce kombinace mnohem nebezpečnější pro všechny ostatní než pro něj samého.
+Varzi si k Felixovi přisedl s miskou, ze které nejedl.
 
-Gotrek vylezl na trosky věže, na nejvyšší kus zdi, který z ní ještě zbyl, a sedl si tam, se sekerou na kolenou, čelem k průsmyku. Sníh se kolem něj točil v bílých vírech, a když se Felix po hodině podíval nahoru, trolobijce vypadal jako socha, zasypaná až po ramena, s hřebenem, který vítr přimáčkl k lebce. Nehnul se. Nehnul se ani tehdy, když vánice odpoledne zeslábla a mezi mraky se objevily kousky ocelově šedé oblohy.
+„Ty krysy,“ řekl potichu. „Ty jsi je už viděl.“
 
-Když se začalo stmívat, Felix k němu vylezl. Bylo to obtížnější, než čekal. Kamení bylo zledovatělé a jeho kolena se k tomu vyjádřila způsobem, který se nedal přeslechnout. Když se konečně vyškrábal nahoru a posadil se kousek od trolobijce na studený kvádr, chvíli jen oddychoval.
+„Viděl.“
 
-„Zmrzneš,“ řekl nakonec.
+„Kolik jich bývá?“
+
+„Vždycky víc, než kolik máte mužů.“
+
+Kapitán se podíval do misky a odložil ji do sněhu.
+
+Nakonec v kotlině zůstali. Gotrek o tom nerozhodl, i když Felix tušil, že trolobijce by se nehnul, ani kdyby celá kolona odtáhla. Rozhodlo počasí. Kolem poledne se ze severu přihnala vánice a Felix přestal vidět na deset kroků. Vyrazit do toho by byla sebevražda. Uznal to i Varzi.
+
+Bardin navrhl přestěhovat se do trosek věže. Zdi z větší části stály, dvůr za nimi se dal bránit a nad branou zůstala kamenná plošina. Trpaslíci na ni vytáhli Starou kovadlinu. Potřebovali k tomu lana, kladky, oba poníky a tolik kleteb, že by z nich šla sestavit modlitební kniha naruby.
+
+Aurelio z Montecorvy tábořil v troskách od předchozího večera a pěšáky ve svém dvoře přivítal jako muž, kterému do salonu vběhl dobytek. Byl to vysoký mladík s tmavými kadeřemi, které mu sluha každé ráno natáčel, a s knírkem pěstěným jako záhon. Na válku se oblékl jako na ples, do zbroje vykládané stříbrem a do přilby s péry tří barev. Felix ho první týden měl za hlupáka. Pak ho viděl v sedle s kopím a usoudil, že je to hlupák, který umí bojovat. Takoví jsou ve válce nebezpeční hlavně pro své okolí.
+
+Gotrek vylezl na nejvyšší kus zdi, který z věže zbyl, sedl si čelem k průsmyku a položil si sekeru přes kolena. Když se Felix po hodině podíval nahoru, byl trolobijce zasypaný po ramena a vítr mu přimáčkl hřeben k lebce. Nehnul se ani odpoledne, když vánice zeslábla a mezi mraky se ukázaly kusy ocelově šedé oblohy.
+
+Za soumraku za ním Felix vylezl. Kamení bylo zledovatělé a kolena se k tomu vyjádřila nahlas. Nahoře se posadil na kvádr a chvíli jen oddychoval.
+
+„Zmrzneš,“ řekl potom.
 
 „Trpaslíci nemrznou.“
 
-„To je pro mě novinka,“ řekl Felix. „Pamatuju si, jak jsi v Pustinách nadával na zimu tak, že se ti vousy lepily k bradě.“
+„To je novinka. V Pustinách jsi nadával na zimu tak, že ti vousy přimrzaly k bradě.“
 
-„To bylo v Pustinách,“ zabručel Gotrek. „Tam mrzne i oheň. A trpaslíci nemrznou, jen když nechtějí.“
+„To bylo v Pustinách,“ zabručel Gotrek. „Tam mrzne i oheň. Trpaslíci nemrznou, když nechtějí.“
 
 „A teď nechceš?“
 
 „Teď čekám.“
 
-Felix si přitáhl plášť těsněji kolem ramen a chvíli se mlčky díval na průsmyk pod nimi. V houstnoucím soumraku vypadal úplně jinak než ve dne. Černé skály splývaly s tmou, sníh světélkoval namodrale a mezi nimi se rýsovaly tmavé otvory jeskyní a puklin, jako by se hora dívala desítkami prázdných očních důlků. Odněkud zdola stoupal kouř táborových ohňů a vůně pečeného koňského masa. Tileánci obětovali jednoho z koní, kterého si v noci zranila padající skála, a Felix se ho rozhodl nelitovat.
+Felix si přitáhl plášť. Průsmyk pod nimi tmavl. Sníh ještě držel trochu světla, skály už ne a otvory jeskyní na protějším svahu vypadaly jako vypíchané oči. Zdola stoupal kouř a vůně pečené koniny. Tileánci porazili koně, kterému v noci padající kámen přerazil nohu.
 
-„Je tam, človíčku,“ řekl Gotrek náhle. Nedíval se na Felixe, ale do tmy, na protější svah. „Cítím ho. Sedí někde v díře, jak je jeho zvykem, kouká na nás tím svým prokletým kamenem a slintá jako pes nad kostí.“
+„Je tam, človíčku.“ Gotrek kývl hřebenem k protějšímu svahu. „Sedí v díře, kouká na nás tím svým kamenem a slintá.“
 
 „Jak to můžeš vědět?“
 
-„Protože ho znám.“ Gotrek si odplivl a plivanec zmizel ve tmě pod zdí. „On zná mě a já znám jeho. Dvacet let, človíčku. Dvacet let mi leze do cesty. Víc znám jen tebe, a to jen proto, že se mě pořád držíš jako klíště.“
+„Znám ho.“ Odplivl si přes zeď. „Dvacet let mi leze do cesty. Líp znám jenom tebe, a to proto, že se mě držíš jako klíště.“
 
-„Děkuju,“ řekl Felix suše. „To bylo skoro hezké.“
+„Děkuju. To bylo skoro hezké.“
 
-Gotrek mu nevěnoval pozornost. „Je to jediný z nich, kdo se nikdy nevzdal,“ pokračoval zamyšleně. „Kolik jsme jich za ta léta zabili, krys, orků, démonů, upírů? A všichni, kteří přežili, se jednou poučili a nechali nás na pokoji. Kromě něj. Ten se vrací. Vždycky se vrací. Skoro bych ho za to měl rád.“
+Gotrek si ho nevšímal. „Kolik jsme jich za ta léta pobili? Krysy, grobi, upíři. Kdo přežil, ten se poučil a dal pokoj. On ne. On se vrací.“ Chvíli žvýkal knír. „Skoro bych ho za to měl rád.“
 
-Felix se na něj podíval. „Skoro?“
+„Skoro?“
 
-„Skoro.“ Gotrek ukázal zuby, žluté a ostré jako kameny v rokli. „Až ho zabiju, budu ho mít rád úplně.“
+„Až ho zabiju, budu ho mít rád úplně.“
 
-Felix si nemohl pomoct a krátce se zasmál. Pak zmlkl a přemýšlel.
+Felix se zasmál dřív, než si to stačil zakázat. Znělo to v tom tichu divně.
 
-*Takhle tedy,* pomyslel si. Tři týdny mrtvého ticha. Tři týdny jediného slova za den, oka obráceného dovnitř a ramen shrbených pod tíhou, kterou nebylo vidět. A teď stačí pach krysího pižma a stará známá jména, a trolobijce je najednou zpátky. Nebo aspoň jeho část. Ta část, která ještě uměla mít z něčeho radost, i když to byla radost z blížícího se zabíjení. Byl to dar, to Felix věděl. Ale byl také dost starý a viděl dost na to, aby věděl, že dary od bohů mají vždycky nějakou cenu, kterou člověk zaplatí později. Jen netušil, jaká bude tahle.
+Takže takhle. Tři týdny jedno slovo denně a oko obrácené někam dovnitř, a pak stačí pach krysího pižma a trolobijce je zpátky. Nebo aspoň ta jeho část, která uměla mít radost, třebaže jen ze zabíjení. Felix byl za ni vděčný. Zároveň byl dost starý na to, aby věděl, že se za takové dary platí, jen se nikdy předem neřekne čím.
 
-„Gotreku,“ řekl Felix po chvíli, „až přijde…“
+„Gotreku. Až přijde…“
 
 „Přijde.“
 
 „Až přijde,“ opakoval Felix trpělivě, „nech ho mně.“
 
-Trolobijce se k němu poprvé za celý rozhovor otočil. Jeho jediné oko se v šeru lesklo jako mokrý kámen. Dlouho si Felixe prohlížel, tak dlouho, že Felixovi začalo být nepříjemně. Felix čekal posměch, odfrknutí, nějakou ostrou poznámku o tom, že človíček konečně po dvaceti letech dostal kuráž, nebo že mu stáří vleze na mozek.
+Trolobijce se k němu otočil. Oko se mu v šeru lesklo jako mokrý kámen. Felix čekal odfrknutí nebo poznámku o tom, že človíčkovi po dvaceti letech narostla kuráž.
 
-Nic z toho nepřišlo.
+„Proč?“ zeptal se Gotrek.
 
-„Proč?“ zeptal se Gotrek jen.
+Felix otevřel ústa a zjistil, že odpověď nemá připravenou. Mohl říct Nuln. Stokaře Hefa a Pavouka z kanálové hlídky, kteří s ním pili levné víno a smáli se jeho básním, dokud na ně šedý věštec neposlal krysí lidožrouty. Mohl říct Kislev a dům Stragovových. Mohl říct, že se ta stará bílá věc vynořila ze stoky pokaždé, když se mu na pár týdnů podařilo zapomenout, co všechno žije pod dlažbou.
 
-Felix nad tím přemýšlel. Byla to dobrá otázka, lepší, než by od Gotreka čekal, a odpověď na ni nebyla tak jednoduchá, jak si myslel, když tu větu vyslovil. Proč? Protože ho ta krysa pronásledovala dvacet let? Protože v Nulnu poslala své krysí lidožrouty na stokaře Hefa a Pavouka, se kterými Felix sloužil v kanálové hlídce, kteří s ním sdíleli chleba, pili s ním levné víno a smáli se jeho mizerným básním? Protože v Kislevu, v domě bojara Stragova, na ně nachystala léčku, při které málem přišli o vzducholoď, o Ulriku i o vlastní životy? Protože celou tu dobu, kdykoli se Felixovi podařilo na pár týdnů zapomenout, jak hnusný a prohnilý je svět pod jeho nohama, se ta stará šedá věc vynořila ze stoky a s pištěním mu to připomněla?
+Všechno to byla pravda a nic z toho nebyl ten důvod. Ten byl kratší.
 
-Ano, to všechno. Ale nebyl to ten pravý důvod. Felix ho nakonec našel, a když ho našel, překvapilo ho, jak jednoduchý je.
+„Protože ty už máš na sekeře krve dost.“
 
-„Protože ty už máš na sekeře krve dost,“ řekl tiše. „Nepotřebuješ další.“
+Gotrek mlčel. Felix měl čas rozmyslet si, jestli ho trolobijce ve větru vůbec slyšel, a pak, jestli ho neslyšel až moc dobře a neshodí ho ze zdi. Ze zdi to bylo dvacet stop.
 
-Gotrek mlčel. Mlčel tak dlouho, že si Felix nejdřív myslel, že ho v kvílení větru vůbec neslyšel, a pak, že ho slyšel až příliš dobře a že ho za to teď shodí ze zdi. Ale trolobijce se jen pomalu otočil zpátky k průsmyku, k tmě a ke svahům, kde ve skalách číhaly krysy.
+Gotrek se otočil zpátky k průsmyku.
 
-„Krysí krev se nepočítá, človíčku,“ řekl nakonec.
+„Krysí krev se nepočítá, človíčku,“ zabručel.
 
-Ale už to neznělo jako odmítnutí. A Felix pochopil, že dostal, o co žádal.
+Nebylo to ne. Felix si tu větu dvakrát přeříkal, aby si byl jistý, a pak slezl dolů naostřit meč.
 
 * * *
 
-Přišli hodinu po půlnoci, když vánice konečně ustala a mraky se roztrhaly jako starý pytel. Nad průsmykem se vyhoupl Morrslieb, nemocně zelený a velký jako dno kotle, a zalil kotlinu tak jasným, zlověstným světlem, že zasněžené svahy kolem tábora vypadaly jako vybělené kosti nějakého obřího zvířete.
+Přišli hodinu po půlnoci. Vánice ustala, mraky se roztrhaly a nad průsmyk vylezl Morrslieb, velký jako dno kotle. V jeho světle vypadaly zasněžené svahy jako vybělené kosti.
 
-Prvního mrtvého Felix neviděl umírat. Uslyšel jen krátký, přidušený zvuk, jako když se někdo zakucká a zakašle do rukávu, a pak tlumený pád, jako když spadne pytel mouky. Když se otočil, ležel tilejský strážný, který měl hlídku na zdi vedle brány, na zádech ve sněhu pod zdí a z hrdla mu trčela tenká černá dýka, matná, bez lesku. Nad ním na zdi se krčila postava zahalená do tmavých, potrhaných hadrů, štíhlá a hubená, s dlouhým čenichem a s očima, které ve tmě svítily jako dvě zelené jiskry.
+Prvního mrtvého Felix neviděl umírat. Slyšel jen krátké zachrčení, jako když někdo kašle do rukávu, a tlumený pád. Tilejský strážný od brány ležel ve sněhu pod zdí a z hrdla mu trčela tenká matná dýka. Nad ním na zdi dřepěla hubená postava v potrhaných hadrech. Měla dlouhý čenich a oči jí svítily zeleně.
 
-Na okamžik se na Felixe podívala. Pak se jí z rukávu vysmekla další dýka.
+Z rukávu jí vyklouzla druhá dýka.
 
-„Okapoví běžci!“ zařval Felix a vrhl se stranou. Dýka zasvištěla kolem jeho ucha a zabodla se do sněhu tam, kde před okamžikem stál. Tasil Karaghul. „Ke zbraním! Ke zbraním, u Sigmara, *jsou tady!*“
+„Okapoví běžci!“ Felix se vrhl stranou. Dýka mu zasvištěla kolem ucha a zabodla se do sněhu, kde před okamžikem stál. „Ke zbraním! U Sigmara, jsou tady!“
 
-A pak se rozpoutalo peklo.
+Valili se ze svahů, ze skal, zpoza trosek. Válečná havěť v rezavých kroužkových košilích, s meči a halapartnami, které vypadaly jako vyhrabané z hrobů. Pištěli a smrděli. Ten zápach uhodil Felixe do obličeje jako mokrý hadr, stoka, plíseň, nemytá srst, a pod tím ostré pižmo, kterým se skaveni navzájem pobízeli i děsili. Žádný z nich nejspíš nevěděl, jestli útočí, protože chce, nebo protože se bojí toho za sebou.
 
-Valili se ze všech stran, ze svahů, ze skal, z puklin, zpoza trosek, jako by je ten prokletý sníh plodil. Válečná havěť, desítky a desítky skavenů v rezavých kroužkových košilích a v kožených zbrojích pobitých plechem, s rezavými meči, kopími a halapartnami, které vypadaly, jako by je někdo ukradl z popraviště nebo vyhrabal ze starého hrobu. Pištěli, kvičeli, ječeli a smrděli. Ten zápach Felixe udeřil do obličeje jako pěst. Byl to pach stok, plísně, hnijícího masa a nemytých kožichů, a pod ním, ostrý a nahořklý, pach pižma strachu, kterým se skaveni navzájem pobízeli a děsili zároveň, takže ani jeden nevěděl, jestli útočí, protože chce, nebo protože se bojí toho, co je za ním.
-
-Tilejští pikenýři se postavili do řady s rychlostí, která Felixe upřímně překvapila. Zjevně jim Varzi neplatil jen za to, jak pěkně vypadají v červeném a zlatém. Píky sklopili jako jeden muž a první vlna skavenů na ně narazila jako voda na skálu. Hroty se nořily do kožichů, krysy kvičely a svíjely se napíchnuté na dlouhých ratištích jako brouci na špendlících, a ty za nimi se tlačily dopředu a šplhaly po mrtvolách svých druhů. Estaliánci se vyšplhali na zbytky hradeb a pálili ze svých kuší dolů do té svíjející se masy. Seržant Baltasar přitom křičel, nahlas a rytmicky, při každém výstřelu jedno jméno. Felix až později pochopil, že to byla jména jeho mrtvých bratranců, a že jich bylo víc než jen Mateo. Kuno Fassbinder klečel na troskách staré kaple v rohu dvora a jeho dlouhá puška práskala s pravidelností, která svědčila o letech praxe. Felix tušil, že tuhle praxi si v Nulnu nikdo nepřál a nikdo za ni neplatil.
+Tileánci srazili řadu rychleji, než by Felix čekal. Varzi jim zjevně neplatil jen za to, jak jim sluší červená. Píky klesly a první vlna se na ně nabodla. Další skaveni lezli po těch napíchnutých. Estaliánci stříleli ze zbytků hradeb dolů do té tlačenice a seržant Baltasar při každém výstřelu vykřikl jedno jméno. Felix až později pochopil, že to jsou jména bratranců a že Mateo nebyl první, o kterého přišel. Z rohu dvora, z trosek staré kaple, práskala Kunova puška. Rány šly po sobě pravidelně jako údery kladiva a prozrazovaly léta cviku, za který v Nulnu nikdo neplatil.
 
 Nad bránou zaburácela Stará kovadlina.
 
-Felix ten výstřel ucítil v chodidlech, v zubech i v kořenech vlasů. Celá věž se otřásla a ze zdí se sesypal sníh. Trpaslíci nabili dělo kartáčovou střelou, pytlem plným olověných kuliček, hřebíků, střepů a všeho kovového, co se jim přimotalo pod ruku. Ta střela smetla ze svahu před branou celou řadu skavenů, jako když kosa projde zralým obilím. Rozprskli se v krvavém oblaku a jejich ječení se změnilo v ticho. Ti za nimi se zarazili, zaváhali, začali se tlačit zpátky a jejich pižmo zhoustlo tak, že se z něj Felixovi chtělo zvracet.
+Felix ten výstřel ucítil v chodidlech a v zubech. Ze zdí se sesypal sníh. Trpaslíci nabili kartáčem, pytlem olova, hřebíků a střepů, a ze svahu před branou zmizela celá řada skavenů. Ti za nimi se zarazili a začali se tlačit zpátky.
 
-„Tak co, trpaslíci, umí ještě Nuln střílet, nebo neumí?“ zařval kdesi z kaple Kuno, nadšeně a zbytečně, protože střelba nebyla zrovna to, co by nulnským dělům a puškám kdy kdo upíral. Bardin mu nahoře na plošině, celý začouzený od prachu, odpověděl něčím, co Felix nedokázal přeložit, ale co znělo jako neochotné uznání.
+„Tak co, trpaslíci, umí Nuln střílet, nebo neumí?“ zařval z kaple Kuno. Bardin mu z plošiny, černý od prachu, odpověděl něco, co Felix nepřeložil, ale co znělo jako uznání vytažené kleštěmi.
 
-A pak ze skal nad průsmykem šlehl blesk.
+Pak ze skal nad průsmykem šlehl blesk.
 
-Nebyl to obyčejný blesk. Byl černý. Černější než noc kolem něj, černější než nejhlubší sklep, a tam, kudy prošel, jako by se svět na okamžik propadl sám do sebe, jako by z něj někdo vystřihl kus nůžkami. Zasáhl tilejskou řadu přímo uprostřed. Tři muži nestihli ani vykřiknout. Prostě zmizeli v záblesku tmy a po nich zbyly jen kouřící zbytky zbroje, roztavené přezky a jedna bota. Píky padaly do sněhu jako stébla. Řada se zlomila, zakolísala a muži po obou stranách díry začali couvat s tvářemi bílými jako sníh.
+Byl černý. Kudy prošel, tam na okamžik chyběl kus noci, jako by ho někdo vystřihl nůžkami. Zasáhl tilejskou řadu uprostřed. Tři muži nestačili vykřiknout. Zbyly po nich roztavené přezky a jedna bota. Píky popadaly do sněhu, řada se prohnula a muži na okrajích díry začali couvat.
 
 Felix vzhlédl.
 
-Tam nahoře, na skalní římse vysoko nad svahem, stála postava v rozevlátém rouchu. Morrslieb ji osvětloval zezadu, takže vypadala jako vystřižená z černého papíru. Felix ale přesto rozeznal rohy, z nichž jeden byl zlomený u kořene, a srst, bílou jako sníh pod ní. Kolem jejích zdvižených tlapek tančily černé jiskry a polykaly měsíční světlo.
+Na skalní římse vysoko nad svahem stála postava v rozevlátém rouchu. Měsíc ji osvětloval zezadu, ale Felix rozeznal rohy, z nichž jeden byl ulomený u kořene, a srst bílou jako sníh pod ní. Kolem zdvižených tlapek jí tančily černé jiskry.
 
-„Gotreku Gurnissone!“ zaznělo nad bitvou ječivým, triumfálním hlasem, který se odrážel od skal a vracel se ozvěnou ze všech stran. Felix ho naposledy slyšel před sedmnácti lety v Praag, a přesto ho poznal hned. „Felixi Jaegere! Šedý věštec Thanquol si přišel pro to, co mu patří! Dnes zemřete! Dnes-dnes!“
+„Gotreku Gurnissone!“ Ječivý hlas se odrážel od skal a vracel se ze všech stran. Felix ho naposledy slyšel před lety a poznal ho hned. „Felixi Jaegere! Šedý věštec Thanquol si přišel pro to, co mu patří! Dnes zemřete! Dnes-dnes!“
 
-Felixovi přeběhl mráz po zádech, a nebylo to zimou.
+„Zestárl,“ řekl Gotrek.
 
-„Je tvůj, človíčku,“ zavrčel vedle něj Gotrek. Felix ani nezaznamenal, kdy trolobijce slezl ze zdi a postavil se vedle něj. „Slíbil jsem ti to. Ale nejdřív tohle.“
+Felix nadskočil. Nevšiml si, kdy trolobijce slezl ze zdi.
 
-Dvůr se otřásl. Brána, kterou trpaslíci zatarasili převráceným vozem, kamením a vším, co bylo po ruce, se rozlétla v déšti třísek a kamenů, které se rozkutálely po sněhu. A ve vzniklém otvoru, zalitý zeleným světlem měsíce, se objevil kolos.
+„Je tvůj, človíčku. Slíbil jsem to. Ale nejdřív tohle.“
 
-Krysí lidožrout byl větší, než si ho Felix pamatoval. Možná to bylo tím, že od posledního, kterého viděl, uplynulo dvacet let a paměť má sklon strašné věci zmenšovat, aby se s nimi dalo žít. Možná ho ti šílení Tvůrci ve svých jámách mezitím naučili pěstovat větší. Byl dvakrát vyšší než člověk a jeho kůže, místy holá, místy zarostlá chomáči špinavé srsti, se napínala přes svaly, které se pod ní valily jako kameny v pytli. Na ramenou a na lebce měl kovové pláty, přibité a přišroubované přímo do masa, takže z okrajů rány pořád ještě prosakovala krev a hnis. Na konci jedné paže neměl dlaň. Měl tam řeznický sekáček velký jako dveře. Otevřel tlamu, zařval, a z tlamy mu přitom vylétly cáry pěny a smrad, jakým páchne jáma na mršiny v parném létě.
+Brána, kterou trpaslíci zatarasili převráceným vozem a kamením, se rozlétla. Třísky a kusy kvádrů se rozkutálely po dvoře. V otvoru stál kolos.
 
-„Kostilam,“ řekl Felix bezbarvě.
+Krysí lidožrout byl větší, než si je Felix pamatoval. Možná paměť strašné věci zmenšuje, aby se s nimi dalo žít. Možná se je Tvůrci ve svých jamách mezitím naučili pěstovat větší. Byl dvakrát vyšší než člověk, kůži měl místy holou a místy porostlou chomáči srsti a na ramenou a lebce pláty přišroubované přímo do masa. Z okrajů prosakoval hnis. Jedna paže nekončila tlapou. Končila sekáčem velkým jako dveře. Zařval a z tlamy mu vyletěla pěna a puch jámy na mršiny.
 
-To jméno slyšel Thanquola ječet v Nulnu, v Kislevu i v Praag. Všichni jeho krysí lidožrouti se jmenovali stejně. Šedý věštec buď nedokázal vymyslet nové jméno, nebo nechtěl přiznat, že ten předchozí zemřel.
+„Kostilam,“ řekl Felix.
+
+To jméno slyšel Thanquola ječet v Nulnu i v Kislevu. Šedý věštec buď neuměl vymyslet jiné, nebo nechtěl přiznat, že ten předchozí umřel.
 
 „Kolikátý už?“ zabručel Gotrek, potěžkal sekeru a vyrazil.
 
-Felix se za dvacet let nikdy nenaučil dívat se na Gotreka v boji bez úžasu. Bylo to jako dívat se na bouři nebo na povodeň. Člověk ví, co se stane, a přesto nemůže odtrhnout oči. Trolobijce se nepohyboval jako válečník, ani jako šermíř, ani jako žádný z tisíců vojáků, které Felix kdy viděl bojovat. Pohyboval se jako lavina. Jako něco, co se jednou dalo do pohybu, a teď už mu nic na světě nemůže stát v cestě.
-
-Sekera se zvedla a dopadla. Krysí lidožrout uskočil s rychlostí, jakou by u takového kolosu nikdo nečekal, a jeho sekáček se zasekl do kamene tam, kde před okamžikem stál Gotrek. Do noci vylétl ohňostroj jisker. Gotrek se otočil na patě, sekera opsala nízký oblouk a zasáhla lidožrouta do boku. Z rány vytryskla krev, která se ve světle Morrsliebu zdála černá jako inkoust. Zvíře zařvalo bolestí a vztekem a máchlo zdravou rukou jako kladivem. Úder zasáhl trolobijce do ramene. Bylo to to levé, které mu v Karak Hirnu prostřelila orčí puška a které se ještě pořádně nezahojilo.
+Felix se za dvacet let nenaučil dívat se na Gotreka v boji klidně. Trolobijce nešermoval. Valil se. Sekera dopadla a lidožrout uskočil rychleji, než by takové tělo mělo umět. Sekáč se zakousl do kamene, kde Gotrek před chvílí stál, a vylétly jiskry. Gotrek se otočil na patě a ťal nízko. Sekera zajela lidožroutovi do boku a krev byla v měsíčním světle černá. Zvíře zavylo a máchlo zdravou paží jako cepem. Trefilo trolobijce do levého ramene. Do toho, které mu pod Karak Hirnem prostřelila orčí puška.
 
 A Gotrekovi se podlomila noha.
 
-Felix to viděl, jako by se čas najednou zpomalil a zhoustl jako med. Zranění na stehně si Gotrek odnesl z bojů pod Karak Hirnem, kde mu orčí střela prošla nohou skrz naskrz. Ranhojič mu tehdy výslovně nakázal měsíc nebo dva ho šetřit, a trolobijce se mu vysmál do obličeje a za tři týdny pochodu si ho ani jednou nevšiml. Teď se to stehno rozhodlo, že už má dost. Gotrek klesl na koleno do sněhu, sekera mu sjela stranou a jeho jediné oko se rozšířilo překvapením, jaké na něm Felix viděl jen málokdy.
+Felix to viděl velmi zřetelně. Stehno měl trolobijce prostřelené také, skrz naskrz. Ranhojič mu tehdy nařídil dva měsíce je šetřit a Gotrek se mu vysmál do obličeje. Tři týdny pochodu si nohy nevšiml. Teď toho měla dost. Gotrek klesl na koleno do sněhu, sekera mu sjela stranou a v oku měl údiv. Felix ho na něm viděl jen párkrát v životě.
 
-A nad ním Kostilam zvedl svůj řeznický sekáček, vysoko, až k zelenému měsíci.
+Kostilam zvedl sekáč nad hlavu.
 
-Felix se nerozhodoval. Pozdější vzpomínka mu nikdy neukázala tu chvíli, kdy by se rozhodl. Jen najednou běžel, sníh mu odletoval od bot, a Karaghul se mu v ruce zdál lehký jako pírko, jako by ho meč sám táhl dopředu. Proklouzl pod lidožroutovou zdviženou paží, tak blízko, že ucítil smrad jeho podpaží, horký a kyselý, a cítil na tváři jeho dech. Nesekl po hlavě ani po srdci, na to byl lidožrout příliš velký a Felix příliš malý. Sekl tam, kam ho kdysi dávno naučil sekat jeden starý šermířský mistr v Altdorfu, když mu vykládal, že každý obr, ať je jakkoli velký, stojí na stejných šlachách jako každý jiný tvor. Do zadní strany kolena, kde se šlacha napíná pod kůží jako tětiva luku.
+Felix si později nevybavil, že by se rozhodoval. Běžel. Proklouzl pod zdviženou paží tak těsně, že ucítil horký kyselý smrad z podpaží, a nesekl po hlavě ani po srdci, protože na obojí byl malý. Sekl tam, kam ho kdysi učil sekat starý šermířský mistr v Altdorfu. *Každý obr, mladý pane, stojí na stejných šlachách jako vy.* Do zadní strany kolena.
 
-Čepel prošla. Felix ucítil, jak se šlacha přetrhla s tupým, mokrým zvukem, jako když se přetrhne lano. Kostilam zavyl a jeho noha se podlomila přesně tak, jako se před chvílí podlomila Gotrekovi. Sekáček, který měl dopadnout na trolobijcovu hlavu a rozštípnout ji jako poleno, se zabořil do sněhu vedle ní.
+Čepel prošla. Šlacha povolila s mokrým zvukem, jako když praskne lano, a paže Felixovi zabrněla až k rameni. Kostilam zavyl, noha se pod ním složila a sekáč, který měl rozštípnout trolobijcovu hlavu jako poleno, se zabořil do sněhu vedle ní.
 
-To stačilo.
+Stačilo to.
 
-Gotrek se zvedl. Neohrabaně, s vrčením, ze kterého Felixovi naskakovala husí kůže, opíraje se o topůrko sekery, ale zvedl se. A pak sekera opsala ve vzduchu široký, dokonalý oblouk. Runy na její čepeli se rozzářily jako hvězdy na zimní obloze a ostří zasáhlo Kostilama přesně mezi oči a rozpůlilo mu lebku až ke krku, i s kovovými pláty.
+Gotrek se zvedl. Neohrabaně, s vrčením, opíraje se o topůrko. Pak sekera opsala široký oblouk, runy na čepeli vzplály a ostří dopadlo lidožroutovi mezi oči. Rozpůlilo lebku až ke krku, i s pláty.
 
-Krysí lidožrout padl do sněhu jako podťatý strom. Několikrát sebou škubl, jeho ohromné tělo se zachvělo, a pak zůstal ležet.
+Kolos padl do sněhu, několikrát sebou škubl a zůstal ležet.
 
-Gotrek nad ním stál, oddechoval a opíral se o sekeru jako stařec o hůl. Pak otočil hlavu a podíval se na Felixe.
+Gotrek nad ním oddechoval, opřený o sekeru jako stařec o hůl. Pak otočil hlavu.
 
 „Do kolena,“ řekl.
 
-„Ano,“ řekl Felix a zjistil, že se mu třese hlas.
+„Ano.“ Felix zjistil, že se mu třese hlas.
 
-„Fušerská rána, človíčku.“ Gotrek si odplivl. „Žádný trpaslík by nesekl do kolena. To je nedůstojné.“
+„Fušerská rána, človíčku.“ Gotrek si odplivl. „Žádný trpaslík by nesekl do kolena. Je to nedůstojné.“
 
-„Žádný trpaslík by nedosáhl výš,“ řekl Felix.
+„Žádný trpaslík by nedosáhl výš.“
 
-Gotrek na něj chvíli zíral. A pak se zachechtal, krátce, drsně a chraplavě, jako když se valí kamení. Byl to zvuk, který Felix neslyšel od Karak Hirnu a o kterém si už začínal myslet, že ho nikdy neuslyší.
+Gotrek na něj zíral. Pak se zachechtal, krátce a chraplavě, jako když se sype kamení. Felix ten zvuk neslyšel od Karak Hirnu a už s ním přestával počítat.
 
-V tu chvíli se dvůr znovu otřásl a oba se otočili.
-
-* * *
-
-Thanquol stál na své skalní římse a nemohl uvěřit vlastním očím.
-
-Kostilam mrtvý. Zase! Čtvrtý Kostilam, za kterého zaplatil všechno, co měl, a ještě mnohem víc, co neměl! Zabitý během několika úderů srdce tím zrůdným, nezničitelným, nesnesitelným trpaslíkem a jeho lidským poskokem, a to v okamžiku, kdy už měl vítězství na dosah tlapky, kdy už ten trpaslík klečel ve sněhu a čekal na smrt jako ovce na řezníka! Kdo kdy slyšel o tom, aby si holá opice troufla seknout krysího lidožrouta do kolena? To nebylo čestné. To nebylo vůbec čestné!
-
-Ale nevadí. Thanquol si olízl pysky, aby se uklidnil, a dotkl se drahokamu na krku. Na takové situace přece měl Lurka.
-
-*Lurku!* zavelel v duchu, tak silně, že se mu z toho rozbolela hlava. *Zabij trpaslíka! Zabij ho hned! Hned-hned! A přines mi jeho sekeru!*
-
-Obrovská postava, která se krčila pod římsou ve stínu skály, pomalu zvedla hlavu. Kostěná maska, zkroucené rohy, oči, ve kterých se zeleně blyštěl chaotit. Lurk se podíval nahoru, na Thanquola.
-
-A Thanquol si s náhlým, ledovým úlekem uvědomil, že drahokam na jeho krku je studený. Úplně studený. Jako kámen. Jako obyčejný, bezcenný kámen.
-
-*Ne, mistře,* ozvalo se v jeho hlavě.
-
-Bylo to klidné. Bylo to velmi, velmi klidné, a ten klid byl děsivější než jakýkoli řev.
-
-*Lurk už ne. Sedmnáct let Lurk poslouchal. Sedmnáct let Lurk snášel bolest z toho kamene, každý den, každou noc, aby si na ni zvykl. A Lurk si zvykl, mistře. Lurk si na ni zvykl už dávno. Jen ti to neřekl.*
-
-*Co to… Lurku! Rozkazuji ti! Já, šedý věštec Thanquol, ti rozkazuji…*
-
-*Lurk zabije trpaslíka,* pokračoval hlas, jako by Thanquola vůbec neslyšel. *Ano. Ale ne pro tebe. Pro sebe. Lurk chce tu sekeru. Měnič cest chce tu sekeru, Lurk to cítí, Měnič cest mu to šeptá ve snech. A až Lurk tu sekeru bude mít,* obrovská hlava se naklonila na stranu a zelené oči se zúžily do dvou štěrbin, *vrátí se pro tebe, mistře. A pak si spolu promluvíme o všech těch letech.*
-
-Pak se Lurk Rozeklaný jazyk, Lurk Skvostný, vyvolený Měniče cest, otočil k Thanquolovi zády a jediným obrovským skokem se vrhl dolů ze svahu, přímo do dvora trpasličí věže.
-
-Thanquol zůstal stát na římse sám.
-
-Pod ním se válečná havěť rozprchávala na všechny strany jako hrst vysypaného hrachu. Okapoví běžci zmizeli ve tmě jako stíny, kterými ostatně byli, a nechali za sebou jen mrtvé. Pižmo strachu stoupalo z kotliny jako mlha z bažiny. Vrisk, ten zrádný, neschopný mechanik, už dávno zmizel někde ve skalách i se svým krystalem.
-
-Sám, pomyslel si Thanquol. Opuštěn. Zrazen. Jako vždycky. Jako *vždycky*!
-
-Dole ve dvoře se Lurk s řevem vrhl na Gotreka Gurnissona.
-
-A ten prokletý člověk, Felix Jaeger, stál kousek stranou, s mečem v ruce. Nedíval se na Lurka ani na trpaslíka. Díval se nahoru. Přímo na Thanquola.
+Dvůr se otřásl znovu.
 
 * * *
 
-Lurk Rozeklaný jazyk umíral déle, než by kdo čekal, a mnohem déle, než by si Felix přál.
+Thanquol stál na římse a odmítal věřit vlastním očím.
 
-Byl obrovský, větší než krysí lidožrout, kterého Gotrek právě zabil, a mutace, kterými ho obdařil chaotit a jeho šílený bůh, mu propůjčily sílu, jaká se nedala měřit lidskými ani trpasličími měřítky. Jeho ocas zakončený kostěnou palicí srazil dva Tileánce najednou, jako když dítě shodí ze stolu dva hrnky. Pak se vrhl na kopiníky Aurelia z Montecorvy. Mladý pán se pokusil vést proti té zrůdě útok na koni, s kopím sklopeným a s péry na přilbě vlajícími ve větru. Bylo to statečné a krásné a úplně zbytečné. Lurk ho i s koněm odhodil na zeď věže, jako by to byly hračky z vyřezávaného dřeva. Mladík narazil do kamene s křupnutím, které Felix slyšel i přes vřavu, a zůstal ležet.
+Kostilam mrtvý. Zase! Čtvrtý Kostilam, za kterého dal všechno, co měl, a ještě víc, co neměl! Zabitý během pár úderů srdce, a to ve chvíli, kdy ten trpaslík už klečel ve sněhu jako ovce před řezníkem! Kdo kdy slyšel, aby si holá opice troufla seknout krysího lidožrouta do kolena? To nebylo čestné. To nebylo ani trochu čestné!
 
-A Lurk se smál. Smál se pištivým, kvílivým smíchem, který se lámal do vysokých tónů jako hlas kluka v pubertě, a ječel na Gotreka slova, kterým Felix rozuměl jen napůl:
+Nevadí. Thanquol si olízl pysky a sáhl po drahokamu. Na takové chvíle měl přece Lurka.
 
-„Sekeru! Lurk chce sekeru! Lurk Skvostný, vyvolený Měniče cest, syn Rohaté krysy! Dej Lurkovi sekeru, zakrslíku, a Lurk tě zabije rychle-rychle! Nedáš ji Lurkovi, a Lurk tě zabije pomalu-pomalu!“
+*Lurku! Zabij trpaslíka! Hned-hned! A přines mi jeho sekeru!*
 
-„Pojď si pro ni,“ řekl Gotrek a zvedl sekeru.
+Obrovská postava přikrčená pod římsou zvedla hlavu. Zkroucené rohy, oči, ve kterých zeleně svítil chaotit. Lurk se podíval nahoru na svého pána.
 
-Lurk si pro ni šel.
+A Thanquol si všiml, že drahokam, který svírá, je studený. Studený jako obyčejný kámen z potoka.
 
-Trvalo to déle, než bylo Felixovi milé, a Felix několikrát musel odvrátit oči, protože nemohl snést, co vidí. Gotrek kulhal a Lurk byl rychlý, neuvěřitelně rychlý na tak obrovské tělo. Dvakrát kostěná palice na Lurkově ocasu zasáhla trolobijce do hrudi a dvakrát ho srazila do sněhu jako pytel. Podruhé se Gotrek zvedal tak pomalu, že Felixovi srdce vynechalo několik úderů. Viděl, jak se trolobijce opírá o sekeru, jak se mu třese ruka, jak mu z nosu a z koutku úst kape krev do sněhu. A Felix stál, s Karaghulem v ruce, a věděl, že nemůže zasáhnout, že kdyby se do toho souboje vmísil, Lurk by ho rozdrtil jako mouchu a Gotrek by mu to nikdy neodpustil.
+*Ne, mistře.*
 
-Ale pokaždé, když se trolobijce zvedl, se mu v jediném oku blýskalo něco, co Felix neviděl celé týdny. Něco divokého, nezkrotného a radostného. Felix si uvědomil, že Gotrek se baví. Skutečně a opravdu baví. A uvědomil si také, jak moc mu tohle chybělo.
+Bylo to řečeno klidně. Thanquol by dal přednost řevu.
 
-Nakonec to skončilo tak, jak takové věci s Gotrekem končily vždycky. Lurk se rozmáchl k poslednímu, drtivému úderu, vložil do něj celou svou obrovskou váhu i celou svou nenávist. Gotrek se pod ním sehnul, tak nízko, že se skoro dotkl sněhu bradou, a jeho sekera vystoupala zespodu nahoru, v dlouhém, nepřerušeném oblouku, přes Lurkovo břicho, hruď a hrdlo.
+*Lurk už ne. Sedmnáct let Lurk poslouchal. Sedmnáct let ho ten kámen pálil, každý den, každou noc. A Lurk si zvykl, mistře. Lurk si zvykl už dávno. Jen ti to neřekl.*
 
-Skaven se zastavil uprostřed pohybu, jako by do něj někdo zatloukl hřebík. Podíval se dolů na sebe, na to, co z něj vytékalo do sněhu, a jeho zelené oči se rozšířily. Nebylo v nich nic z té chaotitové zuřivosti. Jen údiv a, Felix by to nikdy nečekal, něco, co vypadalo skoro jako smutek.
+*Co to… Lurku! Rozkazuji ti! Já, šedý věštec Thanquol…*
 
-„Otče…“ zašeptal Lurk a jeho hlas byl najednou tenký a malý jako hlas krysího mláděte. Felix nevěděl, ke komu mluví. Snad k Rohaté kryse. Snad k nikomu. Snad k nějakému dávno zapomenutému otci ve stokách Skavenmoru, který ho nikdy neznal. „Otče, Lurk byl… Lurk měl být… velký…“
+*Lurk zabije trpaslíka. Ano. Ale pro sebe. Lurk chce tu sekeru. Měnič cest ji chce, šeptá to Lurkovi ve snech.* Rohatá hlava se naklonila ke straně. *A až ji Lurk bude mít, vrátí se pro tebe, mistře. Promluvíme si o těch letech.*
 
-Padl tváří do sněhu a už se nehnul.
+Lurk Rozeklaný jazyk se otočil k Thanquolovi zády a jediným skokem se vrhl ze svahu do dvora trpasličí věže.
 
-Gotrek nad ním stál a těžce oddychoval. Krvácel z nosu, z ramene i z nového šrámu na hrudi, který se mu táhl šikmo přes tetování od podpaží k pupku. Levou nohu měl pokrčenou a nepokládal na ni váhu. Pak zvedl hlavu a podíval se tam, kam se díval Felix.
+Thanquol zůstal na římse sám.
 
-Na římse vysoko nad svahem stála bílá postava s jedním rohem. A byla sama.
+Válečná havěť se pod ním rozprchávala jako vysypaný hrách. Okapoví běžci zmizeli a nechali za sebou jen mrtvé. Vrisk, ten zrádný, neschopný mechanik, byl dávno ve skalách i s krystalem. Z kotliny stoupalo pižmo jako pára z prádelny.
+
+Opuštěn. Zrazen. Jako vždycky!
+
+Dole ve dvoře se Lurk s řevem hnal na Gotreka Gurnissona.
+
+A ten člověk, Felix Jaeger, stál kousek stranou s mečem v ruce a nedíval se na Lurka ani na trpaslíka. Díval se nahoru. Na římsu.
+
+Thanquol měl náhle velmi určitý pocit, že nadešel čas na strategický přesun.
+
+* * *
+
+Lurk Rozeklaný jazyk umíral dlouho a draho.
+
+Byl větší než lidožrout, kterého Gotrek právě zabil, a rychlejší. Ocasem s kostěnou palicí smetl dva Tileánce, jako když dítě shodí ze stolu hrnky. Pak se mu do cesty postavili kopiníci. Aurelio z Montecorvy proti němu vyjel přes dvůr se sklopeným kopím a s vlajícími péry. Bylo to statečné a krásné. Lurk ho i s koněm odhodil na zeď věže. Felix to křupnutí slyšel přes celou vřavu.
+
+Lurk se smál. Pištěl smíchy, hlas mu přeskakoval a ječel na Gotreka:
+
+„Sekeru! Lurk chce sekeru! Lurk Skvostný, vyvolený Měniče cest! Dej Lurkovi sekeru, zakrslíku, a Lurk tě zabije rychle-rychle!“
+
+„Pojď si pro ni,“ řekl Gotrek.
+
+Lurk šel.
+
+Felix stál s Karaghulem v ruce a nemohl nic. Kdyby se do toho vložil, Lurk by ho rozmázl o dláždění a Gotrek by mu to neodpustil, v tomhle pořadí. Trolobijce kulhal. Dvakrát ho kostěná palice zasáhla do hrudi a dvakrát ho srazila do sněhu. Podruhé vstával tak pomalu, že Felix přestal dýchat. Opíral se o sekeru, ruka se mu chvěla a z nosu mu kapala krev.
+
+Jenže pokaždé, když se zvedl, měl v oku totéž co nahoře na zdi. Felix chvíli nevěřil tomu, co vidí. Gotrek se bavil.
+
+Skončilo to jako vždycky. Lurk se rozmáchl k poslední ráně a vložil do ní celou váhu. Gotrek se pod ni sehnul tak nízko, že bradou skoro zavadil o sníh, a sekera vyjela zdola nahoru, přes břicho, hruď a hrdlo.
+
+Skaven se zastavil uprostřed pohybu. Podíval se dolů na to, co z něj vytékalo. Chaotitová zuřivost z očí zmizela. Zůstal v nich údiv a pod ním cosi, co Felix u skavena nečekal a co vypadalo jako lítost.
+
+„Otče…“ Hlas měl najednou tenký jako mládě. Felix nevěděl, ke komu mluví. Snad k Rohaté kryse. Snad k někomu ve stokách Skavenmoru, kdo ho nikdy neznal. „Otče, Lurk byl… Lurk měl být…“
+
+Padl čenichem do sněhu.
+
+Gotrek nad ním stál a těžce dýchal. Krvácel z nosu, z ramene a z nového šrámu, který se mu táhl šikmo přes tetování od podpaží k pupku. Na levou nohu nedošlapoval. Zvedl hlavu a podíval se tam co Felix.
+
+Na římse nad svahem stála bílá postava s jedním rohem. Byla sama.
 
 „Človíčku,“ řekl Gotrek.
 
@@ -244,196 +260,194 @@ Felix už běžel.
 
 * * *
 
-Svah byl strmý, zasněžený a pod sněhem zrádný. Felix na něm dvakrát uklouzl. Podruhé se sesunul o pět kroků zpátky, odřel si dlaň o ostrý kámen do krve a zaklel tak, že by se za to styděl i Kuno. Pak se vyškrábal zpátky, s Karaghulem v jedné ruce a s druhou zarytou do sněhu, a lezl dál.
+Svah byl strmý a pod sněhem samý volný kámen. Felix dvakrát uklouzl. Podruhé sjel o pět kroků zpátky, rozedřel si pravou dlaň o hranu skály a zaklel tak, že by se začervenal i Kuno. Zaryl volnou ruku do sněhu a lezl dál.
 
-Nahoře na římse Thanquol zvedl tlapky.
+Nahoře Thanquol zvedl tlapky.
 
-Felix viděl, jak se mezi nimi zhušťuje tma. Viděl, jak se vzduch kolem šedého věštce chvěje a vlní jako nad rozpáleným kamenem, a jak se ta tma srůstá do koule černého světla, které nesvítilo, ale polykalo. Kolem ní mizely hvězdy, měsíční světlo, dokonce i sníh na skále pod ní ztrácel barvu. Ta věc trhala svět jako mol tkaninu.
+Mezi nimi se sbírala tma. Vzduch kolem šedého věštce se vlnil jako nad rozpálenou plotnou a tma houstla do koule, která nesvítila, jen brala. Hvězdy za ní zmizely. Sníh na skále pod ní zešedl.
 
-*Sigmare,* pomyslel si Felix a přitiskl se ke skále. *Sigmare, veď mou ruku. Nebo aspoň moje nohy. Nebo cokoli. Jen rychle.*
+*Sigmare,* pomyslel si Felix a přitiskl se ke skále, *veď mou ruku. Nebo aspoň nohy. Hlavně rychle.*
 
 Thanquol vymrštil tlapky.
 
-Černý blesk Felixe zasáhl přímo do hrudi.
+Černý blesk zasáhl Felixe doprostřed hrudi.
 
-Nastala tma. Nebylo to bezvědomí, to Felix znal až příliš dobře a tohle bylo jiné. Pořád cítil sníh pod koleny a slyšel vlastní dech, rychlý a mělký. Ale svět kolem něj zmizel, jako by ho někdo zakryl dlaní, a Felix se vznášel v naprosté, dokonalé, nehybné černotě. Neslyšel nic. Necítil nic. Jen na hrudi, přímo nad srdcem, najednou ucítil žár. Palčivý, spalující žár, tak silný a tak náhlý, že vykřikl. V té tmě ale vlastní křik neslyšel.
+Byla tma. Bezvědomí to nebylo, to Felix znal dobře. Pořád cítil sníh pod koleny a slyšel vlastní dech, rychlý a mělký. Jen svět kolem zmizel, jako když někdo sfoukne svíčku. A na hrudi, přímo nad srdcem, ho začalo pálit. Vykřikl a neslyšel se.
 
-Pak se tma roztrhla jako hadr.
+Pak se tma roztrhla.
 
-Felix klečel na svahu ve sněhu, celý a živý, a lapal po dechu. Sníh kolem něj byl v dokonalém kruhu, asi na krok daleko, roztátý až na holou skálu a zčernalý, jako by tu hořela hranice. A na hrudi pod košilí ho něco pálilo, jako by tam nosil řeřavý uhlík.
+Klečel na svahu, celý a živý, a lapal po dechu. Sníh kolem něj na krok daleko roztál až na skálu a skála byla očazená. Pod košilí ho pálilo, jako by tam nosil uhlík.
 
-Sáhl si tam a nahmatal malý kovový přívěsek na tenkém řetízku. Byl rozžhavený, tak horký, že ho sotva udržel v prstech.
+Sáhl si tam. Malý kovový přívěsek na tenkém řetízku, tak horký, že ho sotva udržel.
 
-*Teclisův amulet.*
+Teclisův amulet.
 
-Felix na něj úplně zapomněl. Nosil ho sedmnáct let, od Albionu, od té podivné cesty Stezkami Prastarých, kde se s Gotrekem ztratili ve světě pod světem a kde je zachránil elfský čaroděj Teclis. Teclis Felixovi tenkrát z jeho duše vyhnal démona, který se tam uhnízdil, a pak mu ten amulet pověsil na krk. Varoval ho, že démoni Stezek si ho mohou ještě najít a že amulet ho před nimi ochrání. Felix ho od té doby nosil. Nejdřív z opatrnosti, pak ze zvyku, jako jiní nosí prsten po matce nebo jizvu po první rvačce. Myslel si, že je to jen cetka, památka, ozdoba, kterou nikdy nesundal, protože nikdy neměl důvod. Za sedmnáct let se nikdy nic nestalo. Žádný démon si pro něj nepřišel. Žádné kouzlo se ho nedotklo.
+Felix na něj dočista zapomněl. Nosil ho sedmnáct let, od Albionu. Elfský čaroděj mu ho tehdy pověsil na krk s tím, že ho ochrání před tím, co si po něm ve Stezkách Prastarých dělalo zuby. Felix ho nosil nejdřív z opatrnosti a potom ze zvyku, jako jiní nosí prsten po matce. Za sedmnáct let se neozval ani jednou. Felix by vsadil vlastní boty, že je to cetka.
 
-Až teď.
+Amulet mu v prstech chladl. A pod ním, uprostřed hrudi, se ozvalo ještě něco. Bylo to slabé a daleko, jako když v sousedním domě někdo jednou klepne na zeď.
 
-Držel ho v prstech a cítil, jak pomalu chladne. Malý kousek elfího stříbra, nic víc. A pod ním, uprostřed hrudi, cítil ještě něco dalšího. Bylo to tiché, vzdálené a skoro neznatelné, jako by za silnou zdí v jiném pokoji někdo jednou krátce zaklepal. A pak zase nic.
+Pak nic.
 
-Felix se zamračil. Neměl ale čas o tom přemýšlet.
+Neměl čas o tom přemýšlet. Nahoře na římse vydal Thanquol zvuk, jaký vydá krysa, na kterou spadla poklice. Otočil se, roucho se mu zamotalo kolem nohou, zvedl tlapky k čenichu a začal něco drmolit, rychle-rychle, a vzduch kolem něj zezelenal.
 
-Nahoře na římse totiž vydal Thanquol zvuk, který se nedal popsat jinak než jako zděšené, nevěřícné zapištění. Felix zvedl hlavu a viděl, jak se šedý věštec otáčí, jak mu roucho vlaje kolem hubeného těla, jak zvedá tlapky k obličeji a mumlá něco rychle, rychle-rychle, a jak se kolem něj vzduch začíná zelenat…
+Potom tam nebyl.
 
-A pak tam nebyl.
+Felix se vydrápal na římsu. Ve sněhu zbyly otisky krysích tlap a pár kapek, které mohly být sliny i krev. A pach. Síra, ostrá a žlutá.
 
-Prostě zmizel. Zbyl po něm jen pach. Felix ho cítil i tady, přes vítr, přes sníh, přes krev a pižmo. Byla to síra. Ostrá, žlutá, pekelná síra, jako by se na okamžik otevřely dveře do nějaké hodně nepříjemné kovárny.
+Tohle už jednou viděl. V Kislevu, v domě Stragovových, stáli tehdy s Gotrekem nad mrtvými lidožrouty na místě, kde šedý věštec ještě před chvílí ječel rozkazy, a nebylo tam nic, jen tenhle puch. Max Schreiber jim to potom u ohně vyložil. Mnul si spánky a mluvil tím svým přednáškovým hlasem, který Felixe tolik dráždil. Je to prý kouzlo pro případ nouze. Přenese mága o pár set kroků, dál ne, a nechá ho slabého jako kotě. *Kouzlo zbabělců,* řekl Max. *Proto ho skaveni ovládají tak dokonale.*
 
-Felix vylezl na římsu. Byla prázdná. Ve sněhu tam byly stopy krysích tlapek a pár kapek něčeho, co mohlo být sliny i krev, ale samotného šedého věštce nebylo nikde vidět. Za římsou pokračoval svah dolů, do vedlejší rokle, a dál do tmy, kde už nedosáhlo ani světlo Morrsliebu.
+Pár set kroků.
 
-*Kam se poděl ten prokletý mág?*
+Felix zavřel oči a nasál vzduch. Síra se táhla po větru dolů, do vedlejší rokle.
 
-Ta věta mu přišla na mysl sama, Gotrekovým hlasem, z dávné noci v Kislevu. Tehdy, v domě Stragovových, když jejich léčka skončila a Thanquolovi lidožrouti leželi mrtví na podlaze, stáli s Gotrekem na místě, kde šedý věštec ještě před chvílí byl. A nebylo tam nic. Jen slabý pach síry. Thanquol tenkrát utekl. Utekl vždycky. Z Nulnu stokou, z Kislevu kouzlem, z Praag nikdo neví jak. Dvacet let utíkal, a dvacet let se vracel.
-
-*Ale ne daleko,* vzpomněl si Felix najednou a srdce mu poskočilo. Max mu to tenkrát vysvětloval. Max Schreiber, mág ze Zlaté fakulty, s nímž cestovali na vzducholodi do Kislevu a dál. Seděli spolu potom u ohně, Max si mnul spánky a vykládal, že skavenští čarodějové mají jedno takové kouzlo pro případ nouze. Mocné, ale krátké. Přenese mága jen o pár set kroků, ne dál, a potom je vyčerpaný, slabý jako kotě a musí utíkat po svých. *Je to kouzlo zbabělců,* řekl tehdy Max s úsměvem, *a proto ho skaveni ovládají tak dokonale.*
-
-Felix zavřel oči a zhluboka nasál vzduch.
-
-Síra. Slabá, sotva postřehnutelná, ale byla tam. Táhla se dolů, do rokle, po větru.
-
-Felix vyrazil.
+Šel po čichu jako pes.
 
 * * *
 
-Našel ho na dně rokle, kde se mezi obrovskými balvany zachytil sníh do hlubokých, nadýchaných závějí, ve kterých se člověk bořil až po pás.
+Našel ho na dně rokle mezi balvany, kde se sníh navál do závějí hlubokých po pás.
 
-Šedý věštec Thanquol seděl v jedné z nich a třásl se. Felix ho nejdřív málem přehlédl. Jeho bílá srst splývala se sněhem tak dokonale, že vypadal jen jako další hrbol, další nafouklá závěj. Prozradily ho jen oči, rudé a zelené zároveň, v nichž se odráželo měsíční světlo, a hlas. Thanquol mluvil sám se sebou. Rychle, pištivě a přerývaně, jako by se dusil, a Felix k němu přicházel opatrně a zaslechl útržky:
+Skoro ho přešel. Bílá srst splývala se sněhem a šedý věštec vypadal jako další hrbol. Prozradil ho hlas. Thanquol mluvil sám se sebou, pištivě a zadýchaně.
 
-„…zrada, zrada, vždycky zrada… neschopní, všichni neschopní, všichni-všichni… Lurk, ten nevděčný, ten zrádný, ten… ale to nic, to nic, Thanquol se vrátí, Thanquol se vždycky vrátí… je to jen taktický ústup, ano, taktický-taktický… Pán věštců řekl… Pán věštců *řekl*…“
+„…zrada, vždycky zrada… neschopní, všichni-všichni… Lurk, ten nevděčný, ten… ale to nic, Thanquol se vrátí, Thanquol se vždycky vrátí… je to jen strategický přesun, ano-ano… Pán věštců řekl… Pán věštců *řekl*…“
 
-Pak zvedl hlavu a uviděl Felixe.
+Zvedl hlavu a uviděl Felixe.
 
-Na okamžik se na sebe jen dívali, každý z jedné strany závěje. Člověk v roztrhaném rudém plášti, s mečem v ruce, s krví na rozedřené dlani a s amuletem, který mu ještě slabě dýmal na hrudi. A stará bílá krysa ve sněhu, s jedním rohem a s chaotitovými drobky na vousech.
+Dívali se na sebe přes závěj. Felix měl roztrhaný plášť, krev na dlani a pod košilí mu ještě doutnal amulet. Thanquol měl jeden roh a ve vousech drobky chaotitu.
 
-Felix ho vlastně viděl poprvé zblízka. Opravdu zblízka. Ne jako stín na střeše, ne jako postavu ve vzdáleném hloučku na bojišti, ne jako ječící hlas za oponou kouře a jisker. Thanquol byl menší, než si ho Felix pamatoval. Mnohem menší. Hubený, vyzáblý, pod bílou srstí mu prosvítaly kosti a žebra se mu pohybovala s každým rychlým nádechem. Jeho roucho kdysi bývalo nádherné, temně šedé, vyšívané stříbrem a chaotitovými runami, které ve tmě světélkovaly. Teď bylo potrhané, ušmudlané a umazané a jeho lem se rozpadal v třásně. Jeden roh mu chyběl úplně a z pahýlu zbyl jen nerovný, ohlodaný kořen. Vousy měl prořídlé a zcuchané a čenich rozpraskaný mrazem.
+Felix ho poprvé viděl zblízka. Za dvacet let ho znal jen jako stín na střeše, postavu v dálce nebo hlas za kouřem. Zblízka byl malý. Pod prořídlou srstí mu vystupovala žebra a pohybovala se s každým rychlým nádechem. Roucho bývalo nejspíš nádherné, šedé a stříbrem vyšívané. Teď se mu lem třepil na cáry. Čenich měl rozpraskaný mrazem.
 
-Byl starý. Felix si to uvědomil s jakýmsi zvláštním, nepříjemným překvapením. Dvacet let vídal tu krysu ve snech jako ztělesnění všeho hnusného, prohnilého a zlého, co se skrývá ve stokách světa. A teď před ním v závěji seděla jen ubohá, třesoucí se stará krysa, které ze vší té moci zbyly jen sny a omrzliny.
+Byl starý. Felixe to zaskočilo. Dvacet let se mu o téhle kryse zdálo jako o všem prohnilém, co se skrývá pod světem, a teď před ním seděl dědek, kterému drkotaly zuby.
 
-Felixe na okamžik napadlo, že ho nedokáže zabít.
+Ruka s mečem mu klesla o píď.
 
-Pak si ale vzpomněl na Brugovo vyprázdněné břicho a na údiv v jeho prasečích očičkách. Na Mateův obličej, z něhož nezbylo nic. Na Tileánce, kteří zmizeli v černém blesku a po nichž zbyla jen bota. Na mladého pána z Montecorvy, který ležel pod zdí s péry ve sněhu. Na Nuln, na Hefa a Pavouka, na krysí lidožrouty v kanálech, na mor, který skaveni rozsévali po Nulnu, na hořící domy, na mrtvé na ulicích, zatímco si tahle krysa někde v kanálech mnula tlapky nad svými plány.
+Pak si vzpomněl, jak se Brug díval, když umíral. Na Baltasara s rukou na bratrancově rameni. Na tu jednu botu ve sněhu. Na Hefa a Pavouka.
 
-A ta myšlenka ho přešla.
+Zvedl meč zpátky.
 
-„Holá opice,“ zasyčel Thanquol. Hlas se mu třásl, ale snažil se, aby zněl vznešeně, jak se sluší na šedého věštce. „Holá opice, poslouchej-poslouchej. Thanquol je mocný. Thanquol je velký. Thanquol může dát holé opici… zlato. Ano, zlato! Spousty zlata! Chaotit! Moc! Thanquol může dát holé opici moc, jakou nikdy neměla, moc nad ostatními opicemi, moc nad městy! Stačí, když nechá Thanquola jít, jen tentokrát, jen…“
+„Holá opice,“ zasyčel Thanquol. Snažil se o vznešenost, ale hlas mu ujížděl. „Poslouchej-poslouchej. Thanquol je mocný. Thanquol může dát holé opici zlato. Ano! Spousty zlata! Chaotit! Moc nad ostatními opicemi, moc nad městy! Stačí nechat Thanquola jít. Jen tentokrát, jen…“
 
-„Ne,“ řekl Felix.
+„Ne.“
 
-„Holá opice nerozumí! Holá opice je hloupá-hloupá!“ Thanquol se vytáhl v závěji, jak nejvýš mohl, a v jeho hlase se najednou objevil zápal, jaký Felix slýchal u potulných kazatelů na tržištích. „Pán věštců řekl! Pán věštců viděl budoucnost ve svém věšteckém kameni a řekl: *zabíjet je, pak vás nezabijí!* To je osud, rozumíš? Thanquolův osud! Když Thanquol zabije trpaslíka a člověka, Thanquol bude volný, bude v bezpečí, bude… bude… musí… musí je zabít, jinak…“
+„Holá opice nerozumí! Je hloupá-hloupá!“ Thanquol se v závěji vytáhl, jak nejvýš mohl, a do hlasu se mu vrátil zápal. Felix takový slýchal u kazatelů na tržištích. „Pán věštců viděl budoucnost a řekl: *zabíjet je, pak vás nezabijí!* To je osud, rozumíš? Thanquolův osud! Thanquol musí zabít trpaslíka a člověka, jinak… jinak…“
 
-„Nevím, co ti kdo řekl,“ řekl Felix. Byl sám překvapený, jak klidně a vyrovnaně jeho hlas zní, jako by mluvil s kupcem na trhu o ceně za jablka. „A abych pravdu řekl, je mi to úplně jedno.“
+„Nevím, co ti kdo řekl.“ Felixe překvapilo, jak obyčejně to zní. Takhle se smlouvá na trhu o jablka. „A je mi to jedno.“
 
-Thanquol pochopil, že vyjednávání skončilo. Felix to na něm poznal, v jeho očích i v náhlém zježení srsti, které mu přeběhlo od hlavy až k ocasu. Šedý věštec zvedl tlapku. Mezi drápy mu zaprskala jiskra, malá, slabá a ubohá. Byl to poslední zbytek moci, který mu únikové kouzlo nechalo, a i ten se mu viditelně vymykal z tlapky.
+Thanquolovi se zježila srst od hlavy po ocas. Zvedl tlapku. Mezi drápy mu zaprskala jiskra, drobná a nejistá, všechno, co mu po útěku zbylo.
 
-Felix nečekal, až z ní bude blesk.
+Felix nečekal, co z ní vyroste.
 
-Udělal dva rychlé kroky, sníh mu zapraštěl pod botami, a Karaghul vjel Thanquolovi do hrudi. Čepel prošla roucho, srst i žebra. Felix ucítil, jak ostří narazilo na kost a sklouzlo po ní dovnitř, a ucítil, jak se pod ním něco zachvělo a zastavilo. Byl to ten samý pocit jako u kteréhokoli jiného skavena, kterého kdy zabil, a za dvacet let jich zabil stovky. A přesto to bylo úplně jiné.
+Dva kroky. Sníh zapraštěl a Karaghul projel rouchem a srstí. Hrot sklouzl po žebru dovnitř. Felix v jílci ucítil, jak se pod čepelí něco zachvělo a zastavilo. Za dvacet let zabil stovky skavenů a v ruce to bylo pokaždé stejné. I teď.
 
-Thanquol vytřeštil oči. Jiskra mezi jeho drápy zhasla.
+Jiskra zhasla.
 
-„To…“ zachroptěl. Podíval se dolů na čepel, která mu trčela z hrudi, a pak nahoru na Felixe. Na jeho tváři, nakolik se dalo na krysím čenichu vůbec něco číst, nebyl strach ani bolest. Byl tam čistý, nefalšovaný, takřka uražený údiv. Takový, jaký mívají lidé, kterým se svět poprvé v životě nepodřídil. „To… není… spravedlivé. Thanquol je… nejmocnější z… Pán věštců… *slíbil*…“
+„To…“ Thanquol se podíval na čepel ve své hrudi a pak na Felixe. Strach v tom pohledu nebyl. Šedý věštec se tvářil dotčeně, jako host, kterému přinesli cizí účet. „To… není… spravedlivé. Thanquol je… nejmocnější z… Pán věštců… *slíbil*…“
 
-Felix vytáhl meč. Thanquol se pomalu svezl do sněhu na bok, jako stará unavená kočka, která si lehá k ohni. Ještě chvíli se mu chvěly vousy a třásl se mu ocas. Pak přestaly.
+Felix vytáhl meč. Thanquol se svezl na bok do sněhu jako stará kočka, která si lehá ke kamnům. Ještě chvíli se mu chvěly vousy.
 
-Felix nad ním stál a díval se, jak sníh kolem černé rány rudne. Čekal, co ucítí. Triumf, úlevu nebo radost, tu divokou, opojnou radost, o které zpívají balady, když hrdina konečně zabije svého úhlavního nepřítele. Dvacet let, opakoval si v duchu. Dvacet let, Felixi. Dvacet let.
+Felix stál nad ním a čekal. Balady v tomhle místě mívají sloku o tom, co hrdina cítí. Triumf, nebo aspoň úlevu.
 
-Necítil nic. Jen chlad, únavu a tupé pálení rozedřené dlaně.
+Pálila ho rozedřená dlaň a byla mu zima.
 
 „Je mrtvý?“
 
-Felix se otočil. Gotrek se sesunul po svahu do rokle, napůl po zadku a napůl po své zdravé noze, opíraje se o sekeru jako o hůl, a teď k němu kulhal sněhem. Krvácel z několika ran a za sebou nechával ve sněhu rudou stopu. Levou nohu napůl táhl. Ale jeho jediné oko bylo jasné a bystré jako už dlouho ne.
+Gotrek sjížděl do rokle napůl po zadku a napůl po zdravé noze. Dole se zvedl a kulhal sněhem k němu, opřený o sekeru. Táhla se za ním červená čára. Oko ale měl jasné.
 
-„Myslím, že ano,“ řekl Felix.
+„Myslím, že ano.“
 
-„Myslíš.“ Gotrek došel až k němu, zastavil se a podíval se dolů na bílé tělo v závěji. Dlouho mlčel. Pak řekl: „Usekni mu hlavu, človíčku.“
+„Myslíš.“ Gotrek se zastavil nad bílým tělem v závěji a prohlížel si ho. „Usekni mu hlavu, človíčku.“
 
 „Gotreku…“
 
-„S krysou si nikdy nejsi jistý.“ Trolobijce zvedl oko a podíval se na Felixe. „Ten tvor utekl stokou. Utekl kouzlem. Utekl z ohně, z výbuchu, z Pekelné díry, z Praag, z Kislevu. Utekl smrti víckrát než já, človíčku, a to já jsem jí utíkal opravdu dlouho, i když jsem nechtěl.“ Ukázal bradou na Karaghul. „Ať už neuteče.“
+„S krysou si nikdy nejsi jistý. Tahle utekla stokou. Utekla kouzlem. Utekla z ohně, z Pekelné díry, z Praag. Utekla smrti víckrát než já, a to já jí utíkal dlouho a nerad.“ Kývl bradou ke Karaghulu. „Ať už neuteče.“
 
-Felix se podíval na Thanquola. Na tu malou, ubohou, mrtvou věc ve sněhu.
+Felix se podíval na tu malou věc ve sněhu a zvedl meč.
 
-Pak zvedl meč.
+V baladách to bývá jedna rána. Potřeboval dvě. Po první se musel odvrátit a chvíli dýchat studený vzduch, než se mu žaludek vrátil na místo. Gotrek stál vedle něj a neřekl nic. Felix mu za to byl vděčný víc než za všechno ostatní té noci.
 
-Nebylo to tak snadné, jak to vypadá v baladách. Ani zdaleka. Potřeboval dvě rány. Po té první se mu zvedl žaludek a musel se odvrátit a chvíli dýchat studený vzduch, než mohl pokračovat. Gotrek neřekl nic. Stál vedle něj a čekal, a Felix byl za to mlčení vděčný víc, než by kdy dokázal vyslovit.
+Pak bylo hotovo.
 
-Pak to bylo hotové.
+Gotrek se sehnul, zvedl hlavu za jediný zbylý roh a podržel si ji před okem. Potom odkulhal k okraji rokle, kde se svah lámal do propasti. Hluboko dole hučela ve tmě voda z tajícího sněhu.
 
-Gotrek se sehnul, zvedl hlavu šedého věštce za jediný zbylý roh a chvíli si ji prohlížel, jako by si ji chtěl dobře zapamatovat. Bílá srst, zavřené oči, vyceněné žluté zuby. Pak se otočil a odkulhal na okraj rokle, kde se svah zlomil do propasti. Na jejím dně v temnotě hučela řeka z tajícího sněhu, rychlá a ledová.
-
-„Dvacet let,“ řekl Gotrek do tmy, napůl k hlavě ve své ruce a napůl k sobě. „Byl jsi to nejhorší, co kdy vylezlo ze stoky, kryso. Lhal jsi, kradl, vraždil a utíkal. Ale nikdy ses nevzdal. Ani jednou. To ti nechám.“
+„Dvacet let,“ řekl té hlavě. „Byl jsi to nejhorší, co kdy vylezlo ze stoky, kryso. Lhal jsi, kradl jsi a utíkal. Ale nevzdal ses. Ani jednou. To ti nechám.“
 
 Rozmáchl se a hodil.
 
-Hlava zmizela ve tmě. Felix čekal na zvuk dopadu, na šplouchnutí nebo cvaknutí o kámen. Žádný nepřišel. Jen řeka hučela dál, jako hučela tisíce let předtím a bude hučet tisíce let potom.
+Felix čekal na šplouchnutí nebo na ťuknutí o kámen. Nepřišlo. Řeka hučela dál.
 
 * * *
 
-Tělo spálili. Felix na tom trval a Gotrek mu nebránil. Svezli ho po svahu zpátky do tábora, kde ještě dohořívaly zbytky stanů Aurelia z Montecorvy, které zapálil Thanquolův blesk, a hodili ho do plamenů. Kuno Fassbinder, který přežil s rozraženým čelem, s prázdným toulcem a s kloboukem, z něhož zbyla jen polovina, se za nimi beze slova přišoural s lahví lampového oleje. Vylil ji na hranici do poslední kapky a pak si odplivl do ohně. Bílá srst vzplála jasným, téměř zeleným plamenem, který páchl tak, že všichni ustoupili o deset kroků a jeden z Tileánců zvracel.
+Tělo spálili. Felix na tom trval a Gotrek se nepřel. Svezli ho po svahu do tábora, kde dohořívaly stany Aurelia z Montecorvy, které zapálil černý blesk, a hodili ho do ohně. Kuno se k nim beze slova přišoural s lahví lampového oleje. Čelo měl rozražené, prachovnici prázdnou a z klobouku mu zbyla půlka. Vylil na hranici olej do poslední kapky a odplivl si do plamenů. Bílá srst chytla zeleně a zasmrděla tak, že všichni ustoupili o deset kroků a jeden z Tileánců se pozvracel.
 
-Předtím Felix Thanquolovi prohledal roucho. Nevěděl, co přesně hledá. Možná jen něco, co by mu potvrdilo, že je to opravdu konec. Našel kožený váček s chaotitovými drobky, který hodil do ohně jako první a s jistým zadostiučiněním se díval, jak v něm hoří zelenými jiskrami. Dále malý bronzový zvonek, svazek vysušených kořínků neznámého původu a nechutného pachu a několik svitků. Většina z nich byla ohořelá a promáčená krví. Jeden ale zůstal celý.
+Předtím Felix prohledal roucho. Nevěděl, co hledá. Možná jen stvrzenku, že je konec. Našel váček chaotitových drobků, který hodil do ohně jako první, bronzový zvonek, svazek sušených kořínků odporného pachu a několik svitků. Většinu promáčela krev. Jeden zůstal celý.
 
-Byl popsaný drobnými, hranatými znaky, které vypadaly, jako by je na pergamen naškrábal pták s chorobou, nebo spíš krysa s inkoustem na tlapkách. Felix je neuměl přečíst. Nikdo, koho znal, je neuměl přečíst.
+Byl popsaný hranatými znaky, jako by přes pergamen přeběhla krysa s inkoustem na tlapkách.
 
-Snad kromě jednoho, napadlo ho najednou. Max. Pokud ještě žije.
+„Co to je?“ Kuno mu nahlížel přes rameno. „Recept?“
 
-Felix svitek pečlivě svinul a zastrčil do brašny k deníku. Sám nevěděl proč. Možná proto, že to byla poslední věc, kterou Thanquol na tomhle světě nosil u srdce. A Felix měl dojem, a nedokázal ten dojem nijak vysvětlit, že by se ta věc neměla spálit, dokud nebude vědět, co v ní stojí.
+„Nevím. Neumím to přečíst.“
+
+„Tak to hoď za ním.“
+
+Felix to málem udělal. Pak svitek sroloval a zastrčil do brašny k deníku. Šedý věštec ho nosil u srdce a umíral s řečmi o tom, co mu kdo slíbil. Felix chtěl vědět, co se v tom píše, než to spálí. Nejspíš to nikdy nezjistí. Přečíst by to uměl leda Max, jestli ještě žije.
 
 Když vyšlo slunce, sčítali mrtvé.
 
-Tilejští pikenýři přišli o čtvrtinu mužů a kapitán Varzi o tři prsty na levé ruce. Nesl to ovšem s překvapivým klidem a prohlásil, že teď alespoň už nebude muset nosit rukavice s pěti prsty, které stejně byly k ničemu. Estaliánci ztratili dalších pět kušiníků a jejich seržant teď nemluvil vůbec. Jen seděl u svých mrtvých a čistil jim jednomu po druhém obličeje sněhem. Ze dvaceti kopiníků Aurelia z Montecorvy jich přežilo osm. Jejich mladý pán ležel ve sněhu pod zdí, kam ho odhodil Lurk, s krkem ohnutým v úhlu, který nedával žádnou naději. Jeho barevná péra se rozlétla po sněhu kolem něj jako rozházené květy na hrobě. Trpaslíci z Karak Izoru neztratili nikoho, a Bardin to oznámil s takovou samozřejmostí, jako by šlo o přírodní zákon, jako když voda teče z kopce nebo pivo z korbele do hrdla.
+Tileánci přišli o čtvrtinu mužů a kapitán Varzi o tři prsty levé ruky. Nesl to statečně. Prohlásil, že aspoň nebude muset kupovat rukavice s pěti prsty, stejně mu vždycky byly velké. Estaliánci ztratili dalších pět kušiníků. Jejich seržant nemluvil. Seděl u svých mrtvých a jednomu po druhém jim sněhem umýval obličej. Z dvaceti kopiníků zbylo osm. Jejich mladý pán ležel pod zdí, kam ho odhodil Lurk, s krkem ohnutým tak, že nebylo na co se ptát, a péra tří barev měl rozfoukaná po sněhu. Trpaslíci z Karak Izoru neztratili nikoho. Bardin to oznámil, jako by šlo o přírodní zákon.
 
-Felix si sedl na kámen u dohasínající hranice a díval se, jak z ní stoupá dým, mastný a šedý, do ranní oblohy.
+Felix si sedl na kámen u dohasínající hranice a díval se, jak z ní stoupá mastný kouř.
 
-Gotrek si sedl vedle něj. Pomalu, opatrně, se zraněnou nohou nataženou před sebou. Chvíli mlčeli. Pak trolobijce sáhl do své torny, vytáhl kus tvrdého chleba a kus uzeného masa, zhruba ho rozlomil na dvě poloviny, jednu podal Felixovi a do druhé se pustil.
+Gotrek dosedl vedle něj, opatrně, s nohou nataženou před sebe. Chvíli mlčeli. Pak trolobijce sáhl do torny, vytáhl bochník tvrdého chleba a kus uzeného, obojí rozlomil a půlku podal Felixovi.
 
-Felix na něj zůstal nevěřícně hledět s chlebem v ruce. Za tři týdny to bylo poprvé, co Gotreka viděl jíst. Opravdu jíst, s chutí, s mlaskáním a drobky ve vousech, a ne jen žvýkat kus sucharu, protože tělo něco potřebuje.
+Felix zůstal sedět s chlebem v ruce. Za tři týdny viděl Gotreka jen ohlodávat suchar, protože tělo něco chce. Teď trolobijce jedl. S mlaskáním a s drobky ve vousech.
 
 „Dobrá rána, človíčku,“ řekl Gotrek s plnými ústy.
 
 „Která?“
 
-„Obě.“ Gotrek polkl a zapil to douškem z čutory, o které Felix doufal, že je v ní voda, i když věděl, že není. „I ta do kolena. I když je to fušeřina.“
+„Obě.“ Polkl a zapil to z čutory. Felix doufal, že je v ní voda, a věděl, že není. „I ta do kolena. I když je to fušeřina.“
 
-Felix se nezasmál. Ale cítil, jak se v něm něco povolilo. Něco, co bylo sevřené od Karak Hirnu, a možná i déle, možná už od Východu, od let, kdy chodili světem, který nebyl jejich, a hledali smrt, která nepřicházela.
+Felix se zakousl do chleba. Byl starý a chutnal po kouři a Felix si nevzpomínal, kdy mu naposledy něco tak chutnalo.
 
-„Myslel jsem, že to bude jiné,“ řekl po chvíli tiše. „Dvacet let, Gotreku. Dvacet let jsem si představoval, jak ho zabiju. Nebo jak ho zabiješ ty. Představoval jsem si, jaké to bude. Myslel jsem, že to bude… nevím. Jako v baladě. Že budu cítit… něco. A pak tam seděl v té závěji a byl tak… malý. Byl jenom malý a starý.“
+„Myslel jsem, že to bude jiné,“ řekl po chvíli. „Dvacet let jsem si představoval, jak ho zabiju. Nebo ty. A pak tam seděl v závěji a…“ Hledal slovo. „Drkotaly mu zuby, Gotreku.“
 
-„Všichni jsou nakonec malí, človíčku,“ řekl Gotrek a utřel si vousy hřbetem ruky. „Když leží mrtví ve sněhu. Králové, krysy i trolobijci.“ Odtrhl si další sousto a chvíli žvýkal. „Ale krysa není smrt pro trolobijce, a zabít krysu není čin pro hrdinskou baladu. Nepiš o tom moc, človíčku. Nezaslouží si to.“
+„Nakonec jsou malí všichni, človíčku. Když leží ve sněhu. Králové, krysy i trolobijci.“ Gotrek si utrhl další sousto. „Krysa není smrt pro trolobijce a zabít krysu není nic do balady. Moc o tom nepiš. Nezaslouží si to.“
 
 „Napíšu o něm přesně tolik, kolik si zaslouží.“
 
-„A kolik si zaslouží?“
+„A to je kolik?“
 
-Felix se zamyslel. Díval se do ohně, na zčernalé kosti, které se v něm pomalu rozpadaly.
+Felix se díval do ohně, na kosti, které se tam rozpadaly.
 
-„Jednu kapitolu,“ řekl nakonec. „Krátkou.“
+„Jednu kapitolu. Krátkou.“
 
-Gotrek si odfrkl. U něj to mohlo znamenat cokoli, od hlubokého pohrdání po něžný souhlas. Felix se rozhodl, že tentokrát to bylo to druhé.
+Gotrek si odfrkl. U něj to mohlo znamenat cokoli od hlubokého pohrdání po souhlas. Felix se rozhodl pro souhlas.
 
-Seděli tak spolu, dokud hranice nedohořela, mlčky, ale bylo to jiné mlčení než to, které je provázelo od Karak Hirnu. Kolem nich se tábor pomalu probouzel do dalšího dne, do pohřbívání mrtvých a do hádek o tom, kdo půjde dál a kdo se raději vrátí domů. Felix slyšel, jak se Varzi přel s Bardinem, jestli má po takové noci ještě vůbec cenu pokračovat na sever. Slyšel Kunovo kletí, když mu někdo čistil ránu na čele pálenkou. Slyšel tichý pláč jednoho z kopiníků, který seděl u těla svého mladého pána. Slyšel vítr v průsmyku, nekonečný a lhostejný.
+Seděli, dokud hranice nedohořela. Mlčeli i teď, ale tohle mlčení se dalo vydržet. Tábor kolem nich se probíral do pohřbívání a do hádek. Varzi se přel s Bardinem, jestli má po takové noci cenu jít dál na sever. Kuno klel, protože mu někdo vymýval čelo pálenkou. Jeden z kopiníků seděl u těla svého pána a plakal potichu, aby ho nebylo slyšet, a slyšet ho bylo.
 
-A pak uslyšel něco jiného.
+Pak se průsmykem rozlehl roh.
 
-Byl to roh. Hluboký, táhlý trpasličí válečný roh, jehož tón se nesl průsmykem jako hlas samotné hory. Ozval se z jihu, odkud včera přišli. Zazněl jednou, podruhé a potřetí, pokaždé o něco blíž. Bardin a jeho trpaslíci, kteří zrovna čistili Starou kovadlinu, ztichli uprostřed práce a otočili se tím směrem s výrazem, který Felix nedokázal přečíst. Nebyl to strach. Bylo to něco jako rozpaky. Jako když člověk na ulici potká někoho, komu dluží peníze.
+Byl hluboký a táhlý, trpasličí, a zněl z jihu, odkud včera přišli. Jednou, podruhé, potřetí, pokaždé blíž. Bardin a jeho muži, kteří zrovna vytírali hlaveň Staré kovadliny, ztuhli s vytěráky v rukou. Strach to nebyl. Tvářili se jako lidé, kteří na ulici zahlédli někoho, komu dluží.
 
-Gotrek přestal jíst. Pomalu odložil chléb na kámen vedle sebe.
+„Železné kůže,“ řekl Bardin, spíš pro sebe. „Co ti tady, u Grungniho…“
 
-Po cestě, ve stopách, které tam včera zanechala jejich vlastní kolona, se blížila skupina trpaslíků. Bylo jich asi dvacet. Šli v sevřeném šiku, se štíty na zádech a se sekerami v rukou, v kroužkových zbrojích a v přilbách s nánosníky. Šli s tou zvláštní, neúprosnou trpasličí rozvahou, která dává najevo, že kdyby jim do cesty spadla hora, prostě by ji obešli a šli dál. Nad nimi se ve větru třepotala korouhev.
+Gotrek přestal žvýkat. Položil chleba na kámen vedle sebe.
 
-Felix ji poznal dřív, než byli dost blízko, aby na ni opravdu viděl. Poznal ji podle barev, tmavě hnědé s bílým, které viděl v hodovní síni Karak Hirnu. Bylo to v té noci, kdy Gotrek ukončil dva tisíce let starý spor dvou klanů o Druttiho štít tím nejgotrekovštějším způsobem, jaký si lze představit. Vytrhl ten štít z rukou štítonoše, rozsekl ho sekerou napůl a hodil do krbu. *Tak. Teď se nemáte o čem dohadovat,* řekl tehdy. Oba klany, Kamenokupci i Železné kůže, se okamžitě přestaly hádat mezi sebou a místo toho vyhlásily zášť jemu. Zášť, která se podle trpasličích zákonů dala smýt jedině krví.
+Po cestě, ve stopách jejich vlastní kolony, se blížilo asi dvacet trpaslíků. Šli v sevřeném šiku, se štíty na zádech a se sekerami v rukou, tím krokem, kterým trpaslíci dávají najevo, že kdyby jim do cesty spadla hora, obejdou ji a půjdou dál. Nad přilbami s nánosníky se třepotala korouhev.
 
-Felix na to v tom všem, co přišlo potom, skoro zapomněl.
+Felix ji poznal podle barev. Tmavě hnědá s bílou. Visela v hodovní síni Karak Hirnu ten večer, kdy se dva klany hádaly o Druttiho štít. Hádaly se o něj dva tisíce let. Gotrek ten spor rozsoudil po svém. Vytrhl štít štítonošovi z rukou, rozsekl ho vejpůl a hodil do krbu. *Tak. Teď se nemáte o co hádat.* Kamenokupci i Železné kůže se na místě přestali přít mezi sebou a vyhlásili zášť jemu.
 
-Trpaslíci zjevně ne.
+Felix na to ve všem, co přišlo potom, zapomněl. Trpaslíci nezapomínají.
 
-A Felixovi se sevřel žaludek ještě z jiného důvodu. Jeden z trpaslíků, kteří s nimi tehdy šli pod Karak Hirn, byl Narin, syn téna Železných kůží, světlovlasý, modrooký vtipálek s jizvou přes půl obličeje, který se představoval jako Narin Blowhardsson, aby si dělal legraci z otcovy nafoukanosti. Otec mu tehdy nakázal, aby nosil ve vousech zapletenou zuhelnatělou třísku z Druttiho štítu, aby Gotrek ani na chvíli nezapomněl na zášť Železných kůží, a Narin ji nosil, i když prohlašoval, že mu jen špiní vousy. Narin padl v posledním boji pod horou, když ho ovládnutý ork udeřil palcátem do hrudi. Ještě chvíli žil a smál se, že konečně unikl tomu, aby se stal ténem, i své ženě a manželskému loži. Gotrek u něj klečel a držel ho za ruku, a Narin mu vyřídil vzkaz pro otce a vytáhl z vousů tu třísku. Gotrek slíbil, že obojí doručí, a od té doby nosil třísku ve váčku u opasku.
+A bylo tu ještě něco. Syn téna Železných kůží šel tenkrát s nimi pod horu. Nevrátil se.
 
-V čele blížících se trpaslíků šel starý trpaslík s bílým vousem zastrčeným za opaskem a s očima modrýma a studenýma jako ledovec. Zastavil se dvacet kroků od nich a jeho trpaslíci se zastavili za ním, jako jeden muž. Dlouho se díval na Gotreka. Pak přesunul pohled na Felixe.
+V čele šel stařec s bílým vousem zastrčeným za opasek. Zastavil se dvacet kroků od nich a jeho muži se zastavili s ním, najednou, bez povelu. Oči měl modré jako led na potoce. Prohlížel si Gotreka. Zakrváceného, opřeného o sekeru, s drobky ve vousech.
 
-A v tom pohledu bylo něco, z čeho se Felixovi sevřel žaludek mnohem víc než ze všeho, co té noci viděl. Víc než z krysího lidožrouta, víc než z Lurka, víc než z černého blesku.
+Potom se podíval na Felixe.
 
-Bylo v něm vědění.
+Felix za tu noc viděl krysího lidožrouta, Lurka i černý blesk a u ničeho z toho neměl takovou chuť sklopit oči. Ten stařec to věděl. Nebylo třeba hádat co.
 
-„Gotreku Gurnissone,“ řekl Kirgi Narinsson a jeho hlas se nesl kotlinou jako zvuk kladiva dopadajícího na kovadlinu. „Jsem Kirgi, syn Narinův, tén klanu Železných kůží z Karak Hirnu. Ve jménu svého syna Narina, který padl ve tvé družině. Ve jménu prince Hamnira Ranulfssona, kterého jsi zabil vlastní rukou, když ležel bezbranný na zemi. A ve jménu všech, kdo padli pod Karak Hirnem a o jejichž smrti nám bylo lháno.“ Jeho ledové oči se na okamžik zastavily na Felixovi a Felix měl pocit, jako by ho někdo probodl rampouchem. „Přišel jsem si pro tvou krev.“
+„Gotreku Gurnissone,“ řekl trpaslík a hlas se mu nesl kotlinou jako kladivo po kovadlině. „Jsem Kirgi, syn Narinův, tén klanu Železných kůží z Karak Hirnu. Přicházím ve jménu svého syna Narina, který padl ve tvé družině. Ve jménu prince Hamnira Ranulfssona, kterého jsi zabil vlastní rukou, když ležel bezbranný na zemi. A ve jménu všech, kdo padli pod Karak Hirnem a o jejichž smrti nám bylo lháno.“
+
+Modré oči se vrátily k Felixovi a zůstaly na něm.
+
+„Přišel jsem si pro tvou krev.“
