@@ -184,3 +184,40 @@ Děj, postavy a všechna semínka výše platí dál. Přepis měnil stavbu scé
 - Ungrimm: „Šest let jsem tam nepověsil skoro nic“ (zbraně padlých na stěně síně).
 - U sloupu se Felix na jména **ptá** a Hargrim je hledá a čte. Na Gotrekovo jméno se Felix nezeptá.
 - Felix a Borkův dopis: zdůvodní si, proč nečetl dál, a hned tomu zdůvodnění nevěří.
+
+## Stav po kapitole PĚT
+
+**Čas a místo:** Karak Kadrin, den po příchodu. Soud při západu slunce v Grimnirově svatyni, útok v noci, kapitola končí za svítání. Sedm z deseti seker Karak Kadrinu je na pochodu do Říše, proto je pevnost slabá.
+
+**Soud**
+- Před soudem Gotrek Felixovi: „Řekneš, co jsi viděl. Nic víc. Žádné proč. Proč je moje.“ Felix proto u soudu **neobhajuje** (obojek ani Démantokovy nezmíní).
+- Před Grimnirem se nesedí, Ungrimm stojí. Před sloupem je v dlažbě vyšlapaný důlek.
+- **Felix vypověděl pravdu a přiznal lež.** Větu o „pokřiku klanu“ si přidal sám. Gorrilovi se díval do očí, „protože jinak by mi nevěřil“. Ungrimm: o titulu Přítel trpaslíků rozhodne ten, komu lhal (**Gorril**), ne soud.
+- **Gotrek:** „Zabil jsem ho. Měl v žilách mou krev a já ho zabil.“ A dál: „Proč nic nemění.“
+- **Felixovi se vybavila celá věta z dostavníku** (K1 ř. 180) i s „bratrovrahem“. Pochopil, že to byla zpověď a že se Gotrek bojí toho slova. **Nedomyslel**, proč by se Gotrek stal bratrovrahem zabitím *jeho* (pokrevní bratrství, semínko pro kap. 11, zůstává).
+- Rozsudek: souboj Kirgi–Gotrek za úsvitu u sloupu, kladivo proti sekeře. Zášť Kamenokupců měla počkat na vítěze.
+
+**Kirgi a Felix:** Kirgi přišel v noci do Felixovy cely: Felixův dluh „má Gorril, ne já“, Narin by se ptal, co proti tomu člověku má. V boji mu zachránil život („Svědek mi nesmí umřít před rozsudkem“).
+
+**Útok**
+- Zaprodaní mezi trolobijci Karak Kadrinu stáli při soudu u levé stěny v **kožených vestách zapnutých ke krku** (zakrývaly vypálenou runu). Podřízli zdvojené stráže a otevřeli bránu. Mají oranžové hřebeny, poznat je lze jen podle runy.
+- Felix **poprvé zabil trpaslíka**. Má sečnou ránu na levém boku, žebra drží.
+- **Oba dopisy v kabátci přeťala sekera.** Gorrilův napříč. Z Borkova svazku je **horní třetina všech listů pryč** a zbytek nasákl krví. Začátek, který písař přeložil, byl nahoře. V epilogu tedy Felix přečte jen to, co zbylo.
+- Ungrimm bránil průchod v noční košili se dvěma sekerami a zdravil útočníky jménem. Zabil mimo jiné Dagna, syna Dagnova (40 let bez zprávy). **Ulfar a Grumni žijí.**
+
+**Skarn a Gotrek**
+- Skarn slyšel soud z chodby. Veřejně odříkal zápis strýce Thorgrima: Gotrek „pozvedl hlas proti svému pánu pod jeho vlastní střechou“, zemřel Haldrik, jeho **tři bratři**, stráž a všichni v síni, **41 mrtvých**, „jeden zůstal“. **Proč Gotrek přišel a co křičel, strýc nenapsal** a Skarn říká, že na tom nesejde. To je místo, kde jeho verze mlčí.
+- Skarn: Gotrekovo jméno na sloupu není, protože „ví, že mezi vaše nepatří“.
+- **Nové:** Gotrek věděl, že za tapisérií někdo je: „Koukaly ti boty.“ Skarna to na tři údery srdce rozhodilo. „Tys mě zastavit nemohl.“
+- V souboji Skarn vynechal smrtící ránu a udeřil naplocho do stehna. Felix pochopil, že Gotreka chce živého.
+- Skarn má černou sekeru na dlouhém topůrku a knihu nosí pod vestou.
+- Skarn na odchodu: „Bránils ho.“ a „Uvidíme se na hořící hoře, synu Gurniho.“
+
+**Ztráty**
+- **Thrund Brodigsson: mrtev.** Sám bránil sloup proti dlátařům, dostal sekerou zezadu pod žebra. Poslední slova Gotrekovi: „Moje zášť platí, trolobijce.“ – „Platí.“ – „Dobře.“ A Felixovi k altdorfskému domu: „Hm.“ Gotrek mu vložil sekeru do ruky.
+- **Hargrim:** těžce raněn do břicha, žije.
+- **Kladivo osudu ukradeno.** Kdo na ně sáhl holou rukou, tomu zuhelnatěla po zápěstí. Odnesli je zabalené v medvědí kůži, dva nosiči se pod ním hrbili. Od krádeže už nezpívá (aspoň ne tak, aby to bylo slyšet ve svatyni).
+- **Sloup přísahy:** Khornova runa, tři rýhy na šíři prstu, vysoké jako trpaslík. Prostřední jde **přes jméno Snorriho Nosohryza**.
+- Gotrek při obraně sloupu zabil čtyři zaprodané. Na sekeře má jen trpasličí krev a noha se mu znovu podlomila.
+
+**Konec:** za svítání Kirgi souboj odložil: „Dnes ne. Dnes mám zášť na někoho jiného.“ Zášť trvá. Oltář je prázdný.
