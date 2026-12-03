@@ -290,3 +290,162 @@ Když přišli na dvůr šedí, keř byl zakrytý pytlovinou. „Mráz,“ ukáz
 
 Mě to zajímalo. Mě to zajímalo tak, že jsem tu noc zase nespal.
 
+* * *
+
+Stalo se to o zimním slunovratu. Vím to, protože ten den dostal každý chovanec k večeři navíc jedno pečené jablko a paní Naljé prohlásila, že bude svátek.
+
+Odpoledne mě měřili. Bylo to špatné měření. Wanev dostal z Athkatly nové křišťály, větší a čistší, a rozhodl se vyzkoušet, kolik válců se dá naplnit, když se netáhne dvacet nádechů, ale sto. Naplnili jich jedenáct. Vynesli mě z křesla jako pytel a po sedmdesáti schodech, které jsem jindy běhal s vědry, mě museli podpírat. Bylo mi zima až do morku kostí a bylo mi smutno, tím hloupým, bezedným smutkem, který nemá příčinu a právě proto se s ním nedá nic dělat.
+
+Na dvoře mě posadili na lavici u zahrady, ať se prý nadýchám. Zahradník tam klečel a obkládal kořeny keříku chvojím. Sněžilo, drobně a mokře. Díval jsem se na jeho shrbená záda, na bílou hlavu, na ruce, které pokládaly větvičku k větvičce, a najednou se mi z toho všeho udělalo tak zle, že jsem musel něco říct, komukoliv, třeba němému starci.
+
+„Víte, proč tu jsem?“ řekl jsem. Hlas se mi třásl zimou. „Kvůli jedné větě. Můj mistr mi ji dal jako klíč. Řekl, že mě dovede k největšímu elfímu mágovi na světě, k tomu jedinému, kdo mi dokáže pomoct. Šel jsem s ní tři týdny pěšky. Opakoval jsem si ji každý večer, abych ji nezapomněl. A pak jsem ji řekl nesprávnému člověku a ten mi oznámil, že ten mág je mrtvý, a dal mě zabalit do bedny.“ Zasmál jsem se. Znělo to ošklivě. „Et peut etré lu sur tout type de lecteurs. Tak. Aspoň vy jste to slyšel. Nic se neděje, vidíte? Je to jen pitomá věta.“
+
+Zahradník přestal pokládat chvojí.
+
+Dlouho se nehýbal. Sníh mu sedal na ramena. Pak, aniž se otočil, řekl hlasem tichým a zrezivělým, hlasem, který se nepoužíval tak dlouho, že si musel každé slovo nejdřív vyzkoušet:
+
+„Vyslovuješ to mizerně. Runt to vždycky vyslovoval mizerně a naučil to i tebe.“
+
+Myslím, že jsem přestal dýchat.
+
+„Nedívej se na mě,“ pokračoval ten hlas. „Dívej se na sníh. Z okna nad bránou nás vidí. Jsi vyčerpaný chlapec, který si povídá sám pro sebe, a já jsem hluchý němý blázen, který skládá větve. Tak. Teď se zeptej na to, na co se chceš zeptat, a nehýbej přitom moc rty.“
+
+Díval jsem se na sníh. Srdce mi tlouklo tak, že to muselo být slyšet až ve sklepě.
+
+„Vy jste…“
+
+„Elrond Bělplam. Ano. Bohužel.“ Položil další větvičku. „Mrtvý jsem dvaadvacet let. Je to velmi pohodlný stav, doporučuji ho každému, kdo má věřitele. Ne, neotáčej se.“
+
+„Ale proč tady? Proč zrovna tady?“
+
+„Kam by ses šel schovat před někým, kdo tě hledá po celém světě?“ V tom zrezivělém hlase se pohnulo něco, co mohlo být kdysi dávno smíchem. „Kde bys hledal ztracený klíč, chlapče? Na půdě, ve sklepě, ve studni, u sousedů. Všude. Jen ve vlastní kapse ne, protože tam jsi přece sahal. Zahalení mě hledali v Tethyru, v Calimshanu, v Hlubině, poslali za mnou lidi až na Evermeet. Do vlastního blázince se nepodívali. Přišel jsem sem sám, pod cizím jménem, jako vyhaslý stařec, který se bojí vlastního stínu. Wanev mě osobně prohlásil za vyléčeného. Je to jediná diagnóza, kterou kdy stanovil správně, i když z nesprávných důvodů.“
+
+„A ta adresa? To heslo? Mistr říkal, že jste mu zanechal adresu přímo na Velmistra.“
+
+Ticho. Sníh padal.
+
+„To byl vtip,“ řekl Bělplam nakonec. „Špatný. Byl jsem tehdy mladší a připadal jsem si chytrý. Myslel jsem si, že kdyby mě Runt opravdu potřeboval, pošle posla s tou větou k Velmistrovi, Velmistr nebude rozumět, posla vyhodí a zapíše si to jako výstřednost venkovského mága. A já, protože mám v Athkatle ještě pár uší, se dozvím, že mě Runt volá. Nenapadlo mě, že ten starý lišák Velmistr si dá dvě a dvě dohromady. Nenapadlo mě, že Runt pošle dítě.“ Poprvé otočil hlavu, jen o kousek, a já zahlédl koutek zeleného oka. „Za to se ti omlouvám. Neomlouvám se často. Naposledy to bylo celému jednomu městu.“
+
+Nevěděl jsem, jestli se mám smát, nebo brečet. Seděl jsem na lavici, sníh mi tál za krkem a muž, kvůli kterému jsem přišel o svobodu, o meč, o hůl a o tři čtvrtiny důstojnosti, klečel šest kroků ode mě a rovnal chvojí. Kdyby mě v té chvíli viděl mistr Runt, zasmál by se tím svým hurónským smíchem, až by spadl ze židle. Všechno má svoji cenu, chlapče. I hledání.
+
+„Mistr říkal,“ dostal jsem ze sebe, „že jen vy dokážete probudit moje nadání.“
+
+„Runt je osel,“ řekl Bělplam věcně. „Vzdělaný, pracovitý a celkem poctivý osel, mám ho rád. Ale díval se na tebe dva roky a viděl mága, kterému to nejde. Já se na tebe dívám dva měsíce a vidím něco jiného. Ten keř, chlapče. Je to mořský myrtovník. Kvete jednou za sedm let, když má štěstí. Nosil jsi mu vodu pět týdnů a rozkvetl v říjnu.“ Zvedl se, ztěžka, a oprášil si kolena. „Tvoje nadání není třeba budit. Je vzhůru od chvíle, kdy ses narodil, a nespalo ani hodinu. Je třeba naučit tebe, abys mu přestal stát v cestě.“
+
+Popadl hrábě a odšoural se pryč, shrbený, hluchý, němý blázen. U dveří do křídla zakopl o práh. Řekl bych, že schválně.
+
+* * *
+
+Tak jsem našel svého mistra. V kapse nepřítele, s hráběmi v ruce.
+
+Učil mě celou zimu a celé jaro, a nebylo to učení, jaké jsem znal. Žádné knihy, těch v Čarotvrzi nebylo, a žádné formule. Mluvil málo a nikdy déle než pár vět najednou, vždycky zády ke mně, vždycky nad nějakou prací. Většinu toho, co mi řekl, jsem pochopil až po letech. Něco jsem nepochopil dodnes a podezírám ho, že to tak chtěl.
+
+„Jak se jmenuje to, co máš v sobě?“ zeptal se mě hned druhý den.
+
+„Uzel. Říkají tomu uzel.“
+
+„Kdo to říká?“
+
+„Mistr Runt. Velmistr. Wanev.“
+
+„Tři mágové, kteří se v životě nedotkli lana.“ Odfrkl si. „Jsi z přístavu. Co se dělá s uzlem?“
+
+„Rozváže se.“
+
+„A když ho rveš silou?“
+
+„Zatáhne se.“ To věděl ve Velenu každý kluk, který kdy uvazoval loďku. „Čím víc rveš, tím víc drží.“
+
+„Tak vidíš. Dva roky jsi ve Svítící tvrzi rval. Učil ses kouzla jako ostatní, cpal sis je do hlavy, a ono nebylo kam, protože jsi plný až po okraj. Pak jsi rval ze vzteku, v lese, a uzel ti na okamžik povolil celý najednou a málem jsi upekl paladina.“ Přehodil lopatou trochu hlíny. „Uzel se nerve. Uzel se povoluje. Najdeš volný konec a jemně zatáhneš. O vlásek.“
+
+„A kde je ten konec?“
+
+„To,“ řekl Bělplam, „je to jediné, co tě můžu naučit. Všechno ostatní už máš.“
+
+Hledali jsme ho přes dech. Nesměj se, říkal jsem si to sám: sedět na patách v mechu, zavřít oči a dýchat, k tomu jsem nepotřeboval největšího elfího mága, to mě mohla naučit bába kořenářka. Jenže ono to nešlo. Jakmile jsem zavřel oči a obrátil pozornost dovnitř, k tomu místu pod hrudní kostí, kde sedělo mravenčení, něco ve mně se stáhlo a zatvrdilo jako pěst. Strach. Tam uvnitř byl les u Murannu a žár a pach spálených vlasů. Tam uvnitř byly rudé oči nad pentagramem z červeného písku. Dvanáct křišťálů a dvanáct trpělivých rukou.
+
+„Bojíš se toho,“ řekl Bělplam. Nebyla to otázka.
+
+„Vy byste se nebál?“
+
+„Já se bojím dodnes. Proto jsem tady a sázím kamejky.“ Bylo to poprvé, co o sobě řekl něco, co neznělo jako vtip. „Strach je v pořádku, chlapče. Kdo se Umění nebojí, je buď hlupák, nebo se z něj už stalo něco, čemu nechceš být nablízku. Ale strach má stát vedle tebe, ne na tobě. Dýchej.“
+
+Dýchal jsem. Lednem, únorem, březnem. Nosil jsem vodu, dvě vědra, sedmdesát schodů, a mezi tím jsem dřepěl v mechu a hledal konec provazu, který nikdo nikdy neviděl. Každý třetí den mě odvedli do sklepa a upili ze mě jedenáct válců. Wanev psal do Athkatly nadšené zprávy. Tekutina z těch válců, to jsem se dozvěděl od Pima, který měl uši všude, se stáčela do olověných lahví a jednou za čtvrt roku odplouvala na pevninu. Zahalení mágové si mě nalévali do lamp, nebo co s tím dělali. Když na to pomyslím dnes, je mi z toho pořád trochu zle. Tehdy jsem na to nemyslel. Tehdy jsem dýchal.
+
+* * *
+
+Dopis přišel v dubnu, v hlávce zelí.
+
+*Rozmarná vdova* zakotvila v přístavu už potřetí od mého příjezdu. Slýchal jsem o tom pokaždé od paní Naljé, která měla okno na zátoku a ohlašovala lodě slovy „bude kotvit ta s červenou plachtou“. Tentokrát přivezla tři nové chovance a zásoby pro kuchyni. K večeři byla zelná polévka. Kuchař, mlčenlivý mrzout s popálenou tváří, mi ji nalil jako všem ostatním, a když jsem si bral misku, na okamžik mi ji přidržel a podíval se na mě tak, že jsem pochopil, že mám jíst opatrně.
+
+Na dně misky byl voskovaný váleček, tenký jako malíček. Schoval jsem ho v dlani, pak v nohavici vedle meruňkové pecky a rozbalil jsem ho až v cele, pod oknem, kam dopadal pruh měsíčního světla.
+
+Písmo jsem poznal okamžitě. Drobné, ostré, nakloněné dozadu, jako by každé písmeno couvalo před čtenářem. Mistr Runt Infidel psal tak, jak mluvil.
+
+*Veritasi, ty trumbero,* začínal dopis. *Jsi-li naživu, což předpokládám, protože hlupáky bohové šetří na později, čti pozorně. Tenhle list mě stál čtyřicet zlatých, které jsem zaplatil osobě, s níž bych se za jiných okolností nestýkal, a strhnu ti je z částky za Zonra. Nekromant zaplatil slušně. Po odečtení mé provize a těchto výloh ti zbývá jedenáct zlatých a šest stříbrných, které ti schovám. Všechno má svoji cenu.*
+
+*Teď to důležité. Nekromant je puntičkář a tělo si před koupí prohlédl. Našel něco, co jsem viděl už já tu noc a o čem jsem ti neřekl, protože jsem si nebyl jist a protože jsi měl dost starostí. Zonr měl v očích prach. Jemný, stříbřitý, usazený pod víčky jako pel. Nekromant ho seškrábl a poslal mi ho. Zkoumal jsem ho měsíc. Je to pojivo pro kouzlo podrobení, velmi staré a velmi drahé práce, jaká se dnes na Pobřeží mečů nedělá. Zonr tě nechtěl zabít, chlapče. Zonr nechtěl nic. Někdo mu nasypal vůli do očí, vtiskl mu do ruky meč, protože ovládaná loutka neumí kouzlit, a poslal ho pro tebe. Ne pro listiny. Pro tebe.*
+
+*Kdo, nevím. Ale stříbro tohoto druhu jsem viděl jen jednou, před lety, u jednoho tethyrského kolegy, jehož jméno papíru nesvěřím. Dávej si pozor na stříbro. A na toho, kdo ti ho nabízí.*
+
+*Že je Bělplam mrtev, nevěřím. Znám ho. Ten by si vlastní pohřeb nenechal ujít a ještě by na něm řečnil. Hledej.*
+
+*Tvůj mistr, kterému chybí, že nemá komu nadávat. R. I.*
+
+*P. S. Ta žena, co ti to veze, tvrdí, že tě zná. Řekla o tobě, že jsi jí osm dní nezvracel na palubu. Nevím, co to znamená, ale znělo to jako pochvala.*
+
+Přečetl jsem to třikrát. Pak jsem list roztrhal na proužky a snědl, jak se to dělá v příbězích. V příbězích neříkají, že voskovaný pergamen chutná jako svíčka namočená v inkoustu.
+
+Seděl jsem ve tmě a myslel na Zonra. Na jeho chladné oči, které se na mě dívaly tím nic nechápajícím výrazem, když klesal na kolena. Skoro rok jsem si říkal, že jsem zabil vraha. Že to bylo on, nebo já. Spalo se mi s tím špatně, ale spalo. Teď jsem věděl, že jsem zabil kluka s uhrovitou tváří, který šel chodbou jako náměsíčný a neměl ponětí, co drží v ruce. Někdo z něj udělal nůž. A já ten nůž zlomil a myslel si, bůhvíjak jsem statečný.
+
+Kdesi daleko, v nějaké věži nebo paláci, seděl člověk, který mě chtěl. Chtěl mě už ve Svítící tvrzi, když jsem ještě sám nevěděl, co jsem. A sypal lidem stříbro do očí.
+
+Vzpomněl jsem si na minci. Tu, kterou jsme tenkrát našli u jednoho z lapků v lese, stříbrnou, s ražbou, jakou otec neznal. Hodil ji do šuplíku a zapomněl na ni. Já taky.
+
+Druhý den jsem to všechno pověděl Bělplamovi, šeptem, nad tymiánem.
+
+Dlouho mlčel. Vybíral plevel dvěma prsty.
+
+„Stříbro,“ řekl potom. Řekl to tak, jako to slovo říkal Runt v dopise, a já pochopil, že ti dva znají totéž jméno a že mi ho neřekne ani jeden. „Tak už i on. Myslel jsem, že máme víc času.“
+
+„Kdo on?“
+
+„Někdo, kdo se nespokojí s jedenácti válci za tři dny.“ Poprvé za celou dobu se mi podíval zpříma do očí, na celý jeden úder srdce, a bylo mu jedno, kdo se dívá z okna. „Od zítřka přestaneme hledat konec provazu pomalu, Veritasi. Budeme ho hledat rychle.“
+
+* * *
+
+Našel jsem ho v květnu. Nebo on našel mě.
+
+Bylo časně ráno a dvůr byl ještě ve stínu. Seděl jsem na patách v mechu, vědra vedle sebe, a dýchal. Nemyslel jsem na nic. To se mi za těch pět měsíců stalo poprvé, že jsem opravdu nemyslel na nic, ani na les, ani na křeslo, ani na Zonra, ani na to, že mě brní levá noha. Někde nade mnou křičeli racci, co nikdy nepřelétali útes. Voněl tymián.
+
+A tam, pod hrudní kostí, kde to vždycky jen mravenčilo a svíralo se, jsem najednou ucítil něco jako nitku. Tenoučkou, volnou, třepetavou. Jako když v hrsti zamotaného rybářského vlasce nahmatáte palcem ten jediný konec, který nikam nevede.
+
+Nezatáhl jsem. Bělplam mi stokrát opakoval: netahej, jen na to pomysli. Tak jsem na to pomyslel. O vlásek.
+
+Otevřel jsem oči, protože se mi na tváři něco zahřálo.
+
+Mezi mýma rukama, složenýma v klíně, viselo ve vzduchu světlo. Bylo malé, menší než lískový oříšek, a bledě zlaté. Nehořelo, nepálilo, nesyčelo. Prostě tam bylo, třáslo se jako kapka na konci stébla a svítilo mi na mozol od brku.
+
+Dva roky ve Svítící tvrzi. Tisíc stránek pouček. Rituály k uctění bílé magie i jiné, o kterých jsem mistrovi neříkal. A NIC. A teď tohle, na dvoře blázince, bez jediného slova, bez jediného gesta.
+
+Rozbrečel jsem se. Nestydím se za to, tedy stydím, ale ne tolik, abych to nenapsal. Slzy mi tekly po tvářích a kapaly do mechu a to světýlko se chvělo a já se bál pohnout, abych ho nesfoukl.
+
+„Zhasni to,“ řekl Bělplam tiše za mými zády. „Pomalu. Pusť ten konec. Tak.“
+
+Světýlko pohaslo. Mravenčení se uložilo jako pes, kterého pohladili.
+
+„Tohle se ve sklepě nikdy nesmí stát,“ pokračoval ten zrezivělý hlas, a kdybych ho neznal, řekl bych, že se chvěje. „Rozumíš? Ani jednou. Kdyby Wanev zjistil, že to umíš otevřít sám, nenaplnil by jedenáct válců. Naplnil by jich sto a tebe by pak vynesli v plachtě. Zůstaneš hlupákem, který nezapálí svíčku. Slib mi to.“
+
+„Slibuju.“
+
+„Dobře.“ Odmlčel se. „Bylo to hezké světlo. Runt by řekl, že je k ničemu. Runt je osel.“
+
+Ten den jsem nosil vodu, jako bych měl křídla. Sedmdesát schodů dolů, sedmdesát nahoru, a celou cestu jsem se culil jako měsíček. Mordek Kvítko se mě zeptal, jestli jsem se zamiloval. Paní Naljé prohlásila, že budu šťastný. Pim si mě změřil od hlavy k patě, podrbal se olověným náramkem na nose a neřekl nic, což u něj znamenalo, že ví všechno.
+
+Odpoledne nás všechny svolali do společné síně. Wanev stál na stupínku, ruce na břiše, tváře růžovější než jindy, a oči se mu leskly, jako se lesknou dítěti před nadílkou.
+
+„Milí chovanci,“ řekl. „Mám tu čest vám oznámit, že náš ústav čeká v nejbližších týdnech mimořádná událost. Rada Zahalených nám svěřuje do péče pacienta zcela výjimečného. Případ, jaký se vyskytne jednou za několik století. Jeho převoz se právě připravuje a bude vyžadovat jistá opatření, proto bude západní křídlo od zítřka na noc zamykáno o hodinu dříve.“ Rozhlédl se po nás s něhou sběratele. „Očekávám, že se k novému příchozímu budete chovat s ohleduplností. Bude mezi vámi daleko nejnadanější.“
+
+Zahradník stál vzadu u dveří, shrbený, s hráběmi. Náhodou jsem se na něj podíval.
+
+Nikdy předtím a nikdy potom jsem neviděl, aby elfovi zešedla tvář. Jemu zešedla. Hrábě mu vyklouzly z ruky a třeskly o dlažbu a v té ráně, jak se rozlehla síní, jsem poprvé uslyšel, jak zní strach někoho, kdo kdysi málem zničil město.

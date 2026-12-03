@@ -345,3 +345,283 @@ Přikývl. Dlouho přemýšlel a bylo na něm vidět, že přemýšlí, vráska 
 „Tak to je spravedlivý výsledek z nespravedlivého důvodu,“ uzavřel mnich. „To se stává. Tyr na to má v knihách zvláštní oddíl a já mu nikdy pořádně nerozuměl. Sedněte si, Veritasi z Velenu. Vystydne mi polévka a vy vypadáte, že byste taky něco snědl.“
 
 Sedl jsem si. Nohy mě neunesly už o větu dřív, takže to nebyla zásluha.
+
+* * *
+
+Tu večeři si pamatuju po kouskách, jako se pamatují sny. Vím, že mi přinesli polévku a že byla horká. Vím, že rytíř se představil jako Varion en Forgon z Tethyru, podal mi ruku v železné rukavici a stiskl ji opatrně, jako člověk, který ví, co dokáže rozmáčknout. Vím, že žena s kolibříkem řekla jen „Calla“ a nic k tomu nepřidala, ani rod, ani boha, a že jsem se neodvážil zeptat. A vím, že ten v černém neřekl vůbec nic, dokud se shora po schodech nesnesl stín, a ten stín byl Avalach.
+
+Přišel, protože jsem byl dole moc dlouho. Přišel tiše, jak chodil vždycky, a zastavil se dva kroky za mnou. A v tu ránu se u stolu pod schody stalo cosi, co bych přirovnal k tomu, když se na jednom dvoře potkají dva kocouři. Nic se nepohnulo. Nikdo nesykl. Jen vzduch zhoustl tak, že by se dal krájet a mazat na chleba.
+
+Ten v černém pomalu zvedl hlavu. Zpod kápě se zalesklo dvojí rudé světélko, tak, jak se ve tmě lesknou oči zvířete u cesty. A Avalach, můj Avalach, který se čtyři roky tvářil, že ho na světě nemůže překvapit nic, ztuhl jako zajíc.
+
+Pak ten v černém promluvil. Nerozuměl jsem ani slovo. Byla to řeč měkká a syčivá, plná hlásek, které se tvoří kdesi vzadu v krku, a už jsem ji jednou slyšel, v noci u vstupu do Podtemna, když mi umírali bratři. Zvedl se mi z ní žaludek.
+
+Avalach odpověděl stejnou řečí. Krátce. Ten v černém se zasmál, a nebyl to hezký smích.
+
+„Sirione,“ řekl Varion, aniž se otočil. „Obecnou řečí, prosím. U tohohle stolu nemáme tajnosti.“
+
+„Ale máme, rytíři,“ řekl ten v černém, a jeho obecná řeč měla stejný přízvuk jako Avalachova, jen ostřejší, jako nůž proti noži. „Tenhle venkovan, co se jmenuje jako náš lampář, s sebou vodí mého krajana. Jen jsem se ho ptal, ze kterého je domu a kdo mu dovolil žít.“
+
+„A já mu odpověděl,“ řekl Avalach, „že dům, ze kterého jsem, už nestojí, a že o dovolení jsem nežádal. A zeptal jsem se ho, komu patří ten pavouk, co ho nosí na prsou, protože jsem v životě potkal jen jeden druh drowů, kteří si pavouka malují na zbroj dobrovolně.“
+
+„To není její pavouk,“ řekl Sirion tiše. „To je můj pavouk. Sundal jsem ho z jejího oltáře a nosím ho, aby věděla, kdo ho sundal.“
+
+Dívali se na sebe. Dva temní elfové v amnské hospodě, ve městě, kde by oba upálili, kdyby jim někdo stáhl kápi, a místo aby si padli kolem krku, vypadali, že si po něm skočí. Nikdy jsem tomu úplně neporozuměl. Avalach mi o tom řekl jedinou větu, mnohem později a nerad. Že na povrchu je místo tak pro jednoho dobrého drowa na tisíc mil, a když se potkají dva, každý z nich si pomyslí, že ten druhý lže.
+
+Nakonec to rozsekl mnich. Ne schválně. Prostě dojedl polévku, odstrčil mísu a řekl do toho ticha:
+
+„Takže vy dva jste příbuzní?“
+
+Sirion a Avalach se k němu otočili zároveň, se stejným výrazem.
+
+„Ne,“ řekli jednohlasně.
+
+„Aha,“ řekl mnich. „Já jen, že se chováte stejně. Sedněte si, pane… jak vám říkají? Avalach. Sedněte si, Avalachu. Jste tu mezi lidmi, co včera stáli den a noc v dešti kvůli prodavači lamp. Když se takoví lidé nedokážou napít u jednoho stolu s někým, kdo má jinou barvu kůže, tak nevím, kvůli čemu tam stáli.“
+
+Avalach si sedl. Na kraj lavice, co nejdál od Siriona, ale sedl. A já si pomyslel, že tenhle mnich z Neverwinteru má jistý dar. Nebyl chytrý, ne tak jako Avalach nebo jako ta tichá Calla. Ale říkal věci rovně, a rovné věci mají tu vlastnost, že se o ně křivé zastaví.
+
+* * *
+
+Vyprávěl mi o sobě, zatímco ostatní pili a Rauko uraženě mlčel, což u něho, jak jsem pochopil, byl stav vzácný a krátkodobý.
+
+Narodil se v Neverwinteru, v ulici u přístavu, kde se dělají lana. Otce neznal, matka prala cizím lidem prádlo. Jméno mu dala podle slova, které slyšela v chrámu a líbilo se jí; nevěděla, co znamená, a když se to od kněze dozvěděla, řekla prý jen: „No tak to bude mít těžký život.“ V deseti ho dala k Tyrovým mnichům, protože tam dávali najíst dvakrát denně. Naučili ho číst, modlit se a prát se, v tomhle pořadí důležitosti, i když on sám by to pořadí, přiznal, občas obrátil.
+
+„A lampy?“ zeptal jsem se.
+
+„Lampy přišly potom.“ Točil v prstech tu malou mosaznou, kterou jsem mu vrátil. Měl prsty jako klobásy a zacházel s ní jako s ptáčetem. „Byl jsem u soudu. Mladý bratr, držel jsem dveře, nic víc. Soudili člověka za vraždu, v noci, v uličce. Tři svědci. Jeden viděl tohle, druhý tamto, třetí něco úplně jiného. A soudce, starý, moudrý, spravedlivý muž, se jich zeptal jedinou věc: Svítila tam lampa? Nesvítila. Nikdo z nich nic neviděl. Viděli tmu a do té tmy si každý domaloval, čeho se bál. Toho člověka pustili. Jestli to udělal, nevím dodnes. Ale tenkrát jsem pochopil, že spravedlnost nezačíná u soudce. Začíná u lampy. Kde není vidět, tam není pravda, a kde není pravda, tam může soudit, kdo chce, a vždycky to bude jen hádání.“
+
+„Takže prodáváte lampy.“
+
+„Takže prodávám lampy. Levně. Chudým na dluh, a ten dluh nevymáhám, jen si ho pamatuju.“ Usmál se, poprvé doopravdy, a měl při tom vpředu mezeru po zubu. „Spolubratři se mi smějí. Říkají mi světový prodejce lamp a lampionů. Chtěli tím říct, že jsem blázen, co se toulá po světě s krámem na zádech. Ale mně se to zalíbilo. Zní to jako titul.“
+
+„A co hledáte? Ve světě?“
+
+Zvážněl. „Pravdu,“ řekl, a neznělo to nabubřele, znělo to, jako když jiný řekne „práci“ nebo „ženu“. „Moje jméno to slovo znamená, ve staré řeči. Vaše tedy taky. Řekl jsem si, že když už ho nosím, měl bych zjistit, co vlastně nosím. V klášteře mi říkali, že pravda je Tyr. To asi je. Ale to je, jako když se zeptáte, co je moře, a řeknou vám, že voda. Chtěl jsem ho vidět.“
+
+„A viděl jste?“
+
+„Zatím jsem viděl hodně tmy,“ řekl lampář. „Proto mi obchody jdou.“
+
+Zasmál jsem se. Nemohl jsem si pomoct. A on se zasmál taky, a v tu chvíli jsme nebyli jeden hledaný a druhý omylem zatčený, ale dva mladí chlapi se stejným jménem nad korbelem piva. Všiml jsem si, že je mu to jméno k něčemu. Nosil ho jako kladivo. Já to svoje nosil jako kámen v botě.
+
+„Co vám tam dělali?“ zeptal jsem se potom tiše. Musel jsem.
+
+Úsměv mu zmizel. „Ptali se. Ne ústy.“ Dotkl se prstem spánku. „Hledali ve mně něco, čemu říkali uzel. Pořád dokola. Kde je uzel. Kde ho máš. Jak ho držíš. Já jim říkal, že jediný uzel, co mám, je na provaze kolem pasu, a že ho váže každý novic stejně. Nesmáli se.“ Podíval se na mě. „To hledali u vás?“
+
+Mlčel jsem.
+
+„Nemusíte mi to říkat,“ řekl lampář. „Jen jednu věc mi řekněte, a tu chci slyšet popravdě, protože kvůli ní jsem tam seděl. Je to něco zlého? To, co ve vás hledají?“
+
+Nikdo se mě na to nikdy takhle nezeptal. Runt Infidel se ptal, jak to funguje. Zahalení se ptali, kolik se z toho dá vytáhnout. Bělplam se neptal, ten věděl. A Avalach hlídal, a nikdy neřekl, jestli hlídá mě před světem, nebo svět přede mnou.
+
+„Nevím,“ řekl jsem. „Namouduši nevím. Jednou to spálilo patnáct lapků a málem jednoho paladina. Jednou to zachránilo život mně. Já si to nevybral. Ono to ve mně prostě je, jako… jako studna na dvoře. Já ji nevykopal.“
+
+Lampář o tom přemýšlel svým pomalým, důkladným způsobem.
+
+„Studna není zlá,“ řekl nakonec. „Zlý je ten, kdo do ní hodí mrtvou kočku. Dejte si pozor na lidi s kočkami, Veritasi z Velenu.“
+
+Bylo to to nejhloupější a nejmoudřejší, co mi kdo o uzlu řekl, a pamatuju si to dodnes.
+
+* * *
+
+Kdyby ten večer skončil tady, byla by to pěkná kapitola o přátelství. Jenže u stolu seděla Calla en Sildan, a ta celou dobu, co jsme my dva Veritasové rozprávěli o lampách a studnách, mlčela, upíjela ředěné víno a dívala se na Rauka. Ne zle. Zamyšleně. Jako se švadlena dívá na šev, o kterém ví, že někde pouští, a jen ještě neví kde.
+
+„Mě by zajímalo něco jiného,“ řekla, když se rozhostila chvilka ticha.
+
+Všichni zmlkli. Už jsem pochopil, že když tahle žena promluví, poslouchá se.
+
+„Zahalení hledali mladého cizince jménem Veritas, s holí. Dobře. Hledají ho čtyři roky, jak tu teď slyšíme. Čtyři roky ho nenašli, protože v Athkatle nebyl. A včera, v den, kdy do města vejde, je seržant s lejstrem na náměstí už před polednem a ví, koho hledat. Jenže sebere toho nesprávného. Toho, který je ve městě pátý den a bydlí v hostinci pod svým jménem.“ Otočila skleničkou. „Někdo jim řekl, že je ve městě Veritas. Někdo, kdo to jméno slyšel, ale neviděl k němu tu pravou tvář. Někdo, kdo věděl, že se za to jméno platí.“
+
+„To je bystrý postřeh,“ řekl Rauko. „Velmi bystrý. Na ženu.“
+
+Řekl to o trochu rychleji, než měl. A o trochu hlasitěji.
+
+Calla se na něho podívala. Varion se na něho podíval. Sirion se na něho nepodíval, ten se díval na jeho ruce, a to bylo horší. A lampář, do kterého to docházelo pomalu, jako voda do suché houby, odložil lampičku.
+
+„Rauko,“ řekl. „Předevčírem večer jsi tu nebyl. Říkal jsi, že jdeš za obchodem.“
+
+„Šel jsem za obchodem! Učeň arcimága má ve městě povinnosti, o kterých prodavač knotů nemá tušení.“
+
+„Vrátil ses s novým pláštěm.“
+
+„Starý byl obnošený!“
+
+„Tenhle plášť,“ řekla Calla, „stojí osmdesát zlatých. Ptala jsem se u krejčího v Promenádě. Přijel jsi do Athkatly s dvanácti.“
+
+Ticho.
+
+Rauko Daerond se rozhlédl kolem stolu a já na něm viděl něco, co jsem později v životě viděl mockrát a co mě vždycky znovu zarazilo: neměl strach. Měl vztek, že ho načapali, uraženou pýchu, a někde hluboko pod tím, tak hluboko, že o tom tenkrát sám nevěděl, se mu to hnusilo. Ale strach ne. Ten člověk se nebál nikdy ničeho, a to je vlastnost, která z jedněch dělá hrdiny a z druhých lumpy, a u něho ještě nebylo rozhodnuto.
+
+„A co má být?“ vyštěkl. „Co má být! Byl to obchod! Někdo hledá zboží, někdo ví, kde zboží je, a za zprávu se platí. Tak funguje svět, vy… vy rytíři. Já nevěděl, že seberou jeho! Řekl jsem jim, že je ve městě jakýsi Veritas, cizinec, a že mluví s kdekým. Nic víc. Že je to mnich a že má na zádech lampy, to si mohli zjistit sami, kdyby nebyli líní!“
+
+„Tys mě prodal,“ řekl lampář. Neřekl to vyčítavě. Řekl to, jako když si člověk nahlas přečte nápis, kterému nemůže uvěřit.
+
+„Neprodal jsem tebe! Prodal jsem jméno! A potom jsem napsal dopis, aby tě pustili, což mi nikdo nepřičetl k dobru!“
+
+„Komu,“ řekla Calla.
+
+„Co komu?“
+
+„Zahalení neplatí osmdesát zlatých za zprávu, že je ve městě cizinec. Zahalení neplatí nikomu nic, ti si berou. Platil někdo jiný. Někdo, kdo má v jejich domě ucho a kdo o toho pravého stojí víc než oni. Komu jsi to řekl, Rauko?“
+
+Rauko zavřel ústa. Poprvé za ten večer. Založil ruce v těch nesmyslných rukávech a zvedl bradu.
+
+„To je věc mezi mnou a mým zákazníkem. Mág má svou čest.“
+
+Varion en Forgon vstal. Zbroj na něm zaskřípala.
+
+„Hostinský,“ řekl. „Máte tu nějakou místnost, kde nás nikdo nebude rušit? A pevnou židli.“
+
+* * *
+
+Co následovalo, jsem neměl vidět, a kdyby bylo po Avalachově, taky bych to neviděl. Poslal mě nahoru. Šel jsem nahoru. A pak jsem si na půl cesty po schodech vzpomněl, že to jméno, které tam dole prodali, bylo moje, a že člověk, který ho koupil, ho koupil kvůli mně. Sedl jsem si na schod za zábradlí, kde byla tma, a díval se sloupky dolů do šenku a z něj otevřenými dveřmi do zadní místnosti, kde hostinský obvykle skladoval sudy.
+
+Židli sehnali. Dubovou, s opěradly, takovou, na jaké sedává děda u kamen. Rauka na ni posadili a přivázali ho k ní provazem, a ten provaz, všiml jsem si, byl lampářův, ten, co ho nosil kolem pasu. Vázal Sirion. Uměl to. Rauko se bránil asi tak jako kocour, kterého nesou k vodě, tedy důstojně a s vyhrůžkami.
+
+„Tohle si odskáčete! Až se to dozví mistr Alwarin! Já jsem Daerond! Víte vy vůbec, kdo byla moje matka? Jeden jediný pohyb prstů a všichni tu shoříte!“
+
+„Proto ti je Sirion svázal každý zvlášť,“ řekla Calla.
+
+Byla to pravda. Měl prsty omotané jeden po druhém, jako párky.
+
+Pak se ptali. Varion napřed, slušně a trpělivě, jako se vyslýchá zajatec, kterému chcete dát příležitost. Kdo platil. Kde. Co přesně chtěl. Rauko mlčel, nebo mluvil o cti mágů, nebo o tom, co udělá s jejich potomky do sedmého kolena. Calla se zeptala dvakrát, pokaždé jinak, a pokaždé se Rauko maličko ošil, ale neřekl nic. Sirion se neptal vůbec. Opřel se o sud, vytáhl dýku a začal si s ní čistit nehty, což u něho, jak jsem pochopil, byl způsob vyjadřování.
+
+A lampář stál stranou, u dveří, ruce svěšené, a díval se. Bylo na něm vidět, jak to v něm roste. On tomu člověku věřil. Pět dní s ním chodil po městě, dělil se s ním o chleba, nejspíš mu i půjčil. A ten člověk ho za osmdesát zlatých poslal do sálu, kde se lidem lezou do hlavy, a teď tu seděl, nafouknutý a neomalený, a ani jednou, ani jedinkrát neřekl, že ho to mrzí.
+
+„Rauko,“ řekl lampář. Hlas se mu třásl. „Já se tě zeptám jednou. Jako přítel. Kdo to byl?“
+
+„Polib mi šos, svíčkaři.“
+
+To už bylo moc.
+
+Viděl jsem v životě hodně ran a pár jsem jich i dostal. Dovedu poznat, kdy se člověk chystá udeřit doopravdy. Mnich z Neverwinteru přenesl váhu, stáhl loket, pootočil bok, všechno přesně tak, jak se to učí v klášterech, kde se modlitba a pěst vyučují ve stejné síni. V té ráně bylo devětadvacet let poctivého života a jedna noc u Zahalených. Kdyby dopadla, Rauko Daerond by obědval polévku brčkem do konce jara.
+
+Nedopadla.
+
+V okamžiku, kdy pěst vyrazila, se Rauko na židli zavrtěl, ne aby uhnul, na to byl moc pyšný, prostě ho svědil nos a nemohl se podrbat, a trhl hlavou. Pěst mu prosvištěla kolem ucha tak těsně, že mu rozcuchala tu pečlivě sčesanou hřívu. Lampář, který do rány dal celé tělo, šel za ní. Udělal dva vrávoravé kroky a narazil břichem do sudu.
+
+Sud zaduněl. Sirion přestal s nehty.
+
+„Vedle,“ řekl Rauko. Užasle. Sám tomu nevěřil.
+
+Lampář se narovnal. Byl rudý až za uši. Otočil se, rozkročil, tentokrát si dal záležet. Zamířil. Druhá rána šla zdola, hákem, na bradu. Krásná rána. Učebnicová.
+
+V tu chvíli povolila pod Raukem jedna noha židle. Ne úplně, jen o kousek, tak, jak se u starého nábytku rozviklá čep. Židle se nahnula dozadu, Rauko s ní, hák mu prolétl půl dlaně před nosem a lampář, kterému rána nenašla, oč by se zastavila, se otočil kolem vlastní osy jako káča a sedl si na zem.
+
+Tu chvíli znám, pomyslel jsem si na schodech. Tu znám moc dobře. Tak jsem se já otočil na nashkelském mostě, když moje hůl měla na věc vlastní názor.
+
+„To není možné,“ řekl Varion tiše.
+
+Calla si přikryla ústa rukou. Myslel jsem, že zděšením. Pak jsem viděl, jak se jí třesou ramena.
+
+Lampář vstal. Už neříkal nic. Dýchal nosem jako býk. Přistoupil k židli, levou rukou chytil Rauka za ten jeho květákový límec, aby se nemohl hnout, přidržel si ho, pravou napřáhl, z půl lokte, to nešlo minout, to by netrefil jen slepý, a…
+
+A hostinský, který se celou dobu mačkal ve dveřích, protože to byla jeho místnost a jeho židle, v té chvíli kýchl. Hlasitě, mokře, jak kýchají tlustí lidé. Lampář sebou trhl. Límec, za který držel, byl přišitý jen pár stehy, na parádu, ne na výslech. Utrhl se. Rauko odpadl dozadu, lampář s kusem červeného sukna v hrsti dopředu, a jeho pěst, ta třetí, ta jistá, zasáhla s veškerou silou opěradlo židle.
+
+Opěradlo prasklo. Lampářovy klouby taky, soudě podle zvuku.
+
+Chvíli bylo ticho. Pak mnich Tyra, světový prodejce lamp a lampionů, pomalu zvedl ruku před oči, podíval se na ni, jak mu otéká, podíval se na Rauka, který ležel na zádech i s židlí, nedotčený, bez jediného škrábnutí, s vlasy rozcuchanými a s výrazem člověka, kterému se právě zjevil bůh a řekl mu, že je jeho oblíbenec, a řekl hlasem úplně klidným a nesmírně smutným:
+
+„Třikrát.“
+
+„Třikrát,“ potvrdil Sirion. V jeho hlase bylo něco jako úcta. „Svázaného. Na židli. Z jednoho kroku.“
+
+„Tyr mi nepřeje,“ řekl lampář.
+
+„Tyr ti přeje,“ řekla Calla, a už se nesmála, i když jí v koutcích ještě cukalo. Klekla si k němu a vzala mu tu ruku do svých. „Tyr nechtěl, abys uhodil spoutaného. Kdybys ho trefil, mrzelo by tě to do smrti. Znám tě pět dní a vím to.“
+
+Lampář se nad tím zamyslel.
+
+„To je možné,“ připustil. „Ale mohl mi to říct jinak.“
+
+A Rauko Daerond, ležící na zádech jako brouk, se rozesmál. Ne posměšně. Rozesmál se nahlas, od plic, tím smíchem, kterým se směje člověk, když z něho něco spadne, a smál se, až mu tekly slzy, a mezi tím smíchem ze sebe vyrážel:
+
+„Dobrá. Dobrá! To stačí. Rozvažte mě. Tohle… Tohle si žádný zákazník nezaslouží. Řeknu vám to. Za tohle vám to řeknu zadarmo.“
+
+* * *
+
+Řekl jim to. Slyšel jsem jen část, protože mluvil tišeji, když se nevytahoval, ale stačilo to.
+
+Člověk, který platil, nebyl z Athkatly. Byl to prostředník, kupec se suknem z Tethyru, a Rauko ho znal, protože ten kupec vozil dopisy mezi mistrem Alwarinem a jeho bratrem. Bratr mistra Alwarina byl taky mág. Sloužil na hradě jednoho tethyrského barona, bratrance královny. A ten bratr už čtyři roky platil komukoli, v Amnu i v Tethyru, kdo mu přinese zprávu o mladíkovi jménem Veritas, kterého Zahalení jednou měli a ztratili. Platil dobře. Platil stříbrem, vždycky stříbrem, novými mincemi s vlastní ražbou.
+
+„Jak se jmenuje ten bratr?“ zeptal se Varion.
+
+„Thalaxia,“ řekl Rauko. „Thalaxia Raslemtar. Říkají mu Stříbrný. Mistr o něm nemluví rád.“
+
+Na schodech mi v těle zamravenčilo tak, že jsem se musel chytit zábradlí. Stříbro s ražbou Raslemtarů. Viděl jsem ho v dlani mrtvého lapka v lese u Velenu, když mi bylo šestnáct, a nevěděl jsem, na co se dívám. Viděl jsem ho ve váčku nájemců u Nashkelu a už jsem to věděl. *Střez se stříbra*, řekl mi umírající elf v hořící Čarotvrzi. A teď mělo to stříbro jméno, hrad a barona.
+
+Vedle mne se pohnula tma. Avalach. Nevím, jak dlouho tam seděl.
+
+„Slyšel jsi,“ zašeptal jsem.
+
+„Slyšel.“
+
+„Tethyr.“
+
+„Tethyr,“ řekl drow. „Tam jsme mířili stejně. Teď aspoň víme, do kterých dveří nemáme klepat.“
+
+Jak jsme oba věděli, klepat jsme na ně nakonec šli. Ale o tom až dál.
+
+* * *
+
+Ráno pršelo míň. Balili jsme, když někdo zaklepal na dveře podkroví, třikrát, pořádně, až se zatřásly panty.
+
+Stál tam lampář. Pravou ruku měl v šátku a zavázanou až po zápěstí, levou držel nůši, kterou jsme mu večer snesli dolů. Všechny lampy na ní byly srovnané, vyleštěné a ta, kterou ukradl kluk, zase na svém místě.
+
+„Odcházíme,“ řekl. „Do Tethyru. Varion je odtamtud, zná cestu. Ten mág, co vás hledá, není dobrý člověk, to ví i Rauko, a to je co říct. Rytíř říká, že baron, kterému slouží, kuje něco proti královně. Půjdeme se na to podívat. Je to spravedlivá věc.“
+
+„Rauko jde s vámi?“ zeptal jsem se nevěřícně.
+
+„Jde.“ Lampář pokrčil rameny, až lampy zacinkaly. „Omluvil se. Tedy řekl, že kdyby věděl, jak špatně mířím, řekl by to hned a ušetřil mi ruku. Od něho je to omluva. A Calla říká, že člověka je lepší mít na očích než za zády.“ Zaváhal. „Já si myslím, že není zlý. Jen ještě neviděl dost tmy, aby si vážil světla. To přijde.“
+
+Přišlo to. Trvalo to roky a stálo to mimo jiné život toho, kdo tu větu řekl. Ale přišlo.
+
+„Vy byste měl jít jinudy,“ pokračoval lampář. „Kamkoli, jen ne do Tethyru. Kdybych byl vámi…“ Zarazil se a zasmál se. „Což jsem byl, den a noc. Nedoporučuju.“
+
+„Já musím do Tethyru,“ řekl jsem. „Je to dlouhé vyprávění.“
+
+„To jsou ta nejlepší.“ Podíval se na mě. Dlouze, těma šedýma očima bez záclon. „Tak aspoň nepůjdeme spolu. Dva Veritasové na jedné cestě, to by bylo pro ty, co nás hledají, moc pohodlné. My půjdeme po silnici a nahlas. Vy běžte potichu.“
+
+Pak postavil nůši, levou rukou, nešikovně, zalovil v ní a vytáhl tu malou mosaznou lampičku s kulatým bříškem.
+
+„Tu si nechte.“
+
+„To nemůžu. Nemám čím zaplatit.“
+
+„Já vím. Je na dluh.“ Vtiskl mi ji do dlaně a zavřel mi kolem ní prsty. Jeho ruka byla horká a suchá. „Pohlídal jste mi krám, i když jste se bál. Kdo se nebojí a pomůže, ten neudělal nic. Kdo se bojí a pomůže, toho si Tyr píše. A až jednou budete stát někde, kde bude tma a nebudete vědět, co je pravda, rozsviťte si. Ne že by vám lampa řekla, co máte dělat. Ale uvidíte aspoň, do čeho šlapete.“
+
+„Kdo svítí, nelže,“ přečetl jsem z bříška.
+
+„To jsem vyryl sám,“ řekl lampář pyšně. „Je to trochu nakřivo. Mířit mi nikdy moc nešlo.“
+
+Podal mi levici, protože pravou nemohl, a já mu ji stiskl. A pak šel, po schodech dolů, bokem, protože nůše neprošla rovně, a z každého schodu to cinklo.
+
+Díval jsem se za nimi z okna. Vyšli z průjezdu všichni pohromadě. Rytíř se štítem ze tří prken vpředu. Za ním drow v černém plášti, který se držel stínu, i když žádný nebyl. Tichá žena s kolibříkem na límci. Mág v červeném plášti s narychlo přišitým límcem, který už zase mluvil a rozkládal rukama. A uprostřed nich veliká nůše, ze které se v ranním dešti sem tam zablesklo sklo.
+
+Nevypadali jako družina, o které se bude zpívat. Vypadali jako pět lidí, kteří se pohádali u snídaně. Kdyby mi tenkrát někdo řekl, že tihle se do roka stanou královskou družinou Tethyru, že o nich budou vědět od Hlubiny po Calimport a že jednoho dne, to už v jiné sestavě, půjdou zachraňovat svět, a že u toho budu i já, v koutě, s lampou, vysmál bych se mu.
+
+Ale to se stává. Pravda někdy vypadá jako pět promoklých hádavých lidí.
+
+Lampičku jsem si pověsil na řemínek k pasu, vedle Ratolesti. Ještě ten večer, v první hospodě za Athkatlou, jsem do ní nalil olej a zapálil ji. Hořela malým, klidným, trochu načervenalým plamínkem.
+
+Nezhasla mi třináct let.
+
+* * *
+
+Z Athkatly jsme vyšli jižní branou, tři, jako jsme přišli: šlechtic z Hlubiny, jeho písař a jeho němý popálený sluha, který tentokrát opravdu mlčel, protože přemýšlel. Raistlin si pobrukoval. Úlomek v jeho měšci svítil a já na to byl líný něco říkat.
+
+Na hřebeni jsem se ohlédl. Město leželo dole, barevné, veliké, lhostejné. Někde v něm byl sál plný plášťů a v něm stařec, který mi před čtyřmi roky řekl, že můj mistr je mrtev. Mýlil se tenkrát a mýlil se i teď. Hledal Veritase a dostal lampáře.
+
+„Čemu se směješ?“ zeptal se Avalach.
+
+„Ničemu. Jen mě napadlo, že jsem poprvé v životě z Athkatly odešel po svých.“
+
+„Ještě jsi neodešel. Ještě jsi na dostřel z hradeb.“
+
+„Ty umíš člověku zkazit každou radost.“
+
+„To je moje práce, světlý bratře,“ řekl drow. „Tvoje radosti mívají sklon končit v bedně.“
+
+Šli jsme na jih. Před námi byl Murann, kam jsem kdysi jako kluk nedojel pro zásoby městské stráže, za ním hranice a les jménem Wealdath, ve kterém leželi moji tři bratři, a za lesem země, kde někdo razil stříbrné mince s mým jménem na druhé straně, i když tam vyražené nebylo.
+
+Měl jsem jedenáct stříbrných, hůl, meč, který jsem pořádně neuměl držet, lampu na dluh a strach. Nebylo to málo. S míň jsem už taky šel.

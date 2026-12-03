@@ -271,3 +271,195 @@ A už se zase hádali, tentokrát o mě, a já stál mezi nimi s úsměvem tak �
 Skončilo to tím, že mi vnutili plášť. Zadarmo. Medvědář trval na tom, že jsem jim přinesl štěstí, sobolář trval na tom, že štěstí si přinesli sami, ale že plášť dostanu, aby se neřeklo. Koupil jsem si od nich na oplátku ještě čepici, aby se neřeklo ode mne, a oni si u mě druhý den objednali čtyřicet luceren na vozy. Dorka ten plášť dodnes přehazuje přes postel, když mrzne, a tvrdí, že je to jediná rozumná věc, kterou jsem kdy přinesl z trhu.
 
 Píšu o tom tak zeširoka, protože to byl poslední obyčejný den. Chci, abyste věděli, že existoval.
+
+* * *
+
+Zima přešla do jara a jaro do léta a zprávy chodily pomalu, protože musely po svých.
+
+To si dnešní lidé neumějí představit. Do té zimy se velké noviny šířily portály: co se ráno stalo ve Stříbroluní, o tom se večer mluvilo v darromarských hospodách, aspoň v těch lepších. Teď se svět zase natáhl do své skutečné délky. Dopis z Athkatly šel tři neděle. Ze severu dva měsíce, když šel vůbec. Kupci, kteří si zvykli posílat zboží dírou ve vzduchu, zjišťovali, že existují hory, řeky a loupežníci, a ceny šly nahoru tak, že jsem za knoty platil dvojnásob.
+
+Co jsme se tedy dozvěděli, dozvěděli jsme se pozdě, po kouskách a pokaždé jinak.
+
+Že o Novém roce spadla u Dračího letu z nebe železná loď plná ďáblů, nebo démonů, nebo něčeho mezi tím, a že královská družina, která se tam po pěti letech sešla slavit, slavit přestala. Že královna půjčila družině svou létající loď a ta odletěla na sever. Že na severu, u ledovce, stojí pevnost paní, které se říká Rudá rytířka, a že na tu pevnost táhne sto dvacet tisíc skřetů. To číslo jsem slyšel od tří různých lidí a pokaždé jsem si myslel, že přehánějí, protože tolik skřetů si neumím představit, já si neumím představit ani sto dvacet tisíc slepic.
+
+Že pevnosti velí arcimág Rauko.
+
+Nad tím jsem se, přiznávám, ušklíbl. Rauka Daeronda jsem poprvé viděl v Athkatle přivázaného k židli, jak se i svázaný tváří, že mu všichni kolem dluží peníze, a deset let mi trvalo, než jsem uznal, že z toho nafoukaného pacholka v červeném plášti vyrostl muž, za kterým lidé jdou. Uznal jsem to nerad. Ale uznal. V sedmasedmdesátém jsem viděl jeho bitevní mágy tahat lidi z ohně a od té doby jsem o něm v hospodě nahlas nevtipkoval. Jen potichu.
+
+Potom dlouho nic. A v červnu přišel dopis.
+
+Byl od Black Johna, a kdo Black Johna znal, ví, že jeho dopisy měly dvanáct stran a jedenáct z nich bylo o tom, jak krásně toho rána vycházelo slunce. John tehdy sloužil v Athkatle v domě Řádu zářícího srdce, bylo mu hodně přes padesát, obouručák po otci už prý zvedal s hekáním, ale kázal lépe než kdy dřív. Tenhle dopis měl jednu stranu. To mě vyděsilo víc než jeho obsah.
+
+*Chlapče,* psal, protože i pro něj jsem byl pořád chlapec, *bitva na severu je dobojována. Pevnost stojí. Hordu odrazili, ale cena byla taková, že se tu o ní mluví šeptem. Padla sama paní pevnosti. A ztratil se sir Varion en Forgon, paladin našeho pána Torma, lord Dračího letu, ten, kterého jsi znal. Nikdo ho neviděl padnout a nikdo nenašel tělo. Bratři, kteří tam byli, říkají, že si ho odvedli ti z té hvězdy. Modlím se za něj každé ráno. Modli se taky, i když vím, že to neumíš. Stačí, když se budeš dívat na východ a myslet na něj. Bůh si to přebere.*
+
+*A dávej na sebe pozor. Náš prelát dostal zprávu, které nerozumím, ale je v ní tvoje jméno.*
+
+Četl jsem to v krámě, mezi dvěma zákaznicemi, a pak jsem si musel sednout na bednu s lampovými cylindry.
+
+Variona jsem znal málo. Byl to ten druh člověka, vedle kterého si připadáte špinaví, i když jste se zrovna umyli. Vysoký, rovný, se štítem ze tří prken, který vypadal jako dveře od chléva a o kterém se říkalo, že ho neprorazí ani dračí oheň. Jednou, na tom velkém stromě ve Wealdathu, mi podal ruku a vytáhl mě na větev, a neřekl k tomu ani slovo, jako by tahání zbabělých lampářů z propasti patřilo k jeho denním povinnostem. Nejspíš patřilo. A teď byl pryč, a ne mrtvý, což se dá oplakat, ale ztracený, což se oplakat nedá.
+
+Šel jsem ven, postavil se před krám tváří k východu a chvíli jsem na něj myslel. Nevím, jestli si to bůh přebral. Paní Hrdličková odnaproti se mě zeptala, jestli mi není špatně.
+
+* * *
+
+Raistlin přišel v září, za deště, a nepřišel sám.
+
+Zavíral jsem. Venku se stmívalo a lilo, jako když se protrhne měch, okenice už byly zaklopené a já zrovna věšel na hák klíče, když někdo zabušil na dveře. Ne zaklepal. Zabušil, třikrát, plochou dlaně.
+
+„Zavřeno!“ zavolal jsem. „Přijďte ráno, tma do té doby nikam neuteče!“
+
+„Otevři, lampáři,“ řekl za dveřmi mužský hlas, klidný a tichý, jeden z těch hlasů, které nepotřebují křičet. „Nesu ti něco, co sis kdysi půjčil na cestu a nevrátil.“
+
+Otevřel jsem na řetízek. Na prahu stál chlap v dlouhém nepromokavém plášti s kapucí staženou do čela. Byl střední postavy, šlachovitý, a přes rameno měl na řemeni pouzdro, dlouhé a úzké, jaké se nosí na kuše, jenže žádnou kuši, kterou jsem znal, by do něj nikdo nenacpal. Tvář jsem mu neviděl. Viděl jsem jen bradu s týdenním strništěm a ústa, která se neusmívala.
+
+A o něj se opíral druhý člověk, zabalený v houni, a ten byl bílý.
+
+Bílé roucho. Šedé od bláta, roztřepené u lemu, na rameni spálené, ale pod tou špínou bílé, a na zádech, když se ten člověk zapotácel a pootočil, vyšitý znak, který jsem naposledy viděl před šesti lety a poprvé před dvanácti u mostu v Nashkelu.
+
+„Raiste,“ řekl jsem.
+
+Zvedl hlavu. Byly mu sotva čtyři křížky a vypadal na šedesát. Hnědé vlasy, kdysi tak pečlivě česané, mu visely v mokrých provazcích a u spánků byly bílé. Tvář měl propadlou. A oči, ty laskavé, důvěřivé, hloupé oči chlapce z Hlubiny, který věřil, že skrze něj povstane Netheril znovu a dokonalý, ty oči se na mě dívaly a chvíli trvalo, než mě poznaly.
+
+„Veritasi,“ řekl. „Vzali ji. Já jsem tam byl a oni ji vzali.“
+
+Potom se mu podlomila kolena a ten druhý ho zachytil s lehkostí člověka, který to za posledních pár neděl udělal mnohokrát.
+
+Sundal jsem řetízek.
+
+O hodinu později ležel Raistlin nahoře v mé posteli, napojený Dorčiným vývarem a přikrytý medvědím pláštěm, a spal tak, jak spí lidé, kteří už dlouho nespali v bezpečí: s pěstmi zaťatými. Matka u něj seděla. Ani jsem ji nemusel prosit, sešla z podkroví, podívala se na něj, řekla jen „to dítě“, i když to dítě bylo o deset let starší než její vlastní, a sedla si k němu se svým látáním.
+
+Chlap v plášti seděl dole v kuchyni u stolu a jedl. Kapuci si sundal. Byl to obyčejný obličej, takový, jaký zapomenete, sotva se otočíte, a já měl dojem, že si na tom dal hodně záležet. Jen oči měl nezapomenutelné: světlé, skoro bezbarvé, a nehybné. Dívaly se na věci tak, jak se dívá střelec, tedy ne na věc, ale kousek před ni, tam, kde bude, až k ní doletí šíp.
+
+„Gareth,“ řekl mezi dvěma sousty. „Říkají mi Garet. Někteří říkají Tichý výstřel, ale to jsou ti, co mě neslyšeli chrápat.“
+
+„Veritas Derman.“
+
+„Já vím, kdo jsi.“ Odtrhl si kus chleba. „Dobrá polívka, paní.“
+
+Dorka, která stála u plotny s rukama založenýma a pánvičkou jen tak mimochodem na dosah, kývla. Ona pozná nebezpečného člověka. Řekl bych, že lépe než já, protože já je obvykle poznám, až když mě drží pod krkem.
+
+„Komu sloužíš?“ zeptal jsem se.
+
+„Paní Calle en Sildan.“
+
+To jméno dopadlo na stůl jako kámen. Calla. Bledá kněžka, kterou jsem viděl poprvé v Athkatle, po boku pompézního Rauka, a naposledy pod zemí, v Umrčím království, kde už nebyla bledá jen od přírody a kde stála vedle upíra Betridala a vedle toho, co zbylo z mého jmenovce. O Calle se od těch dob vyprávěly věci. Že je velekněžkou bohyně, kterou žádný chrám neuznává, dcery Tyrovy, jež se jmenuje Nemesis a má na starosti to, co spravedlnosti uteklo. Že kolem sebe sbírá padlé: kněze bez boha, paladiny bez řádu, lidi, kteří jednou selhali tak, že už jim nikdo neodpustí, a ona jim dá zbraň a řekne, kde je jich potřeba. Říkalo se jim Nemesiáni. Matky jimi nestrašily děti jen proto, že o nich většina matek nevěděla.
+
+„A co chce paní Calla od lampáře?“
+
+Garet dojedl. Otřel misku kůrkou, kůrku snědl a opřel se. Teprve potom promluvil, a mluvil pomalu, s přestávkami, jako člověk, který platí za každé slovo a nerad utrácí.
+
+„Byl jsem na Dračím letu, když spadla ta loď. Byl jsem v Rudé pevnosti. Potom mě s nimi poslali do jedné knihovny, o které jsi nikdy neslyšel a o které ti neřeknu, kde je. Šli jsme čtyři a mág. Paladin, ten elf s tančícím mečem, ten starý východňan a já. U vchodu stáli tři golemové z adamantia. Víš, co je adamantium?“
+
+„Drahé.“
+
+Koutek úst se mu pohnul o vlásek. „To taky. Prošli jsme. Uvnitř bylo mrtvo. Pobili je všechny, strážce, písaře, do jednoho. Jen tvůj přítel seděl ve sklepě za sudem s inkoustem a tak dlouho se modlil, až ho přehlédli. A knihovnici odnesli. Tři ji odnesli. Jeden se jmenuje Axel Adamantis, druhý Devrel, a ten třetí je lebka, co lítá a mluví, a jmenuje se Sar Saratar. Zapamatuj si ta jména. Nemusíš je hledat. Stačí, když před nimi budeš utíkat.“
+
+„Knihovnice,“ řekl jsem. „Alana.“
+
+„Alana en Nausef. Jeho sestra.“ Kývl bradou ke stropu. „Světlá Netherilka. Jedna z posledních, co umí číst to, co si ti z hvězdy přivezli s sebou. Proto ji chtěli živou.“
+
+Dorka potichu postavila na stůl džbán piva a tři hrnky. Nalila. Všiml jsem si, že sobě taky.
+
+„Ti z hvězdy,“ řekl jsem. „Kdo jsou?“
+
+„To už víš. Viděl jsi je v tomhle městě před šesti lety.“ Garet se napil. „Ta hvězda je město. Létá. Jmenuje se Thultanthar a bydlí v něm lidé, kteří před dvěma tisíci lety utekli z Netherilu do Stínu a tam přečkali jeho pád. Teď se vracejí domů. Velekněžka Selûny to spočítala: přiletí do dvou let. A až přiletí, chtějí mít hotovo. Chtějí Přadeno. Celé. Třináct kořenů už drží.“ Postavil hrnek. „Hledají čtrnáctý.“
+
+V kuchyni bylo ticho, jen déšť bubnoval na okenice a v plotně praskalo. Lampa mého jmenovce jsem slyšel syčet až sem z krámu, nebo se mi to zdálo.
+
+„Proč mi to říkáš?“
+
+„Protože paní Calla si pamatuje jednoho Veritase, kterému nestihla pomoct,“ řekl Garet. „A nechce si pamatovat dva.“
+
+* * *
+
+Mluvili jsme dlouho do noci. Tedy mluvil jsem já, vyptával se, a Garet odpovídal tak úsporně, že jsem z něj za tři hodiny dostal míň, než by Black John řekl při zouvání bot. Dozvěděl jsem se, že Nemesiáni mají v Tethyru malou jednotku, sedm lidí, a že jeden z nich teď bude spávat přes ulici v podkroví u Hrdličkových, kteří o tom nevědí. Že mám přestat jezdit na hrad stejnou cestou. Že se nemám dívat na jižní nebe, protože, a to řekl s naprostou vážností, „co vidíš ty, to vidí tebe“.
+
+A že mám zhasnout lampy.
+
+„Cože?“
+
+„V noci. Tenhle dům svítí jako maják, lampáři. Ne okny. Jinak. Naši, co mají oči na takové věci, tě viděli od řeky.“
+
+„Já lampy zhasnout nemůžu,“ řekl jsem. „Tedy můžu. Ale jedna zhasnout nejde.“
+
+Šli jsme se na ni podívat. Stála nad pultem, malá, mosazná, otlučená, a plamínek v ní stál rovně jako voják. Garet se na ni díval hodně dlouho. Pak k ní přiblížil ruku, nedotkl se jí, jen podržel dlaň kus od sklíčka, jako se zkouší, jestli hřejí kamna.
+
+„Tohle není kouzlo,“ řekl. Poprvé toho večera zněl nejistě. „Naše kněžka by to poznala. Tohle je… Čí byla?“
+
+„Mnicha Tyra. Toho druhého Veritase.“
+
+„Toho, co je teď dole.“
+
+„Toho.“
+
+Garet stáhl ruku. „Nech ji hořet,“ řekl. „Nevím, co to je. Ale ty, co pro tebe přijdou, nemají světlo rádi. Jakékoli.“
+
+Přišli tu samou noc.
+
+Nevím, jestli šli po Raistlinově stopě, nebo po Garetově, nebo jestli na mě ta slepá ruka z nebe konečně sáhla a to, že se to stalo zrovna tehdy, byla jen má obvyklá smůla. Spal jsem dole v krámě na pytlích s koudelí, protože v mé posteli ležel Raistlin a Dorka prohlásila, že se s chlapem, co se v noci klepe jako osika, o slamník dělit nebude. Vzbudil mě chlad.
+
+Ne zima. V září v Darromaru zima nebývá. Tohle byl chlad, jaký táhne ze sklepa, kde dlouho nikdo nebyl, a táhl zpode dveří.
+
+Otevřel jsem oči. V krámě hořela jen lampička nad pultem a její světlo dopadalo na police s cylindry, na sudy s olejem, na dveře. Dveře byly zavřené. Závora byla na místě. A pod dveřmi, tou škvírou na prst širokou, kterou jsem si už rok sliboval ucpat, teklo do krámu něco černého.
+
+V první chvíli jsem si myslel, že je to voda. Venku pořád pršelo. Jenže voda se leskne, a tohle se nelesklo. Voda teče dolů, a tohle teklo po podlaze ke mně a kus před pytli se to začalo zvedat. Rostlo to do výšky jako těsto. Udělalo to ramena. Udělalo to hlavu. Nemělo to tvář, jen dvě místa, kde byla tma o něco hustší, a ta dvě místa se obrátila ke mně.
+
+Za tím prvním už se pod dveřmi tlačil druhý.
+
+Chtěl bych napsat, že jsem vyskočil a tasil Ratolest. Webův meč visel na hřebíku za pultem, čtyři kroky ode mne, a mohly to stejně dobře být čtyři míle. Ležel jsem na pytlích s koudelí, s dekou až u brady, a nemohl jsem se hnout, protože uzel ve mně se vzepjal jako kůň, který ucítil vlka. Všechno to, co jsem pět let držel pod pokličkou, se naráz hrnulo ven, do rukou, do krku, za oči. A já věděl, co se stane, když to pustím. Viděl jsem to v sedmasedmdesátém. Tehdy kolem mě hořelo město, na kterém už nebylo co zkazit. Teď nade mnou spala Dorka, matka a Raistlin.
+
+Tak jsem to držel. Zatínal jsem zuby, až mi křuplo v čelisti, a držel jsem to, a stín udělal krok ke mně a natáhl něco, co nebyla ruka.
+
+Minul lampu.
+
+Tedy neminul. Musel kolem ní projít, visela mu v cestě, a jak se k ní přiblížil na délku paže, plamínek, ten malý nazlátlý plamínek, co deset let stál rovně jako voják, se prohnul. Naklonil se k němu. A stín sebou trhl, jako když sáhnete na rozpálenou plotnu.
+
+Nevydal ani hlásku. Ale v té jeho beztvaré tváři se cosi rozevřelo a kus jeho ramene, ten kus, který byl ke světlu nejblíž, prostě nebyl. Ne že by shořel. Světlo na něj dopadlo a ukázalo se, že tam nic není a nikdy nebylo.
+
+Světlo je taky spravedlnost, říkával můj jmenovec, a já to celé roky pokládal za průpovídku obchodníka, který chce prodat lampu. V tu chvíli jsem pochopil, že to myslel doslova. Světlo ukáže, co je a co není. To je celé. Proto ho někteří tak nesnášejí.
+
+„DORKO!“ zařval jsem. Uzel se mnou cukl, z prstů mi vyletěla hrst jisker a propálila deku. „DORKO! LAMPY! VŠECHNY LAMPY!“
+
+Co následovalo, si pamatuji jen v útržcích, a všechny jsou trochu směšné, protože tak už to se mnou chodí. Pamatuji si sebe, jak v podvlíkačkách lezu po policích a rvu dolů jednu lampu za druhou a třesoucíma se rukama je zapaluji od té jediné, co hořela. Pamatuji si, že třetí stín, který se zrovna protáhl pode dveřmi, dostal do zad celou svítilnu pro noční hlídače, velikou jako vědro, kterou jsem po něm v panice prostě hodil, a že se olej rozlil a chytil a on se v tom ohni rozpadl jako pavučina. Pamatuji si dusot na schodech a Dorku v noční košili, s vlasy rozpuštěnými, v jedné ruce louč a v druhé pánvičku, a že tou pánvičkou vzala prvního stína přes místo, kde by měl hlavu, s takovou chutí, že to zadunělo, i když netuším, do čeho vlastně uhodila. Stín se po ní ohnal. Louč mu projela hrudí.
+
+A pamatuji si zvuk. Tiché, suché lupnutí odněkud zvenčí, z druhé strany ulice, jako když praskne větvička. A hned druhé. Okenicí u dveří cosi proletělo, nechalo v ní dírku velkou jako nehet a ten stín, který se zrovna vztahoval po Dorce, se zastavil uprostřed pohybu. Uprostřed hrudi mu svítil bod. Bílý, studený, jako kapka měsíčního světla. Rozlezl se mu po těle jako plíseň po chlebu a pak nebylo nic, jen na podlaze ležela krátká šipka z kovu, který jsem neznal, a kouřilo se z ní.
+
+Potom bylo ticho. Krám hořel na třech místech. Hasili jsme to pískem z kbelíku, který tam Dorka držela právě pro takové případy a kvůli kterému jsem se jí léta smál.
+
+Když jsme dohasili, stál ve dveřích Garet, mokrý, s tím svým dlouhým pouzdrem otevřeným a s věcí v rukou, která vypadala jako kuše asi tak, jako vypadá vlk jako pes.
+
+„Tři,“ řekl. „Zvědové. Ti, co je poslali, už vědí, že se nevrátili. A vědí odkud.“ Podíval se na mě, na mé podvlíkačky, na propálenou deku, kterou jsem pořád svíral, a na mé ruce, ze kterých ještě tu a tam odskočila jiskra. „Tys to udržel.“
+
+„Udržel.“
+
+„Příště to neudržíš. Nebo to udržíš, a pak tě odnesou. Obojí je špatně.“ Zaklapl pouzdro. „Do rána musíš být pryč, lampáři. A neptej se mě kam. Já umím střílet. Na tohle jsou jiní.“
+
+Seděl jsem na pytli s koudelí. Dorka mi beze slova hodila přes ramena medvědí plášť. Nahoře na schodech stála matka, drobná, šedivá, s rukou na zábradlí, a za ní se o zeď opíral Raistlin, bílý jako jeho roucho.
+
+„Avalach,“ řekl jsem.
+
+Řekl jsem to dřív, než jsem si to pomyslel. Šest let jsem to jméno nevyslovil. Šest let od chvíle, kdy se můj temný bratr v doutnajícím Darromaru otočil a odešel na jih s tím svým věčným pokrčením ramen a s větou, že světlý bratr teď chvíli vydrží bez chůvy. Drow, který mi u vstupu do Podtemna ovázal rány a nabídl kus pečeného masa. Který se mnou táhl dvanáct let a nikdy, ani jednou, mi neřekl proč.
+
+Vždycky věděl víc, než říkal. Vždycky byl všude včas. A kdykoli se ve mně uzel pohnul, díval se na mě Avalach pohledem, kterému jsem tenkrát nerozuměl a který jsem teď, s třemi hromádkami sazí na podlaze svého krámu, poznal až příliš dobře.
+
+Byl to pohled, jakým se před chvílí díval Garet. Pohled střelce.
+
+„Šel do Shoonachu,“ řekl Raistlin ze schodů, chraptivě. „Psal mi o tom. Jednou. Do těch ruin na jihu, pod staré císařské město.“
+
+„Tak tam půjdeme,“ řekl jsem.
+
+„Půjdeme?“ řekla Dorka.
+
+„Půjdu. S Raistem. Ty zůstaneš s mámou a Garetovi lidé…“
+
+Tady mě přerušila, a co řekla, nebudu opakovat, protože to čtou i děti. Trvalo to dlouho. Na konci jsem pořád jel bez ní, ale jen proto, že se matka shora ozvala: „Dorko, děvče, někdo tu musí zůstat, až se vrátí, jinak se nebude mít kam vrátit,“ a to byl argument, který Dorka uznala, i když u toho praštila pánvičkou o pult, až nadskočily cylindry.
+
+Před svítáním jsem sundal z háku lampičku svého jmenovce. Hořela. Zavěsil jsem si ji na hůl, tu starou chodeckou hůl koupenou cestou do Přátelské náruče, která se mnou prošla půl světa. Připásal jsem si Ratolest. Matka mě políbila na čelo, poprvé od Velenu, a zase otevřela ústa, a zase je zavřela.
+
+„Až se vrátíš,“ řekla. „Až se vrátíš, tak ti to řeknu. Přísahám při tvém otci.“
+
+Dorka mě nepolíbila. Dorka mi dala ranec s jídlem, těžký, jako by v něm bylo kovadlí, a řekla: „Je tam kuře. Sněz ho první, dlouho nevydrží. A jestli se necháš zabít, tak si mě nepřej.“
+
+Vyšli jsme jižní branou, sotva ji otevřeli, já, Raistlin a o dvacet kroků za námi chlap v dlouhém plášti, který se netvářil, že k nám patří. Déšť ustal. Na východě se trhaly mraky a mezi nimi vylézalo slunce, a já si vzpomněl na Black Johna a na to, že podle něj je to podívaná stvořená bohy pro bohaté i chudé.
+
+Na jih jsem se nedíval. Ale cítil jsem ji tam i ve dne, tu osmou hvězdu, co nebyla hvězda. Mravenčilo mě mezi lopatkami celou cestu.

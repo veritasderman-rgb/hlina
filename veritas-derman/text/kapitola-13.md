@@ -455,3 +455,181 @@ Díval se na mě. Dýchal nosem, zhluboka, jako kůň po běhu. Potom pomalu př
 „Kdy jsi zmoudřel?“ zeptal se.
 
 „Nezmoudřel,“ řekl jsem. „Jen jsem viděl, jak dopadl Bartoloměj.“
+
+* * *
+
+Dolní brána je místo, kde černá řeka mizí ve skále. Jeskyně se tam zužuje do hrdla, voda padá kamsi dolů bez jediného šplíchnutí a vedle ní vede do hloubky tunel, vysoký, klenutý, uzavřený mříží z černého kovu. Co je za ní, nevím. Nikdy jsem tam nebyl a nelituji toho. Družina tam šla za něčím, co se mě netýkalo, a vrátila se odtamtud, jak jsem později slyšel, o něco bohatší a o něco tišší.
+
+Díval jsem se na ně zpoza hromady sudů u posledního domu. U mříže na ně čekal muž.
+
+Byl vysoký, štíhlý, v dlouhém kabátě barvy vína, s černými vlasy staženými stuhou a s tváří tak pravidelnou, že vypadala nakreslená. Stál s rukama za zády a uklonil se jim, lehce, jako hostitel, který vítá společnost na schodech svého domu. Rauko mu úklonu neoplatil. Paladin ano. A ta žena v šedém, Calla, se před ním zastavila o krok blíž, než bylo nutné, a shodila kapuci.
+
+Neslyšel jsem, co si řekli. Bylo to daleko a oni mluvili potichu. Ale viděl jsem, jak se na ni ten muž díval, a viděl jsem, jak ona nesklopila oči. A Avalach, který slyší padat pírko, vedle mě zamumlal: „Mluví spolu netherilsky. Starou. Tu, kterou tvůj Raistlin čte se slovníkem.“
+
+„Kdo to je?“
+
+„Pán domu. Jeden z těch dost starých a dost silných.“ Odmlčel se. „Říká jí sestřenko. Ne podle krve. Podle rodu.“
+
+Muž v kabátě barvy vína odemkl mříž klíčem, který měl na řetízku kolem krku. Družina prošla. Pacholek s lampou a hubený mladík zůstali stát před mříží, a když se za posledním z nich zavřela, viděl jsem, jak Rauko Daerond přes rameno cosi řekl, krátce, bez ohlédnutí, a jak pacholek zavrtěl hlavou.
+
+Potom zmizeli v tunelu a světlo jejich pochodní s nimi.
+
+Muž v kabátě se otočil. Podíval se přímo na naše sudy.
+
+„Tři,“ řekl. Nezvýšil hlas, a přesto jsem ho slyšel, jako by mi stál u ucha. „Jeden z Podtemna, který by měl vědět, že se v cizím domě neschovává za nábytek. Jeden, z jehož zbroje je cítit bůh na sto kroků. A jeden…“ Zarazil se. Pootočil hlavu, jako pes, který zachytil pach. „Ale to je zajímavé. Pojďte ven, pánové. Tady se nikomu neubližuje bez smlouvy.“
+
+Vyšli jsme. Co jiného.
+
+Zblízka byl ještě hezčí a ještě hůř se na něj dívalo. Oči měl tmavé, pozorné, a když se usmál, ukázal zuby jen o trochu delší, než je slušné.
+
+„Zakhiel,“ představil se. „Zdejší mi říkají jinak, ale to jméno si nechte ujít. A vy jste ten druhý.“
+
+„Který druhý?“ zeptal jsem se.
+
+„Druhý Veritas. Vyprávěl mi o vás.“ Kývl bradou k pacholkovi, který stál pořád u mříže s lampou a díval se na nás. Ne, díval se na mě. „Říkal: je tu ještě jeden, jmenuje se jako já, chodí jako čáp v bažině a nosí v sobě něco, co neumí pojmenovat. Měl pravdu.“ Přistoupil o krok. John položil ruku na jílec. Zakhiel si ho nevšímal. Zavřel oči a nadechl se, pomalu, zhluboka, jako člověk nad sklenkou dobrého vína.
+
+Zamravenčilo mi v celém těle. Od paty po temeno, tak silně, až mi zadrnčely zuby.
+
+„Ach,“ řekl upír a otevřel oči. „Tak proto. Chlapče, víte vy vůbec, co jste? Ne, nevíte. Je to vidět. Kdybyste věděl, nechodil byste po světě s lampičkou za tři měďáky.“ Usmál se znovu, tentokrát bez zubů. „Uklidněte se, sire paladine. Nenapiju se z něj. Z toho by mi praskla hlava. Je to, jako byste chtěl pít ze stavidla.“
+
+„Co jsem?“ zeptal jsem se. Vyšlo to ze mě tenčeji, než bych si přál.
+
+„Na to se zeptejte těch, kdo mě vypověděli,“ řekl Zakhiel. „V knihovně, která nemá dveře. Váš přítel v bílém rouchu vám poví, kde ji hledat, je z rodu, který tam má klíče. Já vám řeknu jen tolik: neprodávejte se lacino. A nepřibližujte se ke stříbru.“
+
+Potom se uklonil, tak jako předtím družině, obrátil se a odešel podél řeky zpátky do města, bez světla. Slyšel jsem jeho kroky ještě dlouho.
+
+To bylo poprvé, co jsem viděl Betridala. Tehdy jsem nevěděl, že má i tohle jméno, ani že je dědicem trůnu v zemi, kde létají lodě, ani že ta žena v šedém plášti s ním jednou bude vládnout lidem, kteří mi zachrání život v poušti. Věděl jsem jen, že mi někdo zase řekl, že jsem něco, a zase mi neřekl co. Začínalo mě to unavovat.
+
+* * *
+
+„Tak pojď, jmenovče,“ řekl pacholek. „Stojíš tam jako svatý za dědinou. Posviť si na mě, ať vidíš, že nekoušu.“
+
+Měl cizí hlas. Hlubší, hrubší, z hrudi zvyklé na pytle se solí. Ale ta slova. Ten jejich pořádek. To krátké odfrknutí na konci věty, jako by se sám sobě smál.
+
+Šel jsem k němu. Nohy mě nesly samy. Zvedl jsem svou mosaznou lampičku a on zvedl tu svou velkou plechovou a chvíli jsme tam stáli proti sobě u černé řeky jako dva ponocní, kteří se potkali na rohu.
+
+Tvář měl širokou, dobráckou, neoholenou. Na krku, těsně pod uchem, dvě zhojené ranky. A oči. Hnědé, obyčejné, pacholčí oči, ze kterých se díval někdo jiný.
+
+„Hoří,“ řekl a kývl na mou lampičku. „Tys ji nenechal zhasnout.“
+
+„Ne.“
+
+„Čtrnáct dní?“
+
+„Šestnáct.“
+
+Pokýval hlavou. „Dobrý knot. Říkal jsem vždycky, že na knotu se nemá šetřit.“
+
+A já, který jsem šestnáct dní neuronil slzu, ani na pohřbu, ani když jsme pouštěli lampy po vodě, jsem se tam u Dolní brány rozbrečel jako malý kluk. Stál jsem a tekl mi nos a nemohl jsem si ho utřít, protože jsem měl v jedné ruce hůl a v druhé světlo.
+
+„Mělo to být moje,“ řekl jsem. „Ta rána. On šel po mně. Tys tam neměl… Proč jsi neuhnul?“
+
+„Protože jsem měl smůlu,“ řekl bratr Veritas. „Já měl smůlu celý život, to ses nedíval? Tři rány do svázaného chlapa a ani jedna. Pánev. Kořeny. Kdybych uhnul, zakopl bych a trefil by mě stejně.“ Odfrkl si. Potom zvážněl. „Poslouchej mě. Stál jsem tam, kde jsem stát chtěl. Sloužil jsem bohu, který po člověku chce jedinou věc, aby se postavil mezi ránu a toho, kdo si ji nezaslouží. Poprvé v životě jsem se trefil. Tak mi to neber.“
+
+„Ale teď jsi…“
+
+„Tohle.“ Podíval se na své cizí ruce. Otočil je dlaněmi vzhůru. „Ano. O tom si promluvíme. Ale nejdřív ať si ten veliký v plechu sedne, než pukne, a ať se na svého bratra pořádně podívá. Je živý, sire. Celý. Nesáhl jsem na něj. José, ukaž krk.“
+
+Hubený mladík odložil ranec, postavil zhasnutou lampu na zem a stáhl si límec. Krk měl čistý. Špinavý, ale čistý.
+
+John k němu došel třemi kroky. Vzal jeho hlavu do obou dlaní, otočil ji ke světlu, na jednu stranu, na druhou. Potom ho objal. José mu zmizel v náručí celý, jen ranec čouhal.
+
+„Já myslel, žes utekl,“ řekl John do jeho vlasů. „Já myslel, že jsem tě umluvil k smrti.“
+
+„Skoro,“ řekl José.
+
+* * *
+
+Seděli jsme potom na pacholatech u řeky, pět lidí kolem dvou lamp, a bratr Veritas vyprávěl. Píšu to tak, jak si to pamatuji, a pamatuji si to dobře, protože jsem o tom od té doby přemýšlel skoro každý den.
+
+„Umřít,“ řekl, „je jako usnout na voze. Nevíš kdy. Jen se probudíš jinde a vůz stojí. Stál jsem na pláni. Šedé, bez konce, bez nebe. A kolem mě lidi. Tolik lidí, kolik jsi neviděl ani v Athkatle o trhu, a všichni stáli v řadě. Fronta. Dlouhá, kam oko dohlédne, a pomalá, a vepředu, hodně daleko, zeď a v ní brány. U každé někdo, kdo si přišel pro své. Viděl jsem zdálky Lathanderovy, ti svítili. Viděl jsem Tempovy, ti se už ve frontě prali. A hledal jsem váhy.“
+
+„A?“ zeptal se John. Držel Joséa kolem ramen a nepouštěl ho.
+
+„Byly tam. Viděl jsem je. A měl jsem před sebou takových deset tisíc duší.“ Odfrkl si. „Smůla i po smrti. Tak stojím a čekám. A přemýšlím. To jsem za života moc nedělal, byl jsem spíš přes pěsti. A jak tak přemýšlím, došlo mi, že jsem toho nechal venku strašně moc nedodělaného. Hledal jsem pravdu, víte? Proto jsem šel do světa. Ne kvůli lampám, lampy mě jen živily. Chtěl jsem vědět, jestli je spravedlnost skutečná věc, jako kámen, nebo jestli si ji jen povídáme, abychom se nebáli. A umřel jsem dřív, než jsem to zjistil. Zabil mě chlap ve stříbrném, který odešel po svých, a baronovi lidé seděli dál na statcích, a nikdo za nic nezaplatil.“
+
+Plamen v jeho velké lampě hořel rovně. Tady dole nefouká.
+
+„A tehdy mi někdo zaklepal na rameno. Zdvořile. Otočím se a stojí tam pán v kabátě jako víno. Ve frontě nestál. Šel podél ní, jako když si hospodář prohlíží dobytek na trhu, a u mě se zastavil. Povídá: bratře, vy vypadáte jako člověk, který ještě neskončil. Povídám: to jsem. Povídá: co byste říkal ještě jedné živnosti? Ne té staré. Jiné. Plat mizerný, hodiny noční, bůh se na vás přestane dívat. Ale vrátíte se.“
+
+„A tys řekl ano,“ řekl jsem.
+
+„Řekl jsem, ať mi dá čas na rozmyšlenou. On řekl, že čas je přesně to, co nabízí.“ Zavrtěl tou cizí hlavou. „Řekl jsem ano. Soudit mě za to můžeš, sire, ty na to máš přísahu. Já se soudím sám a ještě jsem nedošel k rozsudku.“
+
+John mlčel. Bylo to u něj tak vzácné, že jsem si toho mlčení dodnes vážím.
+
+„Probudil jsem se v hrobě. Vylezl. Šel přes hradbu, bos, protože mě pohřbili bez bot, na to si jednou někomu postěžuju. Došel jsem sem, k mohyle, a tam na mě čekal ten od Mystry s kůlem. Poctivý chlap. Udělal to rychle.“ Pokrčil rameny. „Jenže ono to nebolí tak, jak bys čekal. Oheň vezme kabát. Ty zůstaneš. Jako kouř. Jako pach. A máš hlad, takový hlad, jaký jsi jaktěživ neměl, a neseš se po větru a hledáš dveře.“
+
+Položil si dlaň na prsa, na pacholčí halenu.
+
+„Tenhle se jmenoval Bořek. Nosil sůl. Ležel v příkopě za skladem se zimnicí, tři dny, a nikdo ho nehledal. Umíral. To si říkám každé ráno, když v tomhle těle vstávám: umíral, stejně by umřel. A každé ráno vím, že je to jen půlka pravdy. Byl slabý, tak jsem vešel. A ještě tu někde je. Vzadu. Čím dál tišší.“
+
+Nikdo nic neřekl. José se díval do země.
+
+„A krev?“ zeptal se Avalach. Byl to první, co řekl, a zeptal se na to stejným tónem, jakým se ptal výběrčího na clo.
+
+„Loky,“ řekl bratr Veritas. „Tak se tu tomu říká a tak se tím tu platí. Jeden lok, jedno napití. Nemusí to být do dna, nesmí to být do dna, kdo pije do dna, toho si místní podají sami, kazí obchod. Krev sedláka je jeden lok. Krev vojáka dva. A krev někoho…“ hledal slovo, „někoho, o kom se budou zpívat písně, ta je za deset. Za dvacet. Nevím. Poznáš to po chuti. Je to, jako když ti někdo do žil naleje blesk.“ Zvedl ruku a sevřel ji v pěst, a já tu pěst neviděl se zavřít, tak byla rychlá. „Dali mi. Dobrovolně. Ti, co jsem je sem vedl. Ten paladin nastavil zápěstí první a ani nemrkl, to je chlap, jakých je málo. Řekli, že průvodce, který padne hlady, jim je k ničemu. Od té doby udeřím osmkrát, než ty čtyřikrát mrkneš. Konečně bych se trefil.“ Odfrkl si. „Jenže už není do koho. Do čeho bych tloukl, to je teď moje rodina.“
+
+„Ptal se tě,“ řekl jsem. „Ten v červeném. U mříže. Ptal se, jestli půjdeš s nimi.“
+
+„Řekl, že místo pro mě drží. Svým způsobem. Řekl to, jako by mi odpouštěl dluh.“ Usmál se Bořkovými ústy. „Bude z něj jednou velký člověk, z toho nadutce, to mi věř. Má v sobě víc dobrého, než kolik by snesl o sobě slyšet. Ale já mu řekl ne. Do družiny se už nevrátím. Co bych tam dělal? Paladin vedle mě nemůže spát. Kněžka se na mě dívá, jako by si brala míru. A ten s čepelemi by mě dřív nebo později píchl, jen aby viděl, co to udělá. Mrtvý mezi živými je jako lampa ve dne. Jen překáží a ještě je mu hanba.“
+
+„Tak co budeš dělat?“
+
+„Svítit,“ řekl. „Tady. Víš, kolik je tu dole tmy? Tihle chudáci se tři sta let dívají na plíseň. Otevřu krám. Svícnová ulice, třetí dům od řeky, už mám i cejch nad dveřmi. A budu hledat dál. To, co jsem hledal. Myslím, že odtud je na to možná líp vidět než shora.“
+
+John se narovnal. Pořád držel bratra kolem ramen.
+
+„José půjde se mnou,“ řekl. Nebyla to otázka.
+
+„José půjde, kam bude chtít,“ řekl bratr Veritas. „Vykoupil jsem ho z domu toho solaře za poslední peníze, co jsem měl za života, čtyři dny předtím, než mě zabili. Papír má u sebe. Je svobodný. Zeptej se ho.“
+
+John se otočil. José zvedl hlavu. Byli si podobní, teď jsem to viděl: stejné čelo, stejná těžká brada. Jenom mladší byl hubený a ostražitý, jako pes, kterého moc bili.
+
+„Johne,“ řekl. „Ty jsi dobrý. Já to vidím. Ale já tě neznám. Pamatuju si ruku a pak dvacet let nic, jen řetěz a kýbl. A pak přišel on. Koupil si u nás lampový olej. A zeptal se mě, jak se jmenuju. Nikdo se mě dvacet let nezeptal, jak se jmenuju.“ Polkl. „Druhý den přišel s měšcem. Řekl solaři, že člověk není zboží a že Tyr se dívá, a když se solař smál, položil ten měšec na stůl. Všechno, co měl. A mně řekl, ať jdu, kam chci. Já nevěděl kam. Tak jsem šel za ním. A on umřel. A já šel za ním i potom.“
+
+„On je upír, José.“
+
+„Já vím, co je. Nosím mu lampu. Hlídám dům, když spí. Když má hlad, dojdu na trh, tady se to prodává v lahvích, od dobrovolných.“ Podíval se bratrovi do očí. „Nikdy mi nepoložil ruku na krk. Ani když se to v něm pralo. Viděl jsem ho, jak se drží futra a celý se třese, a řekl mi, ať jdu ven a zavřu za sebou. Ty mi nabízíš, že budu bratr paladina. On mi nabídl, že budu José. Já zůstanu.“
+
+Viděl jsem Black Johna v boji proti patnácti lapkům. Viděl jsem ho pohřbívat přítele. O mnoho let později jsem ho viděl umírat. Ale nikdy jsem ho neviděl bojovat tak těžce jako tu chvíli na nábřeží, kdy seděl na kamenném pacholeti a musel povolit ruku, kterou dvacet let natahoval.
+
+Povolil ji. Trvalo to dlouho.
+
+„Budu za tebou chodit,“ řekl chraplavě. „Sem. Až dolů. Ať se to mé Paní… ať se to Tormovi líbí, nebo ne.“
+
+„Výběrčí bere dvanáct stříbrných,“ řekl José. A potom, poprvé, se na něj usmál. „Živí platí dvojnásob.“
+
+* * *
+
+Když jsme se loučili, vzal si mě bratr Veritas stranou, k vodě.
+
+„Jmenovče,“ řekl. „Dvě věci. První: nahoře po mně jdou. Ten s kůlem a po něm další, od mého vlastního chrámu, to bude horší. Budou hledat Veritase a najdou tebe. Je mi to líto. Kdybych věděl, že jméno je takový průšvih, nechal bych se pokřtít jinak.“
+
+„Už mi cpali česnek do pusy.“
+
+„Vidíš. A to byl ten slušnější.“ Odfrkl si. „Druhá. Ta lampa.“
+
+Podíval jsem se na ni. Hořela.
+
+„Nenech ji zhasnout. Ne kvůli mně. Kvůli sobě. Já ti tenkrát v Athkatle neřekl všechno. Když jsem tě poprvé uviděl, jak tam sedíš s tím svým temným kamarádem a s tím bílým popletou, měl jsem pocit… U Subotamů nás učili dívat se na lidi jinak. Skrz. Aby člověk poznal, v kom sedí démon. A v tobě nesedí démon, to ne. Ale něco v tobě je a je toho moc a je to potmě. Tak jsem si říkal, že ti dám světlo. Aby sis na to jednou mohl posvítit.“ Položil mi tu těžkou cizí ruku na rameno. Byla studená i přes kabát. „Až budeš vědět, co s tím, přijď mi to říct. Budu tady. Mám čas.“
+
+Chtěl jsem mu říct něco velkého. Něco, co by se dalo vytesat do kamene. Že splatím dluh. Že najdu toho ve stříbrném. Že jeho smrt nebude nadarmo.
+
+„Dorka se omlouvá za tu pánev,“ řekl jsem.
+
+„Neomlouvá,“ řekl bratr Veritas.
+
+„Ne. Neomlouvá.“
+
+Smál se ještě, když jsme stoupali po rampě ke Kostěné bráně. Slyšel jsem ten smích, hluboký, pacholčí, cizí, a pod ním to známé krátké odfrknutí. A když jsem se nahoře na římse otočil, viděl jsem dole u řeky dvě světla, velké a malé, jak se pomalu vracejí do města, které do té doby znalo jen plíseň.
+
+* * *
+
+Do Ithmongu jsme došli tři dny před úplňkem. John šel za Largem sám. Byl u něj celé odpoledne, a když se vrátil, řekl jen, že inkvizitor Mystry je muž rozumnější, než vypadá, a že moje jméno po kaplích nepůjde. Zatím. O Svícnové ulici mu neřekl. Zeptal jsem se ho, jestli to není lež, a on odpověděl, že paladin nelže, jenom někdy nedořekne kázání.
+
+Tu noc jsem poprvé od pohřbu spal. Lampa stála na truhle u hlavy. Avalach seděl v okně, ale díval se dovnitř.
+
+Ráno jsem snědl Dorčinu polévku. Celou. Byla studená a měla škraloup a Dorka stála ve dveřích s rukama v bok a dívala se, jestli vylížu misku.
+
+Vylízal jsem ji.
