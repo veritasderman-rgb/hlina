@@ -383,6 +383,6 @@ Epilog má sesbírat drobné dluhy (Alrik, Gorril, Shallya, Karaghul, rodina). N
 
 ## 8. Stav psaní
 
-- Hotovo: úvod, JEDNA, DVĚ, TŘI, ČTYŘI, PĚT. Všechny prošly redakčním přepisem (stavba scén, expozice do dialogů, škrty opakování). Rozsah je po dohodě **kolem 5 tisíc slov na kapitolu** (místo 7–8 tisíc z oddílu 3); tak psát i další.
-- Další na řadě: ŠEST (Rozsudek).
-- Po každé kapitole aktualizovat `text/denik-kontinuity.md`.
+- **Rukopis je dokončen:** úvod, 19 kapitol a epilog, asi 67 tisíc slov. Kapitoly 1–4 mají 4 700–5 800 slov, kapitola 5 asi 3 400, kapitoly 6–19 a epilog 1 800–3 300 slov.
+- Kde se text od osnovy liší, je to zapsáno v `text/denik-kontinuity.md`. Největší odchylky: Skarn je Gotrekův bratranec (kap. 18), Skarn se před smrtí pokusí plán zmařit, Borkův dopis je poškozený, Rudých hřebenů je ve finále přes 200.
+- Kniha se sestavuje skriptem `kniha/sestav.py` (Markdown, EPUB, MOBI).

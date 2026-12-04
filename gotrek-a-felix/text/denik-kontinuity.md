@@ -221,3 +221,111 @@ Děj, postavy a všechna semínka výše platí dál. Přepis měnil stavbu scé
 - Gotrek při obraně sloupu zabil čtyři zaprodané. Na sekeře má jen trpasličí krev a noha se mu znovu podlomila.
 
 **Konec:** za svítání Kirgi souboj odložil: „Dnes ne. Dnes mám zášť na někoho jiného.“ Zášť trvá. Oltář je prázdný.
+
+## Stav po kapitolách ŠEST až EPILOG (rukopis dokončen)
+
+Stručný přehled toho, co text ustanovil nad rámec osnovy nebo jinak než ona.
+
+**ŠEST – Rozsudek**
+- Ungrimm položil dláto do důlku před sloupem: Gotrekovo jméno vyryje sám, „živému, nebo mrtvému“. V noci padlo 68 kadrinských trolobijců.
+- Zvěd **Dagrim**: Rudí jdou na jihozápad, asi 50, nezametají stopy.
+- **Hargrim Felixovi:** Kladivo si vybírá; kdo ho nesmí nést, tomu spálí ruku. „Smíš.“
+- **Kirgi přijal hřeben**, hlavu mu oholil Gotrek. Klan vede do sněmu **Hildi**. Třísku si zapletl do vousu. Zášť odložena „mezi dva trolobijce, bez klanů“.
+- Gotrek spálil v hranici **Brokkův hřeben**. Orri odešel domů s Thrundovým tělem („Držím s Knihou“).
+
+**SEDM – Strážce mohyly**
+- **Ulrika:** vypadá na 20, je jí 40. První zimu zabila pasáka z Leicheburgu, od té doby nikoho. Mannfred se vrátil před 6 lety, Gabriella zmizela před rokem, Max je vězněm 3 roky.
+- **Felix tasil Karaghul proti Gotrekovi** a řekl: „Ty máš na sekeře čtyřicet dva trpaslíky. Kdo z nás tří tu smí soudit?“ Kirgi to rozsoudil pořadím zášti. Gotrek Ulrice: „Až bude po všem.“
+- **Snorri** žil 17 let u mohyly, stavěl zeď z kostí nemrtvých, zná jen své jméno. **Max mu každé jaro vozil soudek piva.** Poznal sekeru. Odešel, když mu Gotrek řekl: „Čekal jsi na mě.“
+- Skarn u mohyly Snorrimu: neví-li, proč hledá smrt, „to je ze všeho nejhorší“; „hřebíky nesbírá“.
+- Drakenhof má 13 oken, každou noc svítí o jedno víc.
+
+**OSM – Kníže noci**
+- **Mannfred (POV):** Max ho opravuje v gramatice: v proroctví je „poslední“ ve 4. pádě. Nagaš mluví Maxovými ústy. Skarn zabil dva Mannfredovy upíry u Tempelhofu a řekl mu o Gotrekovi: „Je můj… zkus.“ Mannfredův obřad má jako vedlejší účinek zlomit Teclisovu pečeť na mohyle.
+- Vesnice **Nachtdorf**, „obec řádně odvádějící“ (desátek krve v miskách). Gotrek zlomil nůž.
+- **Gotrek splatil Snorrimu pivo** z Praag (a zaplatil i druhé).
+- **Snorriho záblesk:** údolí se smrky, hoří, mladý Gotrek s černým vousem se dívá „na něco malýho na zemi“, Snorri mu říká „nech to, pojď“. Felix se nezeptal.
+- Ulrika: bojuje „za svou“ stranu (hraběnka, Max, otcův hrob pod břízami, možná jeden básník). Gotrek s Felixem po hádce pět dní skoro nemluví.
+
+**DEVĚT – Drakenhof**
+- Gabriella je 13 měsíců „vězeň slova“. Poradila: nit mezi Maxem a knihou lze přetnout jen při obřadu.
+- Felix šel za Maxem převlečen za sluhu (obvázaná předloktí). Max vypadá na 70. Poznávací věta o aliteraci z Praag.
+- **Thanquolův svitek:** Max čte queekish, věštba zní „Snažte se je nezabíjet, pak vás nezabijí.“ Chce ji zarámovat.
+- Max: obřad neudělá z Mannfreda krále, ale „rukavici“ pro Nagaše. Nevěstou má být **Ulrika**.
+- Ulrika šla k Mannfredovi sama (po rozhovoru s Gabriellou). Obřad začal o den dřív.
+
+**DESET – Krvavá nevěsta**
+- Naplnila se Felixova vize: „dívka“ byla Ulrika.
+- **Gotrek usekl Mannfredovi levou ruku pod loktem** (naslepo, se zavřeným okem). Rána se nehojí. Když měl na vybranou mezi hrabětem a nití, **přeťal nit**. Mannfred uprchl jako netopýři a mlha.
+- **Max:** vlasy i vous bílé, moci mu zbylo „na svíčku a na zámek“.
+- Gotrek rozsekl a spálil Kriegerův opis („Teď nemáte co číst“).
+- Usmíření G&F přes „Dobrá rána. Obě.“ Zmařený obřad přesto odemkl mohylu (zelený sloup světla).
+
+**JEDENÁCT – V soutěsce**
+- Rudí chtěli Gotreka **chytit živého do řetězů**. Ulrika pije i trpasličí krev („cítit železem“).
+- Snorri v boji zavolal „Gotreku!“ („Pusa to věděla.“)
+- **Skarn vyložil plán** (krev bratrovraha na Kladivo u vlčího plamene) jako splátku dluhu „za ty boty“. **Gotrek poprvé couvl z boje.** Kirgi to pochopil hned.
+- Rudí (asi 30) prošli mohylou, otevřeli ji krví svých padlých. Pak se zavřela.
+- **Druhá polovina přísahy:** „A když tě uvidím umírat špatnou smrtí, nedovolím to.“ Hospoda U Sekery a kladiva, jizva v dlani. Felix pochopil pokrevní bratrství: „Byli jste dva. Teď jsi jeden.“ Gotrek o meči u potoka: „Aspoň že to umí.“
+
+**DVANÁCT – Za kterou stranu**
+- Gabriellin černý kočár s mrtvými vraníky (vydrží tři týdny). Gotrek jezdí na stupátku. Gabriella Ulrice o stárnutí lidí a kytici na hrob.
+- **Maxova zpověď** v celnici u Stiru: neví, zda v Praag použil kouzlo na ochlazení citu. Ulrika odpouští, „nebolí mě to“. Felix: „Byl jsem dvacet let nešťastný doopravdy. Jen teď nevím, kvůli čemu.“ Maxův plamínek pak drží.
+- **Snorri poznal Felixe** a vrátil mu zlaťák (z kapsy drakenhofského rytíře, 200 let starý). Na Gotreka z dřívějška si nevzpomněl.
+- Záře na severu je hořící Talabecland a Middenland, ne Middenheim.
+
+**TŘINÁCT – Cesta mrtvých vesnic**
+- Kutenholz: bestie, porodní bába **Gerda** a čtyři děti (kluk **Dieter**, holčička **Liesel** spala Ulrice na klíně). Vyloženi u talabheimského přívozu.
+- **Král Alrik:** jediná otázka: „Poznal tě?“ Gotrek: „Ne.“ Zášť bude smazána, až Gotrek padne („Postarej se, abys padl dobře“). Gotrek: „O to se stará on.“ Kirgimu Alrik nepřímo: „Hodil by se mi teď.“
+- **Gorrilův druhý dopis:** Felix je dlužník, má napsat, jak Hamnir žil posledních deset dní.
+- **Gotrek poprvé spal** (a chrápal). Koně se rozpadli 17. den.
+- Felix poznal ve Fauschlagu hořící horu ze své vize.
+
+**ČTRNÁCT – Fauschlag**
+- Do města štolou pod jižním převisem (trpasličí zakázková práce, klanové značky). Levá odbočka vede pod chrám, zazděno.
+- Řád Zlatého kladiva: Ulrikstrasse 3, tři starci (bratr **Ludvík**), 12 učňů. Ulrika ve sklepě na uhlí.
+- **Kuno** a Varzi jsou na jižní hradbě. Felix Kunovi přiznal lež. Hejtman odmítl dát stráž.
+- **Skarn (POV):** Děs se rodí v jámě krve; po vítězství chce spálit Karak Kadrin a sloup. Skarn: „Chtěl jsem jednoho trpaslíka.“ **Skarn slyšel, co Gotrek v síni křičel, a strýci zalhal, že ne.** Grumni: mladší Rudí si „sahají na hruď“.
+- **Amulet:** je to i „vodítko“. Felix náměsíčně šel k elfímu ležení v kurfiřtově parku, zastavil ho Max.
+
+**PATNÁCT – Když padá Snorri**
+- **Malakai** přiletěl s lodí **Nenávratná** (120 trolobijců, Ungrimm, Hargrim). 40 sudů alchymického ohně. „Tadle už nepřistane.“
+- Kirgi Gotrekovi: zášť „nesl rád“.
+- Výpad proti orkům. **Felix poprvé splnil přísahu**: nepustil Gotreka ven („Protože jsou to orci“). Snorriho nezadržel nikdo.
+- **Snorri:** 9 orků a černý pán (počítá se za dva). Před smrtí: „Snorri si vzpomněl, proč sis oholil hlavu. Nebyla to tvoje vina. Většinou.“ Poslední slova o pivu: „Je hnusný.“
+- Pohřební píseň, Ungrimm vyvolával. Gotrek nezpíval. „Možná plakal.“
+
+**ŠESTNÁCT – Zabíječ zabíječů**
+- **Haki, syn Hakonův** (mladík z ulice umělců): půlka vypálené runy, utekl uprostřed. Ungrimm: „Zemři na správné straně.“ Zemřel tak.
+- Rudých je přes 200 (ti z Pustin za sto let), za nimi tisíc seveřanů. **Malakai** navedl Nenávratnou do štoly, když byli uvnitř („táhla doleva a ten starej cvok to srovnal“).
+- **Kirgi** vkročil do Skarnova řetězu místo Gotreka. Skóre 17. „Zášť je smazána. Krví. Mou.“ a „Narin měl pravdu… stačila břitva.“ **Gotrek si třísku zapletl do vousu.**
+- **Skarn pustil řetěz hřebenů** a obsadil chrám se 40 kněžími jako rukojmími. Dal slovo do svítání. Z 120 trolobijců zbylo 40.
+
+**SEDMNÁCT – Poslední noc**
+- Ulrika: „Jsi v ní od Drakenhofu.“ Slyší Felixovo srdce přes dvě patra. Schůzka „za třicet let“, kopretiny.
+- **Felix strhl amulet** a poslal ho po Maxovi Teclisovi. Gotrek: „Konečně.“
+- Felix četl Gotrekovi z deníku o Hamnirovi (brýle v popelu). **„Hamnir byl lepší básník. Ale ty jsi lepší pamětník. Zapiš to pořádně, človíčku.“**
+- Gotrekovy pokyny: Felix má vzít Kladivo a vynést ho; dohlédnout na dláto; sekeru „nech, kde bude“.
+- Kuno má na věži u svatého Wolfganga pušku a jednu požehnanou kulku.
+
+**OSMNÁCT – Hořící hora**
+- Gotrek se bil v řemenech, aby nekrvácel. **Kuno zastřelil Grumniho** dírou v kupoli. Max přepaloval kněžím provazy.
+- Felix zvedl Kladivo. **Skarn se pokusil plán zmařit**: nastavil se ráně, aby démon nedostal Gotrekovu krev. Gotrek: „Tvoje zášť je spravedlivá. Lžeš jen v jedné věci.“ Skarn přiznal, že slyšel každé slovo.
+- **Zvrat:** Děs potřeboval krev Gotrekova rodu prolitou Gotrekovou sekerou. **Haldrik byl Gotrekův pán a strýc, Skarn jeho bratranec.** („Potřetí.“) Skarn zemřel vkleče.
+- Děs se rodil nedokončený (hladká tvář, „kříženec člověka a elfa“), po pás v prasklé míse. Felix bez amuletu neutekl. **Gotrek zachytil ránu určenou Felixovi** („Věděl jsem, že se nesehneš“).
+- **Felix podal Gotrekovi Kladivo** proti jeho pokynu („Řekl jsi, že to poznám“). Sekera a Kladivo zároveň: **Děs zničen**, v míse znovu vyskočil bílý plamínek. Felix ohluchl na levé ucho a má zlomený loket.
+
+**DEVATENÁCT – Síň předků**
+- „Co tě zdrželo, človíčku?“ Gotrek věděl o Skarnově příbuzenství od undgrinu. Chce, aby stálo zapsáno, že to Skarn nakonec chtěl spravit.
+- „Byla dobrá?“ – „Ty mi řekni.“ – „Dobrá.“ Tříska pro Hildi. „Mlha je pryč… Tentokrát mě pustí dovnitř.“
+- Zbylo 19 trolobijců. Hargrim: Kladivo má domů donést Felix. Archaon ustupuje (mimo scénu).
+- **Sekera zmizela**, zůstal čistý otisk v popelu. Hargrim cituje Valeka.
+
+**EPILOG**
+- Ungrimm teše nová jména **do dna Khornových rýh**, „dokud je nezaplníme“: Gotrek (bez rodu), Snorri, Kirgi, Haki, Malakai (sekera táhne doleva).
+- Kladivo vráceno Hargrimovi, už nezpívá. Karag Dum stojí, přeživších je 60.
+- Alrik: zášť smazána, „padl dobře“. Ulfgart: Kamenokupci se se Železnými kůžemi o štít už nesoudí. **Gorril:** „Dluh je splacen. Titul si nech.“ Hildi zapletla třísku do korouhve.
+- Dva mladí Rudí bez hřebenů žádají o břitvu. Felix odešel před rozhodnutím.
+- Sen: dva trpaslíci jdou sněhem k severu, druhý má jednu sekeru neuměle přidělanou.
+- Cesta domů v ich-formě: Max učí, Ulrika odešla (vzkaz o květinách), Kuno a Varzi táhnou na Kislev, **Teclis** nabídl amulet zpět a Felix odmítl, Karaghul vrácen Řádu ohnivého srdce, diamant Shallyinu chrámu v Talabheimu, vyhláška v Altdorfu, otec zemřel, Otto sází deníky z Východu.
+- **Borkův dopis** (bez horní třetiny) Felix přečetl a spálil. Co Gotrek v síni křičel, zůstává nevyřčeno. Felix píše pravdu, „rovně“.

@@ -278,7 +278,7 @@ Pak se tma roztrhla.
 
 Klečel na svahu, celý a živý, a lapal po dechu. Sníh kolem něj na krok daleko roztál až na skálu a skála byla očazená. Pod košilí ho pálilo, jako by tam nosil uhlík.
 
-Sáhl si tam. Malý kovový přívěsek na tenkém řetízku, tak horký, že ho sotva udržel.
+Sáhl si tam. Kotouček ze slonoviny na stříbrném řetízku, tak horký, že ho sotva udržel.
 
 Teclisův amulet.
 
